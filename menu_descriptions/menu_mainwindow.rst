@@ -206,6 +206,14 @@ Beside the usual **Cut**, **Copy** and **Paste** the Edit Menu contains the foll
 
     Open the selective paste dialog to apply copied properties to the currently selected images.
 
+:menuselection:`Edit --> Copy Metadata`
+
+    Copy the file metadata (EXIF, IPTC, and XMP tags adhering to the descriptive whitelist) of the selected image to the internal metadata clipboard.
+
+:menuselection:`Edit --> Paste Metadata`
+
+    Open the selective paste metadata dialog to apply chosen metadata tags to the currently selected images, honoring target format capabilities and sidecar settings.
+
 :menuselection:`Edit --> Select All` :kbd:`Ctrl+A`
 
     Select all images currently shown.

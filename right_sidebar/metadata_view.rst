@@ -35,6 +35,8 @@ The metadata sidebar is composed of five sub tabs **Exif**, **Makernote**, **IPT
 
     - Copying :ref:`file's metadata to the database <maintenance_database>`.
 
+    - Copy and paste file metadata directly between images (:ref:`Copy and Paste Metadata <copy_paste_metadata>`).
+
 .. figure:: images/right_sidebar_metadataexif.webp
     :alt:
     :width: 270px
@@ -159,3 +161,46 @@ You can review information decoded by ExifTool for the selected image in the Exi
     :align: center
 
     The Metadata View from the Right Sidebar Displaying ExifTool Information
+
+
+.. _copy_paste_metadata:
+
+Copy and Paste Metadata
+-----------------------
+
+digiKam allows you to copy embedded file metadata (EXIF, IPTC, and XMP) from one image and selectively paste it onto one or more target images. This feature complements the :ref:`item properties clipboard <copy_paste_properties>` by operating directly on the file metadata layer via the powerful MetaEngine/DMetadata backend.
+
+The Whitelist Principle
+~~~~~~~~~~~~~~~~~~~~~~~
+
+To prevent metadata corruption and ensure data integrity, digiKam enforces a strict **whitelist principle**:
+
+* **Allowed (Descriptive & Attribution Tags):** Only descriptive, attribution, and rights metadata can be copied between items:
+  - **Content & Captions:** Titles, descriptions, captions, headlines, user comments, and special instructions.
+  - **Attribution & Rights:** Authors, photographers, byline, credit, copyright notices, usage terms, and creator contact information.
+  - **Keywords & Subjects:** Localized tags, keywords (IPTC / XMP Bag), and subject codes.
+  - **Location & Geolocation:** Country, state/province, city, sublocation, intellectual genre, and GPS coordinates (latitude, longitude, altitude).
+  - **Creation Timestamps:** Original capture and digitization dates (:code:`Exif.Photo.DateTimeOriginal`, :code:`Xmp.photoshop.DateCreated`).
+* **Excluded (Capture Conditions & File Properties):** Hardware exposure settings (shutter speed, aperture, ISO, focal length, flash, metering mode, white balance), camera make and model, image dimensions/orientation, file modification dates (:code:`Exif.Image.DateTime`), camera manufacturer makernotes (Canon, Nikon, Sony, etc.), and agency transmission envelopes are strictly forbidden, as copying them would record false physical properties about the target image.
+
+Selective Paste Metadata Dialog
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When pasting metadata, digiKam displays the **Paste Metadata** dialog containing all whitelisted tags discovered in the source image:
+
+* **Tag Selection:** Each tag is displayed with its standard Exiv2 key name (e.g. :code:`Exif.Image.Artist`, :code:`Xmp.dc.title`), data type, and preview value. You can selectively check only the specific tags you wish to transfer.
+* **Selection Controls:** Use :guilabel:`Select All`, :guilabel:`Select None`, or :guilabel:`Invert Selection` to quickly adjust your tag selection.
+
+Merge Semantics and Multi-Container Synchronization
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The paste operation employs non-destructive **selective merge** semantics:
+
+* **Selective Merge:** Only the tags explicitly checked in the dialog are updated on target files. Unselected tags, preexisting camera hardware tags, and untouched containers on the target files remain completely preserved.
+* **Multi-Container Coherence:** Where standard fields exist across multiple containers (such as capture date across EXIF, IPTC, and XMP, or localized titles and comments with language qualifiers), digiKam's high-level synchronization helpers update all corresponding representations synchronously to ensure format coherence.
+* **Format Capability Filtering:** Target files are evaluated before writing. If a target file format does not support a specific metadata container (for example, formats without IPTC support), unsupported tags are safely skipped without failing the rest of the batch. Audio and video files are excluded from image metadata pasting.
+* **Sidecar and Storage Behavior:** Changes are written honoring your digiKam :ref:`Metadata Settings <metadata_settings>`:
+  - If XMP sidecar writing is enabled, changes are automatically written to companion :file:`.xmp` sidecars.
+  - If embedded metadata writing is enabled, tags are persisted directly into the image files.
+  - Lazy synchronization queues file writes according to the active configuration.
+* **Database & Map View Refresh:** When GPS geolocation tags are pasted, digiKam immediately updates the target item's position in the database. The Map View and right sidebar metadata panels automatically refresh to display the newly assigned geographic coordinates.
