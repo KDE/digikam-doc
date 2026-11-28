@@ -186,6 +186,12 @@ To prevent metadata corruption and ensure data integrity, digiKam enforces a str
 Selective Paste Metadata Dialog
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+.. figure:: images/right_sidebar_paste_metadata.webp
+    :alt:
+    :align: center
+
+    The Selective Paste Metadata Dialog
+
 When pasting metadata, digiKam displays the **Paste Metadata** dialog containing all whitelisted tags discovered in the source image:
 
 * **Tag Selection:** Each tag is displayed with its standard Exiv2 key name (e.g. :code:`Exif.Image.Artist`, :code:`Xmp.dc.title`), data type, and preview value. You can selectively check only the specific tags you wish to transfer.
