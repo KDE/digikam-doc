@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_setup_application___database_settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-10-13 02:34+0000\n"
+"POT-Creation-Date: 2026-11-28 02:29+0000\n"
 "PO-Revision-Date: 2023-03-19 10:26+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -20,10 +20,15 @@ msgid "digiKam Database Settings"
 msgstr "Nastavenia databázy digiKam"
 
 #: ../../setup_application/database_settings.rst:-1
+#, fuzzy
+#| msgid ""
+#| "digiKam, documentation, user manual, photo management, open source, free, "
+#| "learn, easy, database, setup, mariadb, sqlite, migration, local, remote, "
+#| "server"
 msgid ""
 "digiKam, documentation, user manual, photo management, open source, free, "
-"learn, easy, database, setup, mariadb, sqlite, migration, local, remote, "
-"server"
+"learn, easy, database, setup, mariadb, sqlite, postgresql, migration, local, "
+"remote, server"
 msgstr ""
 "digiKam, dokumentácia, používateľská príručka, správa fotografií, open "
 "source, zadarmo, naučiť sa, jednoduché, databáza, nastavenie, mariadb, "
@@ -626,11 +631,125 @@ msgstr ""
 "Prípadne môžete na strane servera nastaviť možnosť `use_ssl=false` v "
 "konfiguračných súboroch :file:`my.ini` alebo :file:`~/.my.cnf`."
 
-#: ../../setup_application/database_settings.rst:235
+#: ../../setup_application/database_settings.rst:237
+#, fuzzy
+#| msgid "The SQLite Database"
+msgid "The PostgreSQL Database"
+msgstr "Databáza SQLite"
+
+#: ../../setup_application/database_settings.rst:241
+msgid ""
+"Starting with **digiKam 9.3.0**, digiKam also supports `PostgreSQL <https://"
+"en.wikipedia.org/wiki/PostgreSQL>`_ (version **13 or newer**) as a client-"
+"server back-end, alongside SQLite and MariaDB. PostgreSQL is a good fit for "
+"large collections hosted on a dedicated server, and for setups where several "
+"digiKam installations share one database server."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:243
+msgid ""
+"Unlike MariaDB, digiKam supports PostgreSQL as an external server only: "
+"there is no \"internal\" bundled PostgreSQL server mode. The server must be "
+"installed and reachable through the network (a local Unix socket or "
+"localhost TCP also works)."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:245
+msgid ""
+"digiKam stores its four logical databases (Core, Thumbs, Similarity, Face) "
+"on the server. They can be four separate physical databases, or one shared "
+"database with one PostgreSQL schema per logical database. digiKam creates "
+"missing schemas itself at connect time, so pre-creating them is optional."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:247
+msgid ""
+"The PostgreSQL role used by digiKam needs the **CREATE** privilege on the "
+"database, plus normal read/write rights: digiKam uses this privilege to "
+"create schemas and the ``citext`` extension at connect time. On servers "
+"older than PostgreSQL 13, ``citext`` is not a trusted extension and a "
+"database administrator must run ``CREATE EXTENSION citext;`` once."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:249
+#, fuzzy
+#| msgid ""
+#| "Follow the instructions below, if you don’t have a dedicated user account "
+#| "and a digiKam database already set up. Run the commands in MariaDB "
+#| "server, after replacing *password* with the correct one."
+msgid ""
+"Follow the instructions below if you do not have a dedicated role and "
+"database set up yet. Run the commands on the PostgreSQL server as an "
+"administrator, after replacing the values in angle brackets:"
+msgstr ""
+"Postupujte podľa pokynov nižšie, ak nemáte vyhradený používateľský účet a "
+"databázu digiKam už nastavenú. Spustite príkazy na serveri MariaDB po "
+"nahradení *password* správnym heslom."
+
+#: ../../setup_application/database_settings.rst:256
+msgid ""
+"If you prefer one physical database per logical storage, repeat the ``CREATE "
+"DATABASE`` step for the thumbnails, similarity, and face databases. "
+"Otherwise, a single database is enough: digiKam keeps each logical database "
+"in its own schema."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:258
+#, fuzzy
+#| msgid ""
+#| "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
+#| "and then under the **Database** section, select MariaDB Server from the "
+#| "drop down list."
+msgid ""
+"Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
+"and then under the **Database** section, select PostgreSQL Server from the "
+"drop down list."
+msgstr ""
+"Teraz v digiKam prejdite na :menuselection:`Nastavenia --> Konfigurovať "
+"digiKam...` a potom v časti **Databáza** vyberte MariaDB Server z "
+"rozbaľovacieho zoznamu."
+
+#: ../../setup_application/database_settings.rst:260
+#, fuzzy
+#| msgid ""
+#| "Enter the IP address of your MariaDB server in the **Host Name** field "
+#| "and specify the correct port in the **Host Port** field (the default port "
+#| "is 3306)."
+msgid ""
+"Enter the host name of your PostgreSQL server in the **Host Name** field and "
+"specify the correct port in the **Host Port** field (the default port is "
+"5432)."
+msgstr ""
+"Zadajte IP adresu vášho servera MariaDB do poľa **Názov hostiteľa** a "
+"zadajte správny port do poľa **Port hostiteľa** (predvolený port je 3306)."
+
+#: ../../setup_application/database_settings.rst:262
+msgid ""
+"Set the database and schema names for the four logical databases in the "
+"expert settings. By default all four share one database named *digikam*, "
+"with schemas *digikam_core*, *digikam_thumbs*, *digikam_face*, and "
+"*digikam_similarity*."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:264
+msgid ""
+"To check whether the database connection works properly, press the **Check "
+"Connection** button."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:266
+msgid ""
+"To migrate an existing collection from SQLite or MariaDB to PostgreSQL, use "
+"the :ref:`Database Migration <database_migration>` tool: it copies the core, "
+"thumbnails, face, and similarity data to the PostgreSQL server, including "
+"the face training data."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:269
 msgid "Database Type Criteria"
 msgstr "Kritériá typu databázy"
 
-#: ../../setup_application/database_settings.rst:237
+#: ../../setup_application/database_settings.rst:271
 msgid ""
 "See the summary below to choose the right database type depending on your "
 "use case."
@@ -638,156 +757,63 @@ msgstr ""
 "Pozrite si súhrn nižšie a vyberte správny typ databázy v závislosti od vášho "
 "prípadu použitia."
 
-#: ../../setup_application/database_settings.rst:240
-msgid "Storage"
-msgstr "Úložisko"
-
-#: ../../setup_application/database_settings.rst:240
-msgid "Type"
-msgstr "Typ"
-
-#: ../../setup_application/database_settings.rst:240
-msgid "Items"
-msgstr "Položky"
-
-#: ../../setup_application/database_settings.rst:240
-msgid "Remarks"
-msgstr "Poznámky"
-
-#: ../../setup_application/database_settings.rst:242
-#: ../../setup_application/database_settings.rst:243
-#: ../../setup_application/database_settings.rst:256
+#: ../../setup_application/database_settings.rst:291
 msgid "HDD"
 msgstr "HDD"
 
-#: ../../setup_application/database_settings.rst:242
-#: ../../setup_application/database_settings.rst:244
-#: ../../setup_application/database_settings.rst:246
-#: ../../setup_application/database_settings.rst:248
-#: ../../setup_application/database_settings.rst:250
-msgid "SQLite"
-msgstr "SQLite"
-
-#: ../../setup_application/database_settings.rst:242
-#: ../../setup_application/database_settings.rst:248
-msgid "< 500K"
-msgstr "< 500 tis."
-
-#: ../../setup_application/database_settings.rst:242
-msgid "**Warning: WAL is mandatory.**"
-msgstr "**Upozornenie: WAL je povinné.**"
-
-#: ../../setup_application/database_settings.rst:243
-#: ../../setup_application/database_settings.rst:245
-#: ../../setup_application/database_settings.rst:247
-#: ../../setup_application/database_settings.rst:249
-#: ../../setup_application/database_settings.rst:251
-msgid "MariaDB-Internal"
-msgstr "MariaDB-Internal"
-
-#: ../../setup_application/database_settings.rst:243
-#: ../../setup_application/database_settings.rst:249
-msgid "> 500K"
-msgstr "> 500 tis."
-
-#: ../../setup_application/database_settings.rst:244
-#: ../../setup_application/database_settings.rst:245
-#: ../../setup_application/database_settings.rst:259
-msgid "SSD"
-msgstr "SSD"
-
-#: ../../setup_application/database_settings.rst:244
-#: ../../setup_application/database_settings.rst:246
-msgid "WAL is optional."
-msgstr "WAL je voliteľné."
-
-#: ../../setup_application/database_settings.rst:246
-#: ../../setup_application/database_settings.rst:247
-msgid "NVME"
-msgstr "NVME"
-
-#: ../../setup_application/database_settings.rst:248
-#: ../../setup_application/database_settings.rst:249
-#: ../../setup_application/database_settings.rst:265
-msgid "Removable"
-msgstr "Vymeniteľné"
-
-#: ../../setup_application/database_settings.rst:248
-msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
-msgstr "**Upozornenie: WAL je povinné. Minimum USB 3.1 s diskom NVMe.**"
-
-#: ../../setup_application/database_settings.rst:249
-msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
-msgstr "**Upozornenie: Minimum USB 3.1 s diskom NVMe.**"
-
-#: ../../setup_application/database_settings.rst:250
-#: ../../setup_application/database_settings.rst:251
-#: ../../setup_application/database_settings.rst:268
-msgid "Network FS"
-msgstr "Sieťový FS"
-
-#: ../../setup_application/database_settings.rst:250
-msgid "**Prohibited: SQLite databases must be stored on local file system.**"
-msgstr ""
-"**Zakázané: Databázy SQLite musia byť uložené na lokálnom súborovom systéme."
-"**"
-
-#: ../../setup_application/database_settings.rst:251
-msgid "**Prohibited: MariaDB databases must be stored on local file system.**"
-msgstr ""
-"**Zakázané: Databázy MariaDB musia byť uložené na lokálnom súborovom systéme."
-"**"
-
-#: ../../setup_application/database_settings.rst:252
-#: ../../setup_application/database_settings.rst:271
-msgid "Remote"
-msgstr "Vzdialené"
-
-#: ../../setup_application/database_settings.rst:252
-msgid "MariaDB-Server"
-msgstr "MariaDB-Server"
-
-#: ../../setup_application/database_settings.rst:252
-msgid "Gigabit Ethernet or higher is recommended."
-msgstr "Odporúča sa gigabitový Ethernet alebo vyšší."
-
-#: ../../setup_application/database_settings.rst:258
+#: ../../setup_application/database_settings.rst:293
 msgid "Hard Disk Drive."
 msgstr "Pevný disk"
 
-#: ../../setup_application/database_settings.rst:261
+#: ../../setup_application/database_settings.rst:294
+msgid "SSD"
+msgstr "SSD"
+
+#: ../../setup_application/database_settings.rst:296
 msgid "Solid State Drive."
 msgstr "Solid State Drive."
 
-#: ../../setup_application/database_settings.rst:262
+#: ../../setup_application/database_settings.rst:297
 msgid "NVMe"
 msgstr "NVMe"
 
-#: ../../setup_application/database_settings.rst:264
+#: ../../setup_application/database_settings.rst:299
 msgid "Non-Volatile Memory."
 msgstr "Nevolatilná pamäť."
 
-#: ../../setup_application/database_settings.rst:267
+#: ../../setup_application/database_settings.rst:300
+msgid "Removable"
+msgstr "Vymeniteľné"
+
+#: ../../setup_application/database_settings.rst:302
 msgid "External USB HDD/SSD/NVMe drive."
 msgstr "Externý USB HDD/SSD/NVMe disk."
 
-#: ../../setup_application/database_settings.rst:270
+#: ../../setup_application/database_settings.rst:303
+msgid "Network FS"
+msgstr "Sieťový FS"
+
+#: ../../setup_application/database_settings.rst:305
 msgid "Network File System mounted locally."
 msgstr "Sieťový súborový systém pripojený lokálne."
 
-#: ../../setup_application/database_settings.rst:273
+#: ../../setup_application/database_settings.rst:306
+msgid "Remote"
+msgstr "Vzdialené"
+
+#: ../../setup_application/database_settings.rst:308
 msgid "Network server as NAS (Network Attached Storage)."
 msgstr "Sieťový server ako NAS (Network Attached Storage)."
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:309
 msgid "WAL"
 msgstr "WAL"
 
-#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:311
 msgid "Write-Ahead Lock (SQLite database only)."
 msgstr "Write-Ahead Lock (iba databáza SQLite)."
 
-#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:315
 msgid ""
 "Refer the :ref:`Digital Asset Management <storage_deterioration>` chapter "
 "for more details about media and data protection."
@@ -795,7 +821,7 @@ msgstr ""
 "Ďalšie podrobnosti o ochrane médií a dát nájdete v kapitole :ref:`Správa "
 "digitálnych aktív <storage_deterioration>`."
 
-#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:317
 msgid ""
 "Also refer to the :ref:`Collection Settings <collections_settings>` chapter "
 "for more details about how to configure your collections depending on your "
@@ -805,7 +831,7 @@ msgstr ""
 "kde nájdete ďalšie podrobnosti o tom, ako konfigurovať kolekcie v závislosti "
 "od vašich zásad ukladania."
 
-#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:321
 msgid ""
 "If you share the same **Removable** media for host databases and/or "
 "collections between different computers, you must have the same kind of "
@@ -819,7 +845,7 @@ msgstr ""
 "odkazy) a všade rovnakú verziu digiKam, aby sa predišlo konfliktom so "
 "schémou databázy."
 
-#: ../../setup_application/database_settings.rst:288
+#: ../../setup_application/database_settings.rst:323
 msgid ""
 "If you use a common **Remote** server to host *databases and collections*, "
 "you must use the same digiKam version everywhere to prevent conflicts with "
@@ -831,7 +857,7 @@ msgstr ""
 "konfliktom so schémou databázy. Počítače spúšťajúce rôzne inštancie digiKam "
 "nemôžu súčasne pristupovať k spoločnej databáze a kolekcii."
 
-#: ../../setup_application/database_settings.rst:290
+#: ../../setup_application/database_settings.rst:325
 msgid ""
 "If you use a common **Remote** server to host collections, with the "
 "databases stored on individual computers, then different versions of digiKam "
@@ -846,23 +872,30 @@ msgstr ""
 "spoločným kolekciám. Budete však musieť dbať na súbežné prístupy k metadátam "
 "súborov, ak ste túto možnosť zapli na stránke **Nastavenie metadát**."
 
-#: ../../setup_application/database_settings.rst:295
+#: ../../setup_application/database_settings.rst:330
 msgid "Database Migration"
 msgstr "Migrácia databázy..."
 
-#: ../../setup_application/database_settings.rst:297
+#: ../../setup_application/database_settings.rst:332
+#, fuzzy
+#| msgid ""
+#| "digiKam comes up with an exclusive tool named **Database Migration**, "
+#| "that allows users to migrate their data. For example, the migration tool "
+#| "can help you move all your data from a SQLite database into a MariaDB "
+#| "database, or vice versa."
 msgid ""
 "digiKam comes up with an exclusive tool named **Database Migration**, that "
 "allows users to migrate their data. For example, the migration tool can help "
 "you move all your data from a SQLite database into a MariaDB database, or "
-"vice versa."
+"vice versa. Since digiKam 9.3.0, the tool can also migrate to and from "
+"PostgreSQL."
 msgstr ""
 "digiKam prichádza s exkluzívnym nástrojom s názvom **Migrácia databázy**, "
 "ktorý umožňuje používateľom migrovať ich dáta. Napríklad migračný nástroj "
 "vám môže pomôcť presunúť všetky vaše dáta z databázy SQLite do databázy "
 "MariaDB alebo naopak."
 
-#: ../../setup_application/database_settings.rst:299
+#: ../../setup_application/database_settings.rst:334
 msgid ""
 "To migrate to another database, go to :menuselection:`Settings --> Database "
 "Migration...`. A dialog box appears:"
@@ -870,11 +903,11 @@ msgstr ""
 "Ak chcete migrovať na inú databázu, prejdite na :menuselection:`Nastavenia --"
 "> Migrácia databázy...`. Zobrazí sa dialógové okno:"
 
-#: ../../setup_application/database_settings.rst:305
+#: ../../setup_application/database_settings.rst:340
 msgid "The digiKam Database Migration Tool"
 msgstr "Nástroj migrácie databázy digiKam"
 
-#: ../../setup_application/database_settings.rst:307
+#: ../../setup_application/database_settings.rst:342
 msgid ""
 "Now choose the appropriate database types you want to convert to. Finally, "
 "click on **Migrate** button to convert the database from SQLite to MariaDB "
@@ -886,7 +919,7 @@ msgstr ""
 "(alebo naopak). V závislosti od veľkosti databázy môže táto operácia chvíľu "
 "trvať."
 
-#: ../../setup_application/database_settings.rst:311
+#: ../../setup_application/database_settings.rst:346
 msgid ""
 "Only the digiKam **Core** database will be migrated by this conversion "
 "process. All of the other databases needs to be rebuilt using post-"
@@ -901,11 +934,11 @@ msgstr ""
 "**Similarity** bude potrebné vytvoriť od začiatku a databáza **Face** "
 "obsahuje možnosť **Znovu vybudovať tréningové dáta**."
 
-#: ../../setup_application/database_settings.rst:316
+#: ../../setup_application/database_settings.rst:351
 msgid "Database Backup Recommendation"
 msgstr "Odporúčanie zálohovania databázy"
 
-#: ../../setup_application/database_settings.rst:318
+#: ../../setup_application/database_settings.rst:353
 msgid ""
 "For security reasons, planning a database backup using crontab over the "
 "network can help against device failures. A NAS or an external drive can "
@@ -915,7 +948,7 @@ msgstr ""
 "crontab cez sieť pomôcť pri zlyhaniach zariadení. Na zálohovanie možno "
 "použiť aj NAS alebo externý disk."
 
-#: ../../setup_application/database_settings.rst:320
+#: ../../setup_application/database_settings.rst:355
 msgid ""
 "Each database can be renamed with a different, unique name. This allows "
 "users to backup only what is needed. For instance, renaming **Core** "
@@ -929,7 +962,7 @@ msgstr ""
 "ktorá je najdôležitejším súborom. Databázy **Thumbnails**, **Similarity** a "
 "**Face Recognition** možno vždy znovu vygenerovať od začiatku."
 
-#: ../../setup_application/database_settings.rst:322
+#: ../../setup_application/database_settings.rst:357
 msgid ""
 "The chapter about digiKam :ref:`Maintenance Tools <maintenance_tools>` will "
 "explain how to maintain the database contents and how to synchronize the "
@@ -939,23 +972,31 @@ msgstr ""
 "ako udržiavať obsah databázy a ako synchronizovať kolekcie s informáciami v "
 "databázach (a naopak)."
 
-#: ../../setup_application/database_settings.rst:327
+#: ../../setup_application/database_settings.rst:362
 msgid "Database Statistics"
 msgstr "Databázová štatistika"
 
-#: ../../setup_application/database_settings.rst:329
+#: ../../setup_application/database_settings.rst:364
+#, fuzzy
+#| msgid ""
+#| "digiKam provides a unique tool to show the statistics from your "
+#| "collections. It includes count of images, videos (including individual "
+#| "count by image format), tags etc. this also includes the **Database "
+#| "Backend** (Sqlite or MariaDB) and the **Database Path** (where your "
+#| "collection is located)."
 msgid ""
 "digiKam provides a unique tool to show the statistics from your collections. "
 "It includes count of images, videos (including individual count by image "
-"format), tags etc. this also includes the **Database Backend** (Sqlite or "
-"MariaDB) and the **Database Path** (where your collection is located)."
+"format), tags etc. this also includes the **Database Backend** (Sqlite, "
+"MariaDB, or PostgreSQL) and the **Database Path** (where your collection is "
+"located)."
 msgstr ""
 "digiKam poskytuje jedinečný nástroj na zobrazenie štatistík z vašich "
 "kolekcií. Zahŕňa počet obrázkov, videí (vrátane individuálneho počtu podľa "
 "formátu obrázka), štítky atď. Zahŕňa tiež **Back-end databázy** (Sqlite "
 "alebo MariaDB) a **Cestu k databáze** (kde sa nachádza vaša kolekcia)."
 
-#: ../../setup_application/database_settings.rst:331
+#: ../../setup_application/database_settings.rst:366
 msgid ""
 "You can view your statistics by going to :menuselection:`Help --> Database "
 "Statistics...`. A dialog box like this will appear:"
@@ -963,9 +1004,66 @@ msgstr ""
 "Štatistiky si môžete pozrieť tak, že prejdete na :menuselection:`Pomocník --"
 "> Štatistiky databázy...`. Zobrazí sa dialógové okno ako toto:"
 
-#: ../../setup_application/database_settings.rst:338
+#: ../../setup_application/database_settings.rst:373
 msgid "The digiKam Database Statistics Dialog"
 msgstr "Dialóg štatistík databázy digiKam"
+
+#~ msgid "Storage"
+#~ msgstr "Úložisko"
+
+#~ msgid "Type"
+#~ msgstr "Typ"
+
+#~ msgid "Items"
+#~ msgstr "Položky"
+
+#~ msgid "Remarks"
+#~ msgstr "Poznámky"
+
+#~ msgid "SQLite"
+#~ msgstr "SQLite"
+
+#~ msgid "< 500K"
+#~ msgstr "< 500 tis."
+
+#~ msgid "**Warning: WAL is mandatory.**"
+#~ msgstr "**Upozornenie: WAL je povinné.**"
+
+#~ msgid "MariaDB-Internal"
+#~ msgstr "MariaDB-Internal"
+
+#~ msgid "> 500K"
+#~ msgstr "> 500 tis."
+
+#~ msgid "WAL is optional."
+#~ msgstr "WAL je voliteľné."
+
+#~ msgid "NVME"
+#~ msgstr "NVME"
+
+#~ msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
+#~ msgstr "**Upozornenie: WAL je povinné. Minimum USB 3.1 s diskom NVMe.**"
+
+#~ msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
+#~ msgstr "**Upozornenie: Minimum USB 3.1 s diskom NVMe.**"
+
+#~ msgid ""
+#~ "**Prohibited: SQLite databases must be stored on local file system.**"
+#~ msgstr ""
+#~ "**Zakázané: Databázy SQLite musia byť uložené na lokálnom súborovom "
+#~ "systéme.**"
+
+#~ msgid ""
+#~ "**Prohibited: MariaDB databases must be stored on local file system.**"
+#~ msgstr ""
+#~ "**Zakázané: Databázy MariaDB musia byť uložené na lokálnom súborovom "
+#~ "systéme.**"
+
+#~ msgid "MariaDB-Server"
+#~ msgstr "MariaDB-Server"
+
+#~ msgid "Gigabit Ethernet or higher is recommended."
+#~ msgstr "Odporúča sa gigabitový Ethernet alebo vyšší."
 
 #~ msgid ""
 #~ "`MySQL <https://en.wikipedia.org/wiki/MySQL>`_ is an open-source, "

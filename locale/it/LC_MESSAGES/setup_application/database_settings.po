@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
+"POT-Creation-Date: 2026-11-28 02:29+0000\n"
 "PO-Revision-Date: 2026-10-13 19:59+0200\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -22,10 +22,15 @@ msgid "digiKam Database Settings"
 msgstr "Impostazioni della banca dati di digiKam"
 
 #: ../../setup_application/database_settings.rst:-1
+#, fuzzy
+#| msgid ""
+#| "digiKam, documentation, user manual, photo management, open source, free, "
+#| "learn, easy, database, setup, mariadb, sqlite, migration, local, remote, "
+#| "server"
 msgid ""
 "digiKam, documentation, user manual, photo management, open source, free, "
-"learn, easy, database, setup, mariadb, sqlite, migration, local, remote, "
-"server"
+"learn, easy, database, setup, mariadb, sqlite, postgresql, migration, local, "
+"remote, server"
 msgstr ""
 "digiKam, documentazione, manuale utente, gestione fotografie, open source, "
 "libero, apprendimento, facile, database, configurazione, mariadb, sqlite, "
@@ -646,11 +651,126 @@ msgstr ""
 "In alternativa, nel lato server puoi impostare l'opzione `use_ssl=false` nei "
 "file di configurazione :file:`my.ini` o :file:`~/.my.cnf`."
 
-#: ../../setup_application/database_settings.rst:235
+#: ../../setup_application/database_settings.rst:237
+#, fuzzy
+#| msgid "The SQLite Database"
+msgid "The PostgreSQL Database"
+msgstr "La banca dati SQLite"
+
+#: ../../setup_application/database_settings.rst:241
+msgid ""
+"Starting with **digiKam 9.3.0**, digiKam also supports `PostgreSQL <https://"
+"en.wikipedia.org/wiki/PostgreSQL>`_ (version **13 or newer**) as a client-"
+"server back-end, alongside SQLite and MariaDB. PostgreSQL is a good fit for "
+"large collections hosted on a dedicated server, and for setups where several "
+"digiKam installations share one database server."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:243
+msgid ""
+"Unlike MariaDB, digiKam supports PostgreSQL as an external server only: "
+"there is no \"internal\" bundled PostgreSQL server mode. The server must be "
+"installed and reachable through the network (a local Unix socket or "
+"localhost TCP also works)."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:245
+msgid ""
+"digiKam stores its four logical databases (Core, Thumbs, Similarity, Face) "
+"on the server. They can be four separate physical databases, or one shared "
+"database with one PostgreSQL schema per logical database. digiKam creates "
+"missing schemas itself at connect time, so pre-creating them is optional."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:247
+msgid ""
+"The PostgreSQL role used by digiKam needs the **CREATE** privilege on the "
+"database, plus normal read/write rights: digiKam uses this privilege to "
+"create schemas and the ``citext`` extension at connect time. On servers "
+"older than PostgreSQL 13, ``citext`` is not a trusted extension and a "
+"database administrator must run ``CREATE EXTENSION citext;`` once."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:249
+#, fuzzy
+#| msgid ""
+#| "Follow the instructions below, if you don’t have a dedicated user account "
+#| "and a digiKam database already set up. Run the commands in MariaDB "
+#| "server, after replacing *password* with the correct one."
+msgid ""
+"Follow the instructions below if you do not have a dedicated role and "
+"database set up yet. Run the commands on the PostgreSQL server as an "
+"administrator, after replacing the values in angle brackets:"
+msgstr ""
+"Se non hai un account utente e una banca dati di digiKam già configurati, "
+"segui le istruzioni riportate sotto. Esegui i comandi nel server MariaDB, "
+"dopo aver sostituito la *password* con quella corretta."
+
+#: ../../setup_application/database_settings.rst:256
+msgid ""
+"If you prefer one physical database per logical storage, repeat the ``CREATE "
+"DATABASE`` step for the thumbnails, similarity, and face databases. "
+"Otherwise, a single database is enough: digiKam keeps each logical database "
+"in its own schema."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:258
+#, fuzzy
+#| msgid ""
+#| "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
+#| "and then under the **Database** section, select MariaDB Server from the "
+#| "drop down list."
+msgid ""
+"Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
+"and then under the **Database** section, select PostgreSQL Server from the "
+"drop down list."
+msgstr ""
+"Ora, in digiKam, vai a :menuselection:`Impostazioni --> Configura digiKam..."
+"` e nella sezione **Banca dati** seleziona Server MariaDB dall'elenco a "
+"tendina."
+
+#: ../../setup_application/database_settings.rst:260
+#, fuzzy
+#| msgid ""
+#| "Enter the IP address of your MariaDB server in the **Host Name** field "
+#| "and specify the correct port in the **Host Port** field (the default port "
+#| "is 3306)."
+msgid ""
+"Enter the host name of your PostgreSQL server in the **Host Name** field and "
+"specify the correct port in the **Host Port** field (the default port is "
+"5432)."
+msgstr ""
+"Inserisci l'indirizzo IP del tuo server MariaDB nel campo **Nome host**, e "
+"specifica la porta corretta nel campo **Porta host** (quella predefinita è "
+"la 3306)."
+
+#: ../../setup_application/database_settings.rst:262
+msgid ""
+"Set the database and schema names for the four logical databases in the "
+"expert settings. By default all four share one database named *digikam*, "
+"with schemas *digikam_core*, *digikam_thumbs*, *digikam_face*, and "
+"*digikam_similarity*."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:264
+msgid ""
+"To check whether the database connection works properly, press the **Check "
+"Connection** button."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:266
+msgid ""
+"To migrate an existing collection from SQLite or MariaDB to PostgreSQL, use "
+"the :ref:`Database Migration <database_migration>` tool: it copies the core, "
+"thumbnails, face, and similarity data to the PostgreSQL server, including "
+"the face training data."
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:269
 msgid "Database Type Criteria"
 msgstr "Criteri per il tipo di database"
 
-#: ../../setup_application/database_settings.rst:237
+#: ../../setup_application/database_settings.rst:271
 msgid ""
 "See the summary below to choose the right database type depending on your "
 "use case."
@@ -658,158 +778,63 @@ msgstr ""
 "Per scegliere il giusto tipo di banca dati, in base al tuo caso d'uso vedi "
 "il riepilogo sotto riportato."
 
-#: ../../setup_application/database_settings.rst:240
-msgid "Storage"
-msgstr "Archiviazione"
-
-#: ../../setup_application/database_settings.rst:240
-msgid "Type"
-msgstr "Tipo"
-
-#: ../../setup_application/database_settings.rst:240
-msgid "Items"
-msgstr "Elementi"
-
-#: ../../setup_application/database_settings.rst:240
-msgid "Remarks"
-msgstr "Commenti"
-
-#: ../../setup_application/database_settings.rst:242
-#: ../../setup_application/database_settings.rst:243
-#: ../../setup_application/database_settings.rst:256
+#: ../../setup_application/database_settings.rst:291
 msgid "HDD"
 msgstr "HDD"
 
-#: ../../setup_application/database_settings.rst:242
-#: ../../setup_application/database_settings.rst:244
-#: ../../setup_application/database_settings.rst:246
-#: ../../setup_application/database_settings.rst:248
-#: ../../setup_application/database_settings.rst:250
-msgid "SQLite"
-msgstr "SQLite"
-
-#: ../../setup_application/database_settings.rst:242
-#: ../../setup_application/database_settings.rst:248
-msgid "< 500K"
-msgstr "< 500K"
-
-#: ../../setup_application/database_settings.rst:242
-msgid "**Warning: WAL is mandatory.**"
-msgstr "**Attenzione: WAL è obbligatorio.**"
-
-#: ../../setup_application/database_settings.rst:243
-#: ../../setup_application/database_settings.rst:245
-#: ../../setup_application/database_settings.rst:247
-#: ../../setup_application/database_settings.rst:249
-#: ../../setup_application/database_settings.rst:251
-msgid "MariaDB-Internal"
-msgstr "MariaDB interno"
-
-#: ../../setup_application/database_settings.rst:243
-#: ../../setup_application/database_settings.rst:249
-msgid "> 500K"
-msgstr "> 500K"
-
-#: ../../setup_application/database_settings.rst:244
-#: ../../setup_application/database_settings.rst:245
-#: ../../setup_application/database_settings.rst:259
-msgid "SSD"
-msgstr "SSD"
-
-#: ../../setup_application/database_settings.rst:244
-#: ../../setup_application/database_settings.rst:246
-msgid "WAL is optional."
-msgstr "WAL è facoltativo."
-
-#: ../../setup_application/database_settings.rst:246
-#: ../../setup_application/database_settings.rst:247
-msgid "NVME"
-msgstr "NVME"
-
-#: ../../setup_application/database_settings.rst:248
-#: ../../setup_application/database_settings.rst:249
-#: ../../setup_application/database_settings.rst:265
-msgid "Removable"
-msgstr "Rimovibile"
-
-#: ../../setup_application/database_settings.rst:248
-msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
-msgstr ""
-"**Attenzione: WAL è obbligatorio. USB 3.1 è il minimo con un dispositivo "
-"NVMe.**"
-
-#: ../../setup_application/database_settings.rst:249
-msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
-msgstr "**Attenzione: USB 3.1 è il minimo con un dispositivo NVMe.**"
-
-#: ../../setup_application/database_settings.rst:250
-#: ../../setup_application/database_settings.rst:251
-#: ../../setup_application/database_settings.rst:268
-msgid "Network FS"
-msgstr "Rete FS"
-
-#: ../../setup_application/database_settings.rst:250
-msgid "**Prohibited: SQLite databases must be stored on local file system.**"
-msgstr ""
-"**Proibito: le banche dati SQLite devono essere memorizzate in un sistema di "
-"file locale.**"
-
-#: ../../setup_application/database_settings.rst:251
-msgid "**Prohibited: MariaDB databases must be stored on local file system.**"
-msgstr ""
-"**Proibito: le banche dati MariaDB devono essere memorizzate in un sistema "
-"di file locale.**"
-
-#: ../../setup_application/database_settings.rst:252
-#: ../../setup_application/database_settings.rst:271
-msgid "Remote"
-msgstr "Remoto"
-
-#: ../../setup_application/database_settings.rst:252
-msgid "MariaDB-Server"
-msgstr "Server MariaDB"
-
-#: ../../setup_application/database_settings.rst:252
-msgid "Gigabit Ethernet or higher is recommended."
-msgstr "Raccomandata Gigabit Ethernet o superiore."
-
-#: ../../setup_application/database_settings.rst:258
+#: ../../setup_application/database_settings.rst:293
 msgid "Hard Disk Drive."
 msgstr "Disco rigido (HDD)."
 
-#: ../../setup_application/database_settings.rst:261
+#: ../../setup_application/database_settings.rst:294
+msgid "SSD"
+msgstr "SSD"
+
+#: ../../setup_application/database_settings.rst:296
 msgid "Solid State Drive."
 msgstr "Dispositivo a stato solido."
 
-#: ../../setup_application/database_settings.rst:262
+#: ../../setup_application/database_settings.rst:297
 msgid "NVMe"
 msgstr "NVMe"
 
-#: ../../setup_application/database_settings.rst:264
+#: ../../setup_application/database_settings.rst:299
 msgid "Non-Volatile Memory."
 msgstr "Memoria non volatile."
 
-#: ../../setup_application/database_settings.rst:267
+#: ../../setup_application/database_settings.rst:300
+msgid "Removable"
+msgstr "Rimovibile"
+
+#: ../../setup_application/database_settings.rst:302
 msgid "External USB HDD/SSD/NVMe drive."
 msgstr "Dispositivo USB HDD/SSD/NVMe esterno."
 
-#: ../../setup_application/database_settings.rst:270
+#: ../../setup_application/database_settings.rst:303
+msgid "Network FS"
+msgstr "Rete FS"
+
+#: ../../setup_application/database_settings.rst:305
 msgid "Network File System mounted locally."
 msgstr "Network File System montato localmente."
 
-#: ../../setup_application/database_settings.rst:273
+#: ../../setup_application/database_settings.rst:306
+msgid "Remote"
+msgstr "Remoto"
+
+#: ../../setup_application/database_settings.rst:308
 msgid "Network server as NAS (Network Attached Storage)."
 msgstr "Server di rete come NAS (Network Attached Storage)."
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:309
 msgid "WAL"
 msgstr "WAL"
 
-#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:311
 msgid "Write-Ahead Lock (SQLite database only)."
 msgstr "Write-Ahead Lock (solo banche dati SQLite)."
 
-#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:315
 msgid ""
 "Refer the :ref:`Digital Asset Management <storage_deterioration>` chapter "
 "for more details about media and data protection."
@@ -818,7 +843,7 @@ msgstr ""
 "multimediali, consulta il capitolo :ref:`Gestione dei beni digitali "
 "<storage_deterioration>`."
 
-#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:317
 msgid ""
 "Also refer to the :ref:`Collection Settings <collections_settings>` chapter "
 "for more details about how to configure your collections depending on your "
@@ -828,7 +853,7 @@ msgstr ""
 "politica di conservazione dei dati, consulta anche il capitolo :ref:"
 "`Impostazioni delle raccolte <collections_settings>`."
 
-#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:321
 msgid ""
 "If you share the same **Removable** media for host databases and/or "
 "collections between different computers, you must have the same kind of "
@@ -842,7 +867,7 @@ msgstr ""
 "per risolvere i percorsi) e la stessa versione di digiKam per evitare "
 "conflitti con lo schema delle banche dati."
 
-#: ../../setup_application/database_settings.rst:288
+#: ../../setup_application/database_settings.rst:323
 msgid ""
 "If you use a common **Remote** server to host *databases and collections*, "
 "you must use the same digiKam version everywhere to prevent conflicts with "
@@ -855,7 +880,7 @@ msgstr ""
 "istanze differenti di digiKam non possono accedere contemporaneamente a una "
 "banca dati e una raccolta comune."
 
-#: ../../setup_application/database_settings.rst:290
+#: ../../setup_application/database_settings.rst:325
 msgid ""
 "If you use a common **Remote** server to host collections, with the "
 "databases stored on individual computers, then different versions of digiKam "
@@ -871,23 +896,30 @@ msgstr ""
 "opzione dalla pagina di **configurazione dei metadati**, dovrai prestare "
 "attenzione agli accessi contemporanei ai metadati dei file."
 
-#: ../../setup_application/database_settings.rst:295
+#: ../../setup_application/database_settings.rst:330
 msgid "Database Migration"
 msgstr "Migrazione della banca dati"
 
-#: ../../setup_application/database_settings.rst:297
+#: ../../setup_application/database_settings.rst:332
+#, fuzzy
+#| msgid ""
+#| "digiKam comes up with an exclusive tool named **Database Migration**, "
+#| "that allows users to migrate their data. For example, the migration tool "
+#| "can help you move all your data from a SQLite database into a MariaDB "
+#| "database, or vice versa."
 msgid ""
 "digiKam comes up with an exclusive tool named **Database Migration**, that "
 "allows users to migrate their data. For example, the migration tool can help "
 "you move all your data from a SQLite database into a MariaDB database, or "
-"vice versa."
+"vice versa. Since digiKam 9.3.0, the tool can also migrate to and from "
+"PostgreSQL."
 msgstr ""
 "digiKam nasce con uno strumento esclusivo chiamato **Migrazione della banca "
 "dati**, che permette agli utenti la migrazione dei propri dati. Per esempio, "
 "lo strumento di migrazione può aiutarti a spostare tutti i tuoi dati da una "
 "banca dati SQLite a una MariaDB, o viceversa."
 
-#: ../../setup_application/database_settings.rst:299
+#: ../../setup_application/database_settings.rst:334
 msgid ""
 "To migrate to another database, go to :menuselection:`Settings --> Database "
 "Migration...`. A dialog box appears:"
@@ -895,11 +927,11 @@ msgstr ""
 "Per migrare a un'altra banca dati, vai al menu :menuselection:`Impostazioni "
 "--> Migrazione della banca dati...`. Comparirà un riquadro di dialogo:"
 
-#: ../../setup_application/database_settings.rst:305
+#: ../../setup_application/database_settings.rst:340
 msgid "The digiKam Database Migration Tool"
 msgstr "Lo strumento di migrazione della banca dati di digiKam"
 
-#: ../../setup_application/database_settings.rst:307
+#: ../../setup_application/database_settings.rst:342
 msgid ""
 "Now choose the appropriate database types you want to convert to. Finally, "
 "click on **Migrate** button to convert the database from SQLite to MariaDB "
@@ -911,7 +943,7 @@ msgstr ""
 "(o viceversa). A seconda della dimensione della banca dati, l'operazione "
 "potrebbe durare diverso tempo."
 
-#: ../../setup_application/database_settings.rst:311
+#: ../../setup_application/database_settings.rst:346
 msgid ""
 "Only the digiKam **Core** database will be migrated by this conversion "
 "process. All of the other databases needs to be rebuilt using post-"
@@ -927,11 +959,11 @@ msgstr ""
 "**Somiglianza** dovranno essere create da zero, mentre la banca dati "
 "**Volti** include l'opzione **Ricostruisci i dati di addestramento**."
 
-#: ../../setup_application/database_settings.rst:316
+#: ../../setup_application/database_settings.rst:351
 msgid "Database Backup Recommendation"
 msgstr "Raccomandazioni sulla copia di sicurezza della banca dati"
 
-#: ../../setup_application/database_settings.rst:318
+#: ../../setup_application/database_settings.rst:353
 msgid ""
 "For security reasons, planning a database backup using crontab over the "
 "network can help against device failures. A NAS or an external drive can "
@@ -942,7 +974,7 @@ msgstr ""
 "delle copie di sicurezza può essere utilizzato anche un NAS o un dispositivo "
 "esterno."
 
-#: ../../setup_application/database_settings.rst:320
+#: ../../setup_application/database_settings.rst:355
 msgid ""
 "Each database can be renamed with a different, unique name. This allows "
 "users to backup only what is needed. For instance, renaming **Core** "
@@ -958,7 +990,7 @@ msgstr ""
 "**Somiglianza** e **Riconoscimento facciale** possono essere sempre "
 "rigenerate da zero."
 
-#: ../../setup_application/database_settings.rst:322
+#: ../../setup_application/database_settings.rst:357
 msgid ""
 "The chapter about digiKam :ref:`Maintenance Tools <maintenance_tools>` will "
 "explain how to maintain the database contents and how to synchronize the "
@@ -969,16 +1001,24 @@ msgstr ""
 "dati e come sincronizzare le raccolte con le informazioni nelle banche dati "
 "(e viceversa)."
 
-#: ../../setup_application/database_settings.rst:327
+#: ../../setup_application/database_settings.rst:362
 msgid "Database Statistics"
 msgstr "Statistiche della banca dati"
 
-#: ../../setup_application/database_settings.rst:329
+#: ../../setup_application/database_settings.rst:364
+#, fuzzy
+#| msgid ""
+#| "digiKam provides a unique tool to show the statistics from your "
+#| "collections. It includes count of images, videos (including individual "
+#| "count by image format), tags etc. this also includes the **Database "
+#| "Backend** (Sqlite or MariaDB) and the **Database Path** (where your "
+#| "collection is located)."
 msgid ""
 "digiKam provides a unique tool to show the statistics from your collections. "
 "It includes count of images, videos (including individual count by image "
-"format), tags etc. this also includes the **Database Backend** (Sqlite or "
-"MariaDB) and the **Database Path** (where your collection is located)."
+"format), tags etc. this also includes the **Database Backend** (Sqlite, "
+"MariaDB, or PostgreSQL) and the **Database Path** (where your collection is "
+"located)."
 msgstr ""
 "digiKam fornisce uno strumento unico per mostrare le statistiche dalle tue "
 "raccolte. Include il conteggio delle immagini, dei video (inclusi i conteggi "
@@ -986,7 +1026,7 @@ msgstr ""
 "anche il **motore della banca dati** (Sqlite oppure MariaDB) e il **percorso "
 "della banca dati** (dove si trova la tua raccolta)."
 
-#: ../../setup_application/database_settings.rst:331
+#: ../../setup_application/database_settings.rst:366
 msgid ""
 "You can view your statistics by going to :menuselection:`Help --> Database "
 "Statistics...`. A dialog box like this will appear:"
@@ -995,9 +1035,68 @@ msgstr ""
 "Statistiche della banca dati...`. Apparirà un riquadro di dialogo tipo "
 "questo:"
 
-#: ../../setup_application/database_settings.rst:338
+#: ../../setup_application/database_settings.rst:373
 msgid "The digiKam Database Statistics Dialog"
 msgstr "La Finestra di dialogo Statistiche della banca dati di digiKam"
+
+#~ msgid "Storage"
+#~ msgstr "Archiviazione"
+
+#~ msgid "Type"
+#~ msgstr "Tipo"
+
+#~ msgid "Items"
+#~ msgstr "Elementi"
+
+#~ msgid "Remarks"
+#~ msgstr "Commenti"
+
+#~ msgid "SQLite"
+#~ msgstr "SQLite"
+
+#~ msgid "< 500K"
+#~ msgstr "< 500K"
+
+#~ msgid "**Warning: WAL is mandatory.**"
+#~ msgstr "**Attenzione: WAL è obbligatorio.**"
+
+#~ msgid "MariaDB-Internal"
+#~ msgstr "MariaDB interno"
+
+#~ msgid "> 500K"
+#~ msgstr "> 500K"
+
+#~ msgid "WAL is optional."
+#~ msgstr "WAL è facoltativo."
+
+#~ msgid "NVME"
+#~ msgstr "NVME"
+
+#~ msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
+#~ msgstr ""
+#~ "**Attenzione: WAL è obbligatorio. USB 3.1 è il minimo con un dispositivo "
+#~ "NVMe.**"
+
+#~ msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
+#~ msgstr "**Attenzione: USB 3.1 è il minimo con un dispositivo NVMe.**"
+
+#~ msgid ""
+#~ "**Prohibited: SQLite databases must be stored on local file system.**"
+#~ msgstr ""
+#~ "**Proibito: le banche dati SQLite devono essere memorizzate in un sistema "
+#~ "di file locale.**"
+
+#~ msgid ""
+#~ "**Prohibited: MariaDB databases must be stored on local file system.**"
+#~ msgstr ""
+#~ "**Proibito: le banche dati MariaDB devono essere memorizzate in un "
+#~ "sistema di file locale.**"
+
+#~ msgid "MariaDB-Server"
+#~ msgstr "Server MariaDB"
+
+#~ msgid "Gigabit Ethernet or higher is recommended."
+#~ msgstr "Raccomandata Gigabit Ethernet o superiore."
 
 #~ msgid ""
 #~ "`MySQL <https://en.wikipedia.org/wiki/MySQL>`_ is an open-source, "
