@@ -153,10 +153,10 @@ Multi-Item Selection Behaviors
 digiKam manages property transfers consistently regardless of how many images are selected during the copy and paste operations:
 
 * **One-to-Many (1 -> N):**
-  When properties are copied from a single image and multiple target images are selected prior to pasting, the **Paste Properties** dialog is presented once for the entire selection. Upon confirmation, all chosen properties (rating, labels, date and time, tags, captions, and templates) are applied iteratively across all target images in a background task. A progress dialog (:guilabel:`FileActionProgress`) tracks the operation, ensuring that applying properties to large batches of images does not block the application.
+  When properties are copied from a single image and multiple target images are selected prior to pasting, the **Paste Properties** dialog is presented once for the entire selection. Upon confirmation, all chosen properties (rating, labels, date and time, tags, captions, and templates) are applied iteratively across all target images in a background task. A progress notification is displayed in the bottom-right corner while the batch is processed in the background, ensuring that applying properties to large batches of images does not block the application.
 
 * **Many-to-One (N -> 1):**
-  The item properties clipboard operates as a single-source mechanism to avoid ambiguous or contradictory property assignments. If multiple images are selected when you trigger :menuselection:`Copy Properties`, digiKam takes the currently focused image (or the first image in the selection) as the authoritative reference source and logs an informational notice in the console. When pasting to a single target image, that source item's properties are transferred.
+  The item properties clipboard operates as a single-source mechanism to avoid ambiguous or contradictory property assignments. If multiple images are selected when you trigger :menuselection:`Copy Properties`, digiKam takes the currently focused image (or the first image in the selection) as the authoritative reference source. When pasting to a single target image, that source item's properties are transferred.
 
 * **Many-to-Many (N -> N):**
-  If multiple images are selected during copy and multiple images are selected during paste, the clipboard uses the primary/first item of the source selection as the template and applies it in batch across all selected target images, displaying the progress dialog.
+  If multiple images are selected during copy and multiple images are selected during paste, the clipboard uses the primary/first item of the source selection as the template and applies it in batch across all selected target images, displaying the progress notification.
