@@ -126,7 +126,7 @@ The option **Show icons and text over preview** will show elements for rotation,
 Full-Screen Settings
 --------------------
 
-The options in this tab apply only to the Full Screen Mode you can access via the Full Screen button on the Toolbar or via :menuselection:`View --> Full Screen Mode` :kbd:`Ctrl-Shift-F` in the main menu or the context menu. It does not apply to the Full Screen Mode you access by clicking the “Show Fullscreen” icon either on a thumbnail or on the preview.
+The options in this tab apply only to the Full Screen Mode you can access via the Full Screen button on the Toolbar or via :menuselection:`View --> Full Screen Mode` :kbd:`Ctrl-Shift-F` (Linux), :kbd:`Ctrl-Shift-F` (Windows), :kbd:`⌘⇧F` (macOS) in the main menu or the context menu. It does not apply to the Full Screen Mode you access by clicking the “Show Fullscreen” icon either on a thumbnail or on the preview.
 
 .. figure:: images/setup_album_fullscreen.webp
     :alt:
@@ -134,7 +134,7 @@ The options in this tab apply only to the Full Screen Mode you can access via th
 
     The digiKam Full-Screen Configuration Page
 
-If the Hide toolbars option is activated, the only way to leave the Full Screen Mode is the context menu, or the keyboard shortcut :kbd:`Ctrl-Shift-F`. You can work on the images also by choosing functions from the context menu of an icon or preview.
+If the Hide toolbars option is activated, the only way to leave the Full Screen Mode is the context menu, or the keyboard shortcut :kbd:`Ctrl-Shift-F` (Linux), :kbd:`Ctrl-Shift-F` (Windows), :kbd:`⌘⇧F` (macOS). You can work on the images also by choosing functions from the context menu of an icon or preview.
 
 .. _mime_types_settings:
 

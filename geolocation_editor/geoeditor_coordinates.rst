@@ -47,7 +47,7 @@ The GPS Correlator will correlate the picture time recorded in the camera image 
 
     The digiKam Geolocation Correlator
 
-Select the images you want to correlate in the application main view, then call the geolocation editor with :kbd:`Ctrl+Shift+G` and switch to the **GPS Correlator** tab on the Right Sidebar. The above dialog will show up with the selected images in the list below the map. To indicate possible time/location correlations, use **Load GPX File** to load a GPS track file that contains GPS data taken at the same time and location as the pictures.
+Select the images you want to correlate in the application main view, then call the geolocation editor with :kbd:`Ctrl+Shift+G` (Linux), :kbd:`Ctrl+Shift+G` (Windows), :kbd:`⌘⇧G` (macOS) and switch to the **GPS Correlator** tab on the Right Sidebar. The above dialog will show up with the selected images in the list below the map. To indicate possible time/location correlations, use **Load GPX File** to load a GPS track file that contains GPS data taken at the same time and location as the pictures.
 
 When the file is loaded and **Show Tracks On Map** is checked, the track is displayed on the map. You can load more than one track file. digiKam will assign different colors to each loaded track for display on the map.
 

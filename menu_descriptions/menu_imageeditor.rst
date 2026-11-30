@@ -25,7 +25,7 @@
 
     .. |icon_hamburger| image:: images/menu_icon_hamburger.webp
 
-    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F`, or when you **Hide Menubar** :kbd:`Ctrl+M`, the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
+    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS), or when you **Hide Menubar** :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS), the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
 
 .. _menu_editorfile:
 
@@ -40,15 +40,15 @@ The File Menu
 
     Display the next image of the current Album.
 
-:menuselection:`File --> First` :kbd:`Ctrl+Home`
+:menuselection:`File --> First` :kbd:`Ctrl+Home` (Linux), :kbd:`Ctrl+Home` (Windows), :kbd:`⌘Home` (macOS)
 
     Display the first image of current Album.
 
-:menuselection:`File --> Last` :kbd:`Ctrl+End`
+:menuselection:`File --> Last` :kbd:`Ctrl+End` (Linux), :kbd:`Ctrl+End` (Windows), :kbd:`⌘End` (macOS)
 
     Display the last image of current Album.
 
-:menuselection:`File --> Save` :kbd:`Ctrl+S`
+:menuselection:`File --> Save` :kbd:`Ctrl+S` (Linux), :kbd:`Ctrl+S` (Windows), :kbd:`⌘S` (macOS)
 
     Save the current image if it has been modified.
 
@@ -66,13 +66,13 @@ The File Menu
 
     .. note::
 
-        To **Delete permanently** a file, use :kbd:`Shift+Del`
+        To **Delete permanently** a file, use :kbd:`Shift+Del` (Linux), :kbd:`Shift+Del` (Windows), :kbd:`⇧Del` (macOS)
 
-:menuselection:`File --> Print Image...` :kbd:`Ctrl+P`
+:menuselection:`File --> Print Image...` :kbd:`Ctrl+P` (Linux), :kbd:`Ctrl+P` (Windows), :kbd:`⌘P` (macOS)
 
     Print the current image.
 
-:menuselection:`File --> Quit` :kbd:`Ctrl+Q`
+:menuselection:`File --> Quit` :kbd:`Ctrl+Q` (Linux), :kbd:`Ctrl+Q` (Windows), :kbd:`⌘Q` (macOS)
 
     Quit digiKam Image Editor.
 
@@ -81,23 +81,23 @@ The File Menu
 The Edit Menu
 -------------
 
-:menuselection:`Edit --> Copy` :kbd:`Ctrl+C`
+:menuselection:`Edit --> Copy` :kbd:`Ctrl+C` (Linux), :kbd:`Ctrl+C` (Windows), :kbd:`⌘C` (macOS)
 
     Copy the current image selection to the clipboard.
 
-:menuselection:`Edit --> Undo` :kbd:`Ctrl+Z`
+:menuselection:`Edit --> Undo` :kbd:`Ctrl+Z` (Linux), :kbd:`Ctrl+Z` (Windows), :kbd:`⌘Z` (macOS)
 
     Cancel the last action applied to the current image using history.
 
-:menuselection:`Edit --> Redo` :kbd:`Ctrl+Shift+Z`
+:menuselection:`Edit --> Redo` :kbd:`Ctrl+Shift+Z` (Linux), :kbd:`Ctrl+Shift+Z` (Windows), :kbd:`⌘⇧Z` (macOS)
 
     Redo the last action applied to the current image using history.
 
-:menuselection:`Edit --> Select All` :kbd:`Ctrl+A`
+:menuselection:`Edit --> Select All` :kbd:`Ctrl+A` (Linux), :kbd:`Ctrl+A` (Windows), :kbd:`⌘A` (macOS)
 
     Select the entire image from the canvas.
 
-:menuselection:`Edit --> Select None` :kbd:`Ctrl+Shift+A`
+:menuselection:`Edit --> Select None` :kbd:`Ctrl+Shift+A` (Linux), :kbd:`Ctrl+Shift+A` (Windows), :kbd:`⌘⇧A` (macOS)
 
     Cancel selection of image data from the canvas.
 
@@ -106,7 +106,7 @@ The Edit Menu
 The Color Menu
 --------------
 
-:menuselection:`Color --> Auto-Correction` :kbd:`Ctrl+Shift+B`
+:menuselection:`Color --> Auto-Correction` :kbd:`Ctrl+Shift+B` (Linux), :kbd:`Ctrl+Shift+B` (Windows), :kbd:`⌘⇧B` (macOS)
 
     :ref:`Automatic color/exposure correction <color_auto>` of the current image by histogram manipulation.
 
@@ -118,11 +118,11 @@ The Color Menu
 
     Exposure correction of the current image by :ref:`Brightness, Contrast, or Gamma adjustments <color_bcg>`.
 
-:menuselection:`Color --> Hue/Saturation/Lightness` :kbd:`Ctrl+U`
+:menuselection:`Color --> Hue/Saturation/Lightness` :kbd:`Ctrl+U` (Linux), :kbd:`Ctrl+U` (Windows), :kbd:`⌘U` (macOS)
 
     Color correction of the current image by :ref:`Hue, Saturation, or Lightness adjustments <color_hsl>`.
 
-:menuselection:`Color --> Color Balance` :kbd:`Ctrl+B`
+:menuselection:`Color --> Color Balance` :kbd:`Ctrl+B` (Linux), :kbd:`Ctrl+B` (Windows), :kbd:`⌘B` (macOS)
 
     Color correction of the current image by :ref:`Red, Green, or Blue adjustments <color_balance>`.
 
@@ -138,7 +138,7 @@ The Color Menu
 
     Image Editor tool to :ref:`mix color channels <color_mixer>` on the current image.
 
-:menuselection:`Color --> Invert` :kbd:`Ctrl+I`
+:menuselection:`Color --> Invert` :kbd:`Ctrl+I` (Linux), :kbd:`Ctrl+I` (Windows), :kbd:`⌘I` (macOS)
 
     :ref:`Invert <color_invert>` image colors.
 
@@ -212,11 +212,11 @@ The Enhance Menu
 The Transform Menu
 ------------------
 
-:menuselection:`Transform --> Rotate --> -90 degrees` :kbd:`Ctrl+Shift+Left`
+:menuselection:`Transform --> Rotate --> -90 degrees` :kbd:`Ctrl+Shift+Left` (Linux), :kbd:`Ctrl+Shift+Left` (Windows), :kbd:`⌘⇧Left` (macOS)
 
     :ref:`Left rotation <transform_rotationflip>` of the current image.
 
-:menuselection:`Transform --> Rotate --> 90 degrees` :kbd:`Ctrl+Shift+Right`
+:menuselection:`Transform --> Rotate --> 90 degrees` :kbd:`Ctrl+Shift+Right` (Linux), :kbd:`Ctrl+Shift+Right` (Windows), :kbd:`⌘⇧Right` (macOS)
 
     :ref:`90 degrees rotation <transform_rotationflip>` of the current image.
 
@@ -224,15 +224,15 @@ The Transform Menu
 
     Image Editor tool to :ref:`rotate <transform_freerotation>` the current image by any angle in degrees.
 
-:menuselection:`Transform --> Flip --> Horizontally` :kbd:`Ctrl+*`
+:menuselection:`Transform --> Flip --> Horizontally` :kbd:`Ctrl+*` (Linux), :kbd:`Ctrl+*` (Windows), :kbd:`⌘*` (macOS)
 
     :ref:`Horizontal flip <transform_rotationflip>` of the current image.
 
-:menuselection:`Transform --> Flip --> Vertically` :kbd:`Ctrl+/`
+:menuselection:`Transform --> Flip --> Vertically` :kbd:`Ctrl+/` (Linux), :kbd:`Ctrl+/` (Windows), :kbd:`⌘/` (macOS)
 
     :ref:`Vertical flip <transform_rotationflip>` of the current image.
 
-:menuselection:`Transform --> Crop` :kbd:`Ctrl+X`
+:menuselection:`Transform --> Crop` :kbd:`Ctrl+X` (Linux), :kbd:`Ctrl+X` (Windows), :kbd:`⌘X` (macOS)
 
     :ref:`Crop <transform_crop>` image to the current selection.
 
@@ -330,19 +330,19 @@ See description from :ref:`Main Window <menu_mainexport>` section about Export p
 The View Menu
 -------------
 
-:menuselection:`View --> Zoom In` :kbd:`Ctrl++`
+:menuselection:`View --> Zoom In` :kbd:`Ctrl++` (Linux), :kbd:`Ctrl++` (Windows), :kbd:`⌘+` (macOS)
 
     Increase the zoom factor on the current image.
 
-:menuselection:`View --> Zoom Out` :kbd:`Ctrl+-`
+:menuselection:`View --> Zoom Out` :kbd:`Ctrl+-` (Linux), :kbd:`Ctrl+-` (Windows), :kbd:`⌘-` (macOS)
 
     Decrease the zoom factor on the current image.
 
-:menuselection:`View --> Fit to Window` :kbd:`Ctrl+Shift+A`
+:menuselection:`View --> Fit to Window` :kbd:`Ctrl+Shift+A` (Linux), :kbd:`Ctrl+Shift+A` (Windows), :kbd:`⌘⇧A` (macOS)
 
     Toggle between fit-to-window zoom or 100% image zoom size.
 
-:menuselection:`View --> Fit to Selection` :kbd:`Ctrl+Shift+S`
+:menuselection:`View --> Fit to Selection` :kbd:`Ctrl+Shift+S` (Linux), :kbd:`Ctrl+Shift+S` (Windows), :kbd:`⌘⇧S` (macOS)
 
     Make the selection fit the window.
 

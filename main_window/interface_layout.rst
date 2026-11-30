@@ -108,7 +108,7 @@ The Main Toolbar appears at the top of the window.
 
 9. Slideshow drop down menu
 
-10. Toggle Full Screen :kbd:`Ctrl+Shift+F`
+10. Toggle Full Screen :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS)
 
 11. Link to digikam.org, also an indicator for ongoing processes
 

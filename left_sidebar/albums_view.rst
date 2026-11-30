@@ -44,7 +44,7 @@ You can switch between these sort orders using **Sort Albums** from the **View**
 Creating a New Album
 --------------------
 
-There are a number of ways to create a new Album. You can create a new Album when you upload new photographs from the Camera using :menuselection:`Import --> Cameras`. You can create a new empty Album with :menuselection:`Album --> New...` :kbd:`Ctrl+N` in the Albums view. You can also create a new Album by importing an existing folder of photographs from your computer; just select :menuselection:`Import --> Add Folders...` from the menu bar and select the folder that you want to import. An Album will be created with the same name as the hard disk folder. You can use drag and drop to import a folder. Drag a folder icon, using your preferred file-manager, then drop it on the Albums list on the left. A menu will then appear giving you the option to move or copy the folder into digiKam.
+There are a number of ways to create a new Album. You can create a new Album when you upload new photographs from the Camera using :menuselection:`Import --> Cameras`. You can create a new empty Album with :menuselection:`Album --> New...` :kbd:`Ctrl+N` (Linux), :kbd:`Ctrl+N` (Windows), :kbd:`⌘N` (macOS) in the Albums view. You can also create a new Album by importing an existing folder of photographs from your computer; just select :menuselection:`Import --> Add Folders...` from the menu bar and select the folder that you want to import. An Album will be created with the same name as the hard disk folder. You can use drag and drop to import a folder. Drag a folder icon, using your preferred file-manager, then drop it on the Albums list on the left. A menu will then appear giving you the option to move or copy the folder into digiKam.
 
 .. note::
 
@@ -79,7 +79,7 @@ For more information about the items grouping feature, see :ref:`this section of
 Adding a Photograph to an Album
 -------------------------------
 
-Most of the time you will create new Albums and populate them with photographs directly from your camera using the Camera Tool. However, sometimes you may want to add a photograph that you already have on your computer to an existing Album. To add a photograph to an Album select :menuselection:`Import --> Add Images...` :kbd:`Alt+Shift+I` from the menu bar. Select a source folder from the dialog and click OK. An import window will open. Select the photographs that you want to add and choose **Download Selected** from the **Download** drop down menu. A dialog will open allowing you to select the destination album. The photographs will be copied into the selected Album. **Download New** :kbd:`Ctrl+N` from the same menu will copy only those images which are not yet in the destination folder.
+Most of the time you will create new Albums and populate them with photographs directly from your camera using the Camera Tool. However, sometimes you may want to add a photograph that you already have on your computer to an existing Album. To add a photograph to an Album select :menuselection:`Import --> Add Images...` :kbd:`Alt+Shift+I` (Linux), :kbd:`Alt+Shift+I` (Windows), :kbd:`⌥⇧I` (macOS) from the menu bar. Select a source folder from the dialog and click OK. An import window will open. Select the photographs that you want to add and choose **Download Selected** from the **Download** drop down menu. A dialog will open allowing you to select the destination album. The photographs will be copied into the selected Album. **Download New** :kbd:`Ctrl+N` (Linux), :kbd:`Ctrl+N` (Windows), :kbd:`⌘N` (macOS) from the same menu will copy only those images which are not yet in the destination folder.
 
 You can also use drag and drop to import photographs. Drag the photograph icons using your preferred file manager. Then drop those icons onto the image list in the Right Sidebar.
 
@@ -105,7 +105,7 @@ You can also drag and drop photographs into other applications. The general beha
 Managing Albums
 ---------------
 
-Album Properties can help you remember which kind of photographs are in an Album and can also help you to organize the Albums tree. To access the Album Properties, click with the right mouse button on an Album and select **Properties** :kbd:`Alt+Enter` from the context menu.
+Album Properties can help you remember which kind of photographs are in an Album and can also help you to organize the Albums tree. To access the Album Properties, click with the right mouse button on an Album and select **Properties** :kbd:`Alt+Enter` (Linux), :kbd:`Alt+Enter` (Windows), :kbd:`⌥Enter` (macOS) from the context menu.
 
 .. figure:: images/left_sidebar_albumproperties.webp
     :alt:

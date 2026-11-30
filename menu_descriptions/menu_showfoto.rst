@@ -27,16 +27,16 @@ The **Showfoto** menu is mostly the same as the **digiKam Image Editor** menu. T
 
     .. |icon_hamburger| image:: images/menu_icon_hamburger.webp
 
-    When switching into the **Full-Screen Mode** :kbd:`Ctrl+Shift+F`, or when you **Hide Menubar** :kbd:`Ctrl+M`, the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
+    When switching into the **Full-Screen Mode** :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS), or when you **Hide Menubar** :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS), the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
 
 The File Menu
 -------------
 
-:menuselection:`File --> Open` :kbd:`Ctrl+O`
+:menuselection:`File --> Open` :kbd:`Ctrl+O` (Linux), :kbd:`Ctrl+O` (Windows), :kbd:`⌘O` (macOS)
 
     Open files from your local storage.
 
-:menuselection:`File --> Open folder` :kbd:`Ctrl+Shift+O`
+:menuselection:`File --> Open folder` :kbd:`Ctrl+Shift+O` (Linux), :kbd:`Ctrl+Shift+O` (Windows), :kbd:`⌘⇧O` (macOS)
 
     Open all files from a directory located on your local storage.
 

@@ -15,7 +15,7 @@
 
 digiKam features a batch queue manager that opens in a separate window to easily batch process a list of items, aka filtering, converting, transforming, etc. Batch processing works with all supported image formats including RAW files.
 
-To select images for batch processing, select one or several images in any view from the main window, then select **Add to Current Queue** :kbd:`Ctrl+B` from the context menu. The selection will be added to the batch queue, and a separate Batch Queue Manager window will open. You can also quickly open the Batch Queue Manager window from the digiKam **Main Window** by selecting :menuselection:`Tools --> Batch Queue Manager` :kbd:`B`, or by clicking **Batch Queue Manager** in the main toolbar.
+To select images for batch processing, select one or several images in any view from the main window, then select **Add to Current Queue** :kbd:`Ctrl+B` (Linux), :kbd:`Ctrl+B` (Windows), :kbd:`⌘B` (macOS) from the context menu. The selection will be added to the batch queue, and a separate Batch Queue Manager window will open. You can also quickly open the Batch Queue Manager window from the digiKam **Main Window** by selecting :menuselection:`Tools --> Batch Queue Manager` :kbd:`B`, or by clicking **Batch Queue Manager** in the main toolbar.
 
 .. figure:: images/bqm_main_view.webp
     :alt:

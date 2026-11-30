@@ -223,7 +223,7 @@ In addition to tagging auto-detected faces, you can manually add a face region:
 
     .. note::
 
-        Instead of clicking on **Add A Face Tag** icon, you can draw a face region while holding :kbd:`Ctrl` key.
+        Instead of clicking on **Add A Face Tag** icon, you can draw a face region while holding :kbd:`Ctrl` (Linux), :kbd:`Ctrl` (Windows), :kbd:`⌘` (macOS) key.
 
     The **Preview Mode** context menu also includes two other options for manual face tagging:
 

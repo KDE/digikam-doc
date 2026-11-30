@@ -34,6 +34,8 @@ The **Light Table** allows you to visually compare images side by side, making i
 
 While digiKam remains easy to use, it provides dozens of professional level features. All digiKam tools are fully 16-bit enabled. digiKam also supports RAW format conversion through libraw, DNG export and an ICC color management :ref:`work flow <rawprocessing_workflow>`.
 
+.. note:: **Keyboard shortcuts notation:** shortcuts are listed for the three platforms supported by digiKam. The Linux and Windows sequences are identical and use the :kbd:`Ctrl` and :kbd:`Alt` keys, while macOS uses the native glyphs :kbd:`⌘` (Command), :kbd:`⌥` (Option), :kbd:`⇧` (Shift) and :kbd:`⌃` (Control). Shortcuts shown without platform labels, such as :kbd:`F2` or :kbd:`Esc`, are identical everywhere.
+
 Support
 -------
 

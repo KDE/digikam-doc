@@ -36,7 +36,7 @@ The Labels View allows you to select photographs by the **Rating**, **Pick** and
 
 To filter your collection based on a label, click on a label in the left sidebar. All images with a matching label will be displayed in the main view. To remove the filter, click on the label header of the label you want to remove, such as Rating, Pick, or Color.
 
-You may select more than one label by :kbd:`Ctrl+left` click. The selected labels within the same type are connected by boolean OR, e.g. selecting Three Stars and Four Stars will display all photographs that have either label assigned. Different types of labels are connected by boolean AND, e.g. selecting Four Stars and Yellow will display only photographs that have both labels assigned. You can perform even more sophisticated searches by using the **Filters** section of the :ref:`Right Sidebar <filters_view>`.
+You may select more than one label by :kbd:`Ctrl+left` (Linux), :kbd:`Ctrl+left` (Windows), :kbd:`⌘left` (macOS) click. The selected labels within the same type are connected by boolean OR, e.g. selecting Three Stars and Four Stars will display all photographs that have either label assigned. Different types of labels are connected by boolean AND, e.g. selecting Four Stars and Yellow will display only photographs that have both labels assigned. You can perform even more sophisticated searches by using the **Filters** section of the :ref:`Right Sidebar <filters_view>`.
 
 .. figure:: images/left_sidebar_labels_filter.webp
     :alt:

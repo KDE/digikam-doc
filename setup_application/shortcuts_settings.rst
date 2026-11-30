@@ -56,230 +56,231 @@ Default Shortcuts
 -----------------
 
 digiKam define these keyboard shortcuts by default.
+Shortcuts are listed for the three supported platforms: Linux and Windows use the :kbd:`Ctrl` and :kbd:`Alt` keys, while macOS uses the native :kbd:`⌘` (Command) and :kbd:`⌥` (Option) glyphs.
 
 Rating Assignment
 ~~~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== =================================================================
 Rating                              Shortcut
-=================================== =========================
-No rating                           :kbd:`Ctrl+0`
-1 star                              :kbd:`Ctrl+1`
-2 stars                             :kbd:`Ctrl+2`
-3 stars                             :kbd:`Ctrl+3`
-4 stars                             :kbd:`Ctrl+4`
-5 stars                             :kbd:`Ctrl+5`
-=================================== =========================
+=================================== =================================================================
+No rating                           :kbd:`Ctrl+0` (Linux), :kbd:`Ctrl+0` (Windows), :kbd:`⌘0` (macOS)
+1 star                              :kbd:`Ctrl+1` (Linux), :kbd:`Ctrl+1` (Windows), :kbd:`⌘1` (macOS)
+2 stars                             :kbd:`Ctrl+2` (Linux), :kbd:`Ctrl+2` (Windows), :kbd:`⌘2` (macOS)
+3 stars                             :kbd:`Ctrl+3` (Linux), :kbd:`Ctrl+3` (Windows), :kbd:`⌘3` (macOS)
+4 stars                             :kbd:`Ctrl+4` (Linux), :kbd:`Ctrl+4` (Windows), :kbd:`⌘4` (macOS)
+5 stars                             :kbd:`Ctrl+5` (Linux), :kbd:`Ctrl+5` (Windows), :kbd:`⌘5` (macOS)
+=================================== =================================================================
 
 Pick Label Assignment
 ~~~~~~~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== ===============================================================
 Pick Label                          Shortcut
-=================================== =========================
-None                                :kbd:`Alt+0`
-Rejected                            :kbd:`Alt+1`
-Pending                             :kbd:`Alt+2`
-Accepted                            :kbd:`Alt+3`
-=================================== =========================
+=================================== ===============================================================
+None                                :kbd:`Alt+0` (Linux), :kbd:`Alt+0` (Windows), :kbd:`⌥0` (macOS)
+Rejected                            :kbd:`Alt+1` (Linux), :kbd:`Alt+1` (Windows), :kbd:`⌥1` (macOS)
+Pending                             :kbd:`Alt+2` (Linux), :kbd:`Alt+2` (Windows), :kbd:`⌥2` (macOS)
+Accepted                            :kbd:`Alt+3` (Linux), :kbd:`Alt+3` (Windows), :kbd:`⌥3` (macOS)
+=================================== ===============================================================
 
 Color Label Assignment
 ~~~~~~~~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== ==========================================================================
 Color Label                         Shortcut
-=================================== =========================
-None                                :kbd:`Ctrl+Alt+0`
-Red                                 :kbd:`Ctrl+Alt+1`
-Orange                              :kbd:`Ctrl+Alt+2`
-Yellow                              :kbd:`Ctrl+Alt+3`
-Green                               :kbd:`Ctrl+Alt+4`
-Blue                                :kbd:`Ctrl+Alt+5`
-Magenta                             :kbd:`Ctrl+Alt+6`
-Gray                                :kbd:`Ctrl+Alt+7`
-Black                               :kbd:`Ctrl+Alt+8`
-White                               :kbd:`Ctrl+Alt+9`
-=================================== =========================
+=================================== ==========================================================================
+None                                :kbd:`Ctrl+Alt+0` (Linux), :kbd:`Ctrl+Alt+0` (Windows), :kbd:`⌘⌥0` (macOS)
+Red                                 :kbd:`Ctrl+Alt+1` (Linux), :kbd:`Ctrl+Alt+1` (Windows), :kbd:`⌘⌥1` (macOS)
+Orange                              :kbd:`Ctrl+Alt+2` (Linux), :kbd:`Ctrl+Alt+2` (Windows), :kbd:`⌘⌥2` (macOS)
+Yellow                              :kbd:`Ctrl+Alt+3` (Linux), :kbd:`Ctrl+Alt+3` (Windows), :kbd:`⌘⌥3` (macOS)
+Green                               :kbd:`Ctrl+Alt+4` (Linux), :kbd:`Ctrl+Alt+4` (Windows), :kbd:`⌘⌥4` (macOS)
+Blue                                :kbd:`Ctrl+Alt+5` (Linux), :kbd:`Ctrl+Alt+5` (Windows), :kbd:`⌘⌥5` (macOS)
+Magenta                             :kbd:`Ctrl+Alt+6` (Linux), :kbd:`Ctrl+Alt+6` (Windows), :kbd:`⌘⌥6` (macOS)
+Gray                                :kbd:`Ctrl+Alt+7` (Linux), :kbd:`Ctrl+Alt+7` (Windows), :kbd:`⌘⌥7` (macOS)
+Black                               :kbd:`Ctrl+Alt+8` (Linux), :kbd:`Ctrl+Alt+8` (Windows), :kbd:`⌘⌥8` (macOS)
+White                               :kbd:`Ctrl+Alt+9` (Linux), :kbd:`Ctrl+Alt+9` (Windows), :kbd:`⌘⌥9` (macOS)
+=================================== ==========================================================================
 
 Zooming
 ~~~~~~~
 
-=================================== =========================
+=================================== ==========================================================================
 Action                              Shortcut
-=================================== =========================
-Zoom in                             :kbd:`Ctrl++`
-Zoom out                            :kbd:`Ctrl+-`
-Zoom 100%                           :kbd:`Ctrl+.`
-Fit to window                       :kbd:`Ctrl+Alt+E`
-Fit to selection                    :kbd:`Ctrl+Alt+S`
-=================================== =========================
+=================================== ==========================================================================
+Zoom in                             :kbd:`Ctrl++` (Linux), :kbd:`Ctrl++` (Windows), :kbd:`⌘+` (macOS)
+Zoom out                            :kbd:`Ctrl+-` (Linux), :kbd:`Ctrl+-` (Windows), :kbd:`⌘-` (macOS)
+Zoom 100%                           :kbd:`Ctrl+.` (Linux), :kbd:`Ctrl+.` (Windows), :kbd:`⌘.` (macOS)
+Fit to window                       :kbd:`Ctrl+Alt+E` (Linux), :kbd:`Ctrl+Alt+E` (Windows), :kbd:`⌘⌥E` (macOS)
+Fit to selection                    :kbd:`Ctrl+Alt+S` (Linux), :kbd:`Ctrl+Alt+S` (Windows), :kbd:`⌘⌥S` (macOS)
+=================================== ==========================================================================
 
 Slide-Show
 ~~~~~~~~~~
 
-=================================== =========================
+=================================== ===============================================================================
 Action                              Shortcut
-=================================== =========================
+=================================== ===============================================================================
 Play All                            :kbd:`F9`
-Play Selection                      :kbd:`Alt+F9`
-Play with Sub-Albums                :kbd:`Shift+F9`
-Presentation                        :kbd:`Shift+Alt+F9`
-=================================== =========================
+Play Selection                      :kbd:`Alt+F9` (Linux), :kbd:`Alt+F9` (Windows), :kbd:`⌥F9` (macOS)
+Play with Sub-Albums                :kbd:`Shift+F9` (Linux), :kbd:`Shift+F9` (Windows), :kbd:`⇧F9` (macOS)
+Presentation                        :kbd:`Shift+Alt+F9` (Linux), :kbd:`Shift+Alt+F9` (Windows), :kbd:`⇧⌥F9` (macOS)
+=================================== ===============================================================================
 
 Views Control
 ~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== ======================================================================================
 Action                              Shortcut
-=================================== =========================
-Albums View                         :kbd:`Shift+Ctrl+F1`
-Tags View                           :kbd:`Shift+Ctrl+F2`
-Labels View                         :kbd:`Shift+Ctrl+F3`
-Dates view                          :kbd:`Shift+Ctrl+F4`
-Timeline View                       :kbd:`Shift+Ctrl+F5`
-Search View                         :kbd:`Shift+Ctrl+F6`
-Similarity View                     :kbd:`Shift+Ctrl+F7`
-Map View                            :kbd:`Shift+Ctrl+F8`
-People View                         :kbd:`Shift+Ctrl+F9`
-Full Screen Mode                    :kbd:`Ctrl+Shift+F`
+=================================== ======================================================================================
+Albums View                         :kbd:`Shift+Ctrl+F1` (Linux), :kbd:`Shift+Ctrl+F1` (Windows), :kbd:`⇧⌘F1` (macOS)
+Tags View                           :kbd:`Shift+Ctrl+F2` (Linux), :kbd:`Shift+Ctrl+F2` (Windows), :kbd:`⇧⌘F2` (macOS)
+Labels View                         :kbd:`Shift+Ctrl+F3` (Linux), :kbd:`Shift+Ctrl+F3` (Windows), :kbd:`⇧⌘F3` (macOS)
+Dates view                          :kbd:`Shift+Ctrl+F4` (Linux), :kbd:`Shift+Ctrl+F4` (Windows), :kbd:`⇧⌘F4` (macOS)
+Timeline View                       :kbd:`Shift+Ctrl+F5` (Linux), :kbd:`Shift+Ctrl+F5` (Windows), :kbd:`⇧⌘F5` (macOS)
+Search View                         :kbd:`Shift+Ctrl+F6` (Linux), :kbd:`Shift+Ctrl+F6` (Windows), :kbd:`⇧⌘F6` (macOS)
+Similarity View                     :kbd:`Shift+Ctrl+F7` (Linux), :kbd:`Shift+Ctrl+F7` (Windows), :kbd:`⇧⌘F7` (macOS)
+Map View                            :kbd:`Shift+Ctrl+F8` (Linux), :kbd:`Shift+Ctrl+F8` (Windows), :kbd:`⇧⌘F8` (macOS)
+People View                         :kbd:`Shift+Ctrl+F9` (Linux), :kbd:`Shift+Ctrl+F9` (Windows), :kbd:`⇧⌘F9` (macOS)
+Full Screen Mode                    :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS)
 Preview                             :kbd:`F3`
 Exit Preview Mode                   :kbd:`Esc`
-Toggle Left Side-bar                :kbd:`Ctrl+Alt+Left`
-Toggle Right Side-bar               :kbd:`Ctrl+Alt+Right`
+Toggle Left Side-bar                :kbd:`Ctrl+Alt+Left` (Linux), :kbd:`Ctrl+Alt+Left` (Windows), :kbd:`⌘⌥Left` (macOS)
+Toggle Right Side-bar               :kbd:`Ctrl+Alt+Right` (Linux), :kbd:`Ctrl+Alt+Right` (Windows), :kbd:`⌘⌥Right` (macOS)
 Refresh                             :kbd:`F5`
-Refresh (without thumbnails update) :kbd:`Ctrl+F5`
+Refresh (without thumbnails update) :kbd:`Ctrl+F5` (Linux), :kbd:`Ctrl+F5` (Windows), :kbd:`⌘F5` (macOS)
 Turn On/Off Color Management View   :kbd:`F12`
-=================================== =========================
+=================================== ======================================================================================
 
 Main Tools
 ~~~~~~~~~~
 
-=================================== =========================
+=================================== ==============================================================================
 Action                              Shortcut
-=================================== =========================
+=================================== ==============================================================================
 Open in Editor                      :kbd:`F4`
-Open in Default Application         :kbd:`Ctrl+F4`
-Light Table                         :kbd:`Shift+L`
-Place on Light Table                :kbd:`Ctrl+L`
-Add to Light Table                  :kbd:`Ctrl+Shift+L`
-Batch Queue Manager                 :kbd:`Shift+B`
-Add to Current Queue                :kbd:`Ctrl+B`
-Add to new Queue                    :kbd:`Ctrl+Shift+B`
-=================================== =========================
+Open in Default Application         :kbd:`Ctrl+F4` (Linux), :kbd:`Ctrl+F4` (Windows), :kbd:`⌘F4` (macOS)
+Light Table                         :kbd:`Shift+L` (Linux), :kbd:`Shift+L` (Windows), :kbd:`⇧L` (macOS)
+Place on Light Table                :kbd:`Ctrl+L` (Linux), :kbd:`Ctrl+L` (Windows), :kbd:`⌘L` (macOS)
+Add to Light Table                  :kbd:`Ctrl+Shift+L` (Linux), :kbd:`Ctrl+Shift+L` (Windows), :kbd:`⌘⇧L` (macOS)
+Batch Queue Manager                 :kbd:`Shift+B` (Linux), :kbd:`Shift+B` (Windows), :kbd:`⇧B` (macOS)
+Add to Current Queue                :kbd:`Ctrl+B` (Linux), :kbd:`Ctrl+B` (Windows), :kbd:`⌘B` (macOS)
+Add to new Queue                    :kbd:`Ctrl+Shift+B` (Linux), :kbd:`Ctrl+Shift+B` (Windows), :kbd:`⌘⇧B` (macOS)
+=================================== ==============================================================================
 
 Items Navigation
 ~~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== =========================================================================================
 Action                              Shortcut
-=================================== =========================
-Back                                :kbd:`Alt+Left`
-Forward                             :kbd:`Alt+Right`
-First Image                         :kbd:`Ctrl+Home`
-Last Image                          :kbd:`Ctrl+End`
-Next Left Side-bar Tab              :kbd:`Ctrl+Alt+End`
-Next Right Side-bar Tab             :kbd:`Ctrl+Alt+PgDown`
+=================================== =========================================================================================
+Back                                :kbd:`Alt+Left` (Linux), :kbd:`Alt+Left` (Windows), :kbd:`⌥Left` (macOS)
+Forward                             :kbd:`Alt+Right` (Linux), :kbd:`Alt+Right` (Windows), :kbd:`⌥Right` (macOS)
+First Image                         :kbd:`Ctrl+Home` (Linux), :kbd:`Ctrl+Home` (Windows), :kbd:`⌘Home` (macOS)
+Last Image                          :kbd:`Ctrl+End` (Linux), :kbd:`Ctrl+End` (Windows), :kbd:`⌘End` (macOS)
+Next Left Side-bar Tab              :kbd:`Ctrl+Alt+End` (Linux), :kbd:`Ctrl+Alt+End` (Windows), :kbd:`⌘⌥End` (macOS)
+Next Right Side-bar Tab             :kbd:`Ctrl+Alt+PgDown` (Linux), :kbd:`Ctrl+Alt+PgDown` (Windows), :kbd:`⌘⌥PgDown` (macOS)
 Next Image                          :kbd:`Space`
 Previous Image                      :kbd:`Backspace`
-Previous Left Side-bar Tab          :kbd:`Ctrl+Alt+Home`
-Previous Right Side-bar Tab         :kbd:`Ctrl+Alt+PgUp`
-=================================== =========================
+Previous Left Side-bar Tab          :kbd:`Ctrl+Alt+Home` (Linux), :kbd:`Ctrl+Alt+Home` (Windows), :kbd:`⌘⌥Home` (macOS)
+Previous Right Side-bar Tab         :kbd:`Ctrl+Alt+PgUp` (Linux), :kbd:`Ctrl+Alt+PgUp` (Windows), :kbd:`⌘⌥PgUp` (macOS)
+=================================== =========================================================================================
 
 Item Manipulation
 ~~~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== ==========================================================================================
 Action                              Shortcut
-=================================== =========================
+=================================== ==========================================================================================
 Rename Item                         :kbd:`F2`
-Rename Album                        :kbd:`Shift+F2`
-New Album                           :kbd:`Ctrl+N`
+Rename Album                        :kbd:`Shift+F2` (Linux), :kbd:`Shift+F2` (Windows), :kbd:`⇧F2` (macOS)
+New Album                           :kbd:`Ctrl+N` (Linux), :kbd:`Ctrl+N` (Windows), :kbd:`⌘N` (macOS)
 Move Item to Trash                  :kbd:`Del`
-Delete Item permanently             :kbd:`Shift+Del`
-Rotate Item Left                    :kbd:`Ctrl+Shift+Left`
-Rotate Item Right                   :kbd:`Ctrl+Shift+Right`
-Flip Item Horizontally              :kbd:`Ctrl+*`
-Flip Item Vertically                :kbd:`Ctrl+/`
-=================================== =========================
+Delete Item permanently             :kbd:`Shift+Del` (Linux), :kbd:`Shift+Del` (Windows), :kbd:`⇧Del` (macOS)
+Rotate Item Left                    :kbd:`Ctrl+Shift+Left` (Linux), :kbd:`Ctrl+Shift+Left` (Windows), :kbd:`⌘⇧Left` (macOS)
+Rotate Item Right                   :kbd:`Ctrl+Shift+Right` (Linux), :kbd:`Ctrl+Shift+Right` (Windows), :kbd:`⌘⇧Right` (macOS)
+Flip Item Horizontally              :kbd:`Ctrl+*` (Linux), :kbd:`Ctrl+*` (Windows), :kbd:`⌘*` (macOS)
+Flip Item Vertically                :kbd:`Ctrl+/` (Linux), :kbd:`Ctrl+/` (Windows), :kbd:`⌘/` (macOS)
+=================================== ==========================================================================================
 
 Application Operations
 ~~~~~~~~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== ==============================================================================
 Action                              Shortcut
-=================================== =========================
-Close Window                        :kbd:`Alt+F4`
-Quit Application                    :kbd:`Ctrl+Q`
-Configure Application               :kbd:`Ctrl+Shift+,`
-Configure Keyboard Shortcuts        :kbd:`Ctrl+Alt`
-Show Menubar                        :kbd:`Ctrl+M`
-Show Thumbbar                       :kbd:`Ctrl+T`
-Find Action in Menu                 :kbd:`Ctrl+Alt+I`
-What's This?                        :kbd:`Shift+F1`
-=================================== =========================
+=================================== ==============================================================================
+Close Window                        :kbd:`Alt+F4` (Linux), :kbd:`Alt+F4` (Windows), :kbd:`⌥F4` (macOS)
+Quit Application                    :kbd:`Ctrl+Q` (Linux), :kbd:`Ctrl+Q` (Windows), :kbd:`⌘Q` (macOS)
+Configure Application               :kbd:`Ctrl+Shift+,` (Linux), :kbd:`Ctrl+Shift+,` (Windows), :kbd:`⌘⇧,` (macOS)
+Configure Keyboard Shortcuts        :kbd:`Ctrl+Alt` (Linux), :kbd:`Ctrl+Alt` (Windows), :kbd:`⌘Alt` (macOS)
+Show Menubar                        :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS)
+Show Thumbbar                       :kbd:`Ctrl+T` (Linux), :kbd:`Ctrl+T` (Windows), :kbd:`⌘T` (macOS)
+Find Action in Menu                 :kbd:`Ctrl+Alt+I` (Linux), :kbd:`Ctrl+Alt+I` (Windows), :kbd:`⌘⌥I` (macOS)
+What's This?                        :kbd:`Shift+F1` (Linux), :kbd:`Shift+F1` (Windows), :kbd:`⇧F1` (macOS)
+=================================== ==============================================================================
 
 Post Processing
 ~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== =======================================================================================
 Action                              Shortcut
-=================================== =========================
-Edit Album Properties               :kbd:`Alt+Return`
-Edit Comments                       :kbd:`Alt+Shift+C`
-Edit Titles                         :kbd:`Alt+Shift+T`
-Edit Geolocation                    :kbd:`Ctrl+Shift+G`
-Edit Metadata                       :kbd:`Ctrl+Shift+M`
+=================================== =======================================================================================
+Edit Album Properties               :kbd:`Alt+Return` (Linux), :kbd:`Alt+Return` (Windows), :kbd:`⌥Return` (macOS)
+Edit Comments                       :kbd:`Alt+Shift+C` (Linux), :kbd:`Alt+Shift+C` (Windows), :kbd:`⌥⇧C` (macOS)
+Edit Titles                         :kbd:`Alt+Shift+T` (Linux), :kbd:`Alt+Shift+T` (Windows), :kbd:`⌥⇧T` (macOS)
+Edit Geolocation                    :kbd:`Ctrl+Shift+G` (Linux), :kbd:`Ctrl+Shift+G` (Windows), :kbd:`⌘⇧G` (macOS)
+Edit Metadata                       :kbd:`Ctrl+Shift+M` (Linux), :kbd:`Ctrl+Shift+M` (Windows), :kbd:`⌘⇧M` (macOS)
 Assign Tag                          :kbd:`T`
-Show Assigned Tags                  :kbd:`Alt+Shift+A`
-Adjust Date and Time                :kbd:`Ctrl+Shift+D`
-Create Html gallery                 :kbd:`Ctrl+Alt+Shift+H`
-Search Text                         :kbd:`Ctrl+F`
-Advanced Search                     :kbd:`Ctrl+Alt+F`
-Find Duplicates                     :kbd:`Ctrl+D`
-=================================== =========================
+Show Assigned Tags                  :kbd:`Alt+Shift+A` (Linux), :kbd:`Alt+Shift+A` (Windows), :kbd:`⌥⇧A` (macOS)
+Adjust Date and Time                :kbd:`Ctrl+Shift+D` (Linux), :kbd:`Ctrl+Shift+D` (Windows), :kbd:`⌘⇧D` (macOS)
+Create Html gallery                 :kbd:`Ctrl+Alt+Shift+H` (Linux), :kbd:`Ctrl+Alt+Shift+H` (Windows), :kbd:`⌘⌥⇧H` (macOS)
+Search Text                         :kbd:`Ctrl+F` (Linux), :kbd:`Ctrl+F` (Windows), :kbd:`⌘F` (macOS)
+Advanced Search                     :kbd:`Ctrl+Alt+F` (Linux), :kbd:`Ctrl+Alt+F` (Windows), :kbd:`⌘⌥F` (macOS)
+Find Duplicates                     :kbd:`Ctrl+D` (Linux), :kbd:`Ctrl+D` (Windows), :kbd:`⌘D` (macOS)
+=================================== =======================================================================================
 
 Export Tools
 ~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== =======================================================================================
 Action                              Shortcut
-=================================== =========================
-Export to Box                       :kbd:`Ctrl+Alt+Shift+B`
-Export to Dropbox                   :kbd:`Ctrl+Alt+Shift+D`
-Export to Flickr                    :kbd:`Ctrl+Alt+Shift+R`
-Export to Google Drive              :kbd:`Ctrl+Alt+Shift+G`
-Export to Google Photos             :kbd:`Ctrl+Alt+Shift+P`
-Export to Imageshack                :kbd:`Ctrl+Alt+Shift+M`
-Export to iNaturalist               :kbd:`Ctrl+Alt+Shift+N`
-Export to local storage             :kbd:`Ctrl+Alt+Shift+L`
-Export to Onedrive                  :kbd:`Ctrl+Alt+Shift+O`
-Export to Pinterest                 :kbd:`Ctrl+Alt+Shift+I`
-Export to remote storage            :kbd:`Ctrl+Alt+Shift+K`
-Export to SmugMug                   :kbd:`Ctrl+Alt+Shift+S`
-=================================== =========================
+=================================== =======================================================================================
+Export to Box                       :kbd:`Ctrl+Alt+Shift+B` (Linux), :kbd:`Ctrl+Alt+Shift+B` (Windows), :kbd:`⌘⌥⇧B` (macOS)
+Export to Dropbox                   :kbd:`Ctrl+Alt+Shift+D` (Linux), :kbd:`Ctrl+Alt+Shift+D` (Windows), :kbd:`⌘⌥⇧D` (macOS)
+Export to Flickr                    :kbd:`Ctrl+Alt+Shift+R` (Linux), :kbd:`Ctrl+Alt+Shift+R` (Windows), :kbd:`⌘⌥⇧R` (macOS)
+Export to Google Drive              :kbd:`Ctrl+Alt+Shift+G` (Linux), :kbd:`Ctrl+Alt+Shift+G` (Windows), :kbd:`⌘⌥⇧G` (macOS)
+Export to Google Photos             :kbd:`Ctrl+Alt+Shift+P` (Linux), :kbd:`Ctrl+Alt+Shift+P` (Windows), :kbd:`⌘⌥⇧P` (macOS)
+Export to Imageshack                :kbd:`Ctrl+Alt+Shift+M` (Linux), :kbd:`Ctrl+Alt+Shift+M` (Windows), :kbd:`⌘⌥⇧M` (macOS)
+Export to iNaturalist               :kbd:`Ctrl+Alt+Shift+N` (Linux), :kbd:`Ctrl+Alt+Shift+N` (Windows), :kbd:`⌘⌥⇧N` (macOS)
+Export to local storage             :kbd:`Ctrl+Alt+Shift+L` (Linux), :kbd:`Ctrl+Alt+Shift+L` (Windows), :kbd:`⌘⌥⇧L` (macOS)
+Export to Onedrive                  :kbd:`Ctrl+Alt+Shift+O` (Linux), :kbd:`Ctrl+Alt+Shift+O` (Windows), :kbd:`⌘⌥⇧O` (macOS)
+Export to Pinterest                 :kbd:`Ctrl+Alt+Shift+I` (Linux), :kbd:`Ctrl+Alt+Shift+I` (Windows), :kbd:`⌘⌥⇧I` (macOS)
+Export to remote storage            :kbd:`Ctrl+Alt+Shift+K` (Linux), :kbd:`Ctrl+Alt+Shift+K` (Windows), :kbd:`⌘⌥⇧K` (macOS)
+Export to SmugMug                   :kbd:`Ctrl+Alt+Shift+S` (Linux), :kbd:`Ctrl+Alt+Shift+S` (Windows), :kbd:`⌘⌥⇧S` (macOS)
+=================================== =======================================================================================
 
 Import Tools
 ~~~~~~~~~~~~
 
-=================================== =========================
+=================================== ============================================================================
 Action                              Shortcut
-=================================== =========================
-Add Images                          :kbd:`Alt+Shift+I`
-Import from Google Photos           :kbd:`Alt+Shift+P`
-Import from remote storage          :kbd:`Alt+Shift+K`
-Import from SmugMug                 :kbd:`Alt+Shift+S`
-=================================== =========================
+=================================== ============================================================================
+Add Images                          :kbd:`Alt+Shift+I` (Linux), :kbd:`Alt+Shift+I` (Windows), :kbd:`⌥⇧I` (macOS)
+Import from Google Photos           :kbd:`Alt+Shift+P` (Linux), :kbd:`Alt+Shift+P` (Windows), :kbd:`⌥⇧P` (macOS)
+Import from remote storage          :kbd:`Alt+Shift+K` (Linux), :kbd:`Alt+Shift+K` (Windows), :kbd:`⌥⇧K` (macOS)
+Import from SmugMug                 :kbd:`Alt+Shift+S` (Linux), :kbd:`Alt+Shift+S` (Windows), :kbd:`⌥⇧S` (macOS)
+=================================== ============================================================================
 
 Selection Operations
 ~~~~~~~~~~~~~~~~~~~~
 
-=================================== =========================
+=================================== ==============================================================================
 Action                              Shortcut
-=================================== =========================
-Copy                                :kbd:`Ctrl+C`
-Cut                                 :kbd:`Ctrl+X`
-Paste                               :kbd:`Ctrl+V`
-Invert Selection                    :kbd:`Ctrl+I`
-Select All                          :kbd:`Ctrl+A`
-Select None                         :kbd:`Ctrl+Shift+A`
-=================================== =========================
+=================================== ==============================================================================
+Copy                                :kbd:`Ctrl+C` (Linux), :kbd:`Ctrl+C` (Windows), :kbd:`⌘C` (macOS)
+Cut                                 :kbd:`Ctrl+X` (Linux), :kbd:`Ctrl+X` (Windows), :kbd:`⌘X` (macOS)
+Paste                               :kbd:`Ctrl+V` (Linux), :kbd:`Ctrl+V` (Windows), :kbd:`⌘V` (macOS)
+Invert Selection                    :kbd:`Ctrl+I` (Linux), :kbd:`Ctrl+I` (Windows), :kbd:`⌘I` (macOS)
+Select All                          :kbd:`Ctrl+A` (Linux), :kbd:`Ctrl+A` (Windows), :kbd:`⌘A` (macOS)
+Select None                         :kbd:`Ctrl+Shift+A` (Linux), :kbd:`Ctrl+Shift+A` (Windows), :kbd:`⌘⇧A` (macOS)
+=================================== ==============================================================================

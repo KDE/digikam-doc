@@ -23,7 +23,7 @@ The tool can be used to upload a selection of images from your collections to th
 
     OneDrive file storage is currently limited to host only files with a size lower than 4Mb.
 
-When accessing the tool for the first time from the :menuselection:`Export --> Export to OneDrive` :kbd:`Ctrl+Alt+Shift+O` menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into OneDrive:
+When accessing the tool for the first time from the :menuselection:`Export --> Export to OneDrive` :kbd:`Ctrl+Alt+Shift+O` (Linux), :kbd:`Ctrl+Alt+Shift+O` (Windows), :kbd:`⌘⌥⇧O` (macOS) menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into OneDrive:
 
 .. figure:: images/export_onedrive_login.webp
     :alt:

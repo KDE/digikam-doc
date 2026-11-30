@@ -66,7 +66,7 @@ The keyboard and mouse actions used to navigate between items are:
         Move mouse in up-down-direction while pressing the right mouse button
         :kbd:`c` key and use the scroll-wheel
         :kbd:`+` and :kbd:`-` keys
-        :kbd:`ctrl` + scrollwheel
+        :kbd:`ctrl` (Linux), :kbd:`ctrl` (Windows), :kbd:`⌘` (macOS) + scrollwheel
 
     Panning:
         Move mouse while pressing the left button

@@ -18,6 +18,8 @@ Menu Descriptions
 
 This section explain how to use the digiKam menu.
 
+.. note:: Keyboard shortcuts are listed for the three supported platforms: the Linux and Windows sequences are identical and use the :kbd:`Ctrl` and :kbd:`Alt` keys, while macOS uses the native glyphs :kbd:`⌘` (Command) and :kbd:`⌥` (Option). See the :ref:`Introduction <application_intro>` for details about this notation.
+
 .. toctree::
    :maxdepth: 2
    :caption: Contents:

@@ -683,7 +683,7 @@ Now the tool will only clone inside the selected region, cloning outside will be
 
     Screencast of Image Editor Healing Clone Fixing an Area Using Lasso
 
-You can undo and redo using toolbar buttons from the toolbar on the top of settings view. Two keyboard shortcuts are assigned to the tool: :kbd:`Ctrl+Z` for undo and :kbd:`Ctrl+Shift+Z` for redo. You can undo and redo without limitation.
+You can undo and redo using toolbar buttons from the toolbar on the top of settings view. Two keyboard shortcuts are assigned to the tool: :kbd:`Ctrl+Z` for undo and :kbd:`Ctrl+Shift+Z` for redo on Linux, :kbd:`Ctrl+Z` and :kbd:`Ctrl+Y` on Windows, :kbd:`⌘Z` and :kbd:`⌘⇧Z` on macOS.  You can undo and redo without limitation.
 
 
 .. _enhance_gmicqt:

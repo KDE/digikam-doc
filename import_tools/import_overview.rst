@@ -31,7 +31,7 @@ The Import Interface helps you to get photographs into a digiKam Album, whether 
 
     Select one of the card readers from the submenu.
 
-:menuselection:`Import --> Add Images...` :kbd:`Alt+Shift+I`
+:menuselection:`Import --> Add Images...` :kbd:`Alt+Shift+I` (Linux), :kbd:`Alt+Shift+I` (Windows), :kbd:`⌥⇧I` (macOS)
 
     Select a source folder from the dialog that opens.
 

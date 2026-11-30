@@ -29,7 +29,7 @@ Undoing and Redoing Actions
 
 Almost anything you do to an image in Image Editor can be undone and redone. You can undo the most recent action by choosing :menuselection:`Edit --> Undo`, and redo by :menuselection:`Edit --> Redo`.
 
-Undo and redo are such common actions, that you'll find it convenient to memorize the keyboard shortcuts, :kbd:`Ctrl+Z` to undo an action, and :kbd:`Ctrl+Shift+Z` to redo an action.
+Undo and redo are such common actions, that you'll find it convenient to memorize the keyboard shortcuts, :kbd:`Ctrl+Z` to undo an action, and :kbd:`Ctrl+Shift+Z` to redo an action on Linux, :kbd:`Ctrl+Z` and :kbd:`Ctrl+Y` on Windows, :kbd:`⌘Z` and :kbd:`⌘⇧Z` on macOS.
 
 Hold down the left mouse button over the undo or redo icon in the tool bar for a moment to display a context menu that lists prior actions. If you choose an action from the context menu, all undo or redo actions until the chosen action are undone or redone.
 
@@ -50,7 +50,7 @@ To make a photograph fit the window use the **Zoom to Window** icon on the statu
 Printing Images
 ---------------
 
-When you want to print the current image from the Image Editor, select :menuselection:`File --> Print image...` :kbd:`Ctrl+P` and you get the standard Print dialog to adjust the settings before printing your photograph.
+When you want to print the current image from the Image Editor, select :menuselection:`File --> Print image...` :kbd:`Ctrl+P` (Linux), :kbd:`Ctrl+P` (Windows), :kbd:`⌘P` (macOS) and you get the standard Print dialog to adjust the settings before printing your photograph.
 
 .. figure:: images/editor_print_dialog.webp
     :alt:

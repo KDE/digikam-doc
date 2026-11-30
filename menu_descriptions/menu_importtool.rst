@@ -25,7 +25,7 @@
 
     .. |icon_hamburger| image:: images/menu_icon_hamburger.webp
 
-    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F`, or when you **Hide Menubar** :kbd:`Ctrl+M`, the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
+    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS), or when you **Hide Menubar** :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS), the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
 
 The Device Menu
 ---------------
@@ -48,7 +48,7 @@ The Device Menu
 
     Cancel all operations done in background with the device, such as thumbnails loading, downloading files, renaming, etc.
 
-:menuselection:`Device --> Close` :kbd:`Ctrl+W`
+:menuselection:`Device --> Close` :kbd:`Ctrl+W` (Linux), :kbd:`Ctrl+W` (Windows), :kbd:`⌘W` (macOS)
 
     Close digiKam Import Tool.
 
@@ -61,14 +61,14 @@ Description of all common **Selection** options can be found in :ref:`Main Windo
 
     Select new items automatically detected in the device.
 
-:menuselection:`Edit --> Select Locked Items` :kbd:`Ctrl+L`
+:menuselection:`Edit --> Select Locked Items` :kbd:`Ctrl+L` (Linux), :kbd:`Ctrl+L` (Windows), :kbd:`⌘L` (macOS)
 
     Select locked items in the device.
 
 The Item Menu
 -------------
 
-:menuselection:`Item --> Download New` :kbd:`Ctrl+N`
+:menuselection:`Item --> Download New` :kbd:`Ctrl+N` (Linux), :kbd:`Ctrl+N` (Windows), :kbd:`⌘N` (macOS)
 
     Download new items from device to the computer.
 
@@ -80,7 +80,7 @@ The Item Menu
 
     Download all items from device to the computer.
 
-:menuselection:`Item --> Download & Delete New` :kbd:`Shift+Ctrl+N`
+:menuselection:`Item --> Download & Delete New` :kbd:`Shift+Ctrl+N` (Linux), :kbd:`Shift+Ctrl+N` (Windows), :kbd:`⇧⌘N` (macOS)
 
     Download new items from device to the computer and delete items from the device.
 
@@ -104,7 +104,7 @@ The Item Menu
 
     Delete all items from the device.
 
-:menuselection:`Item --> Upload` :kbd:`Ctrl+U`
+:menuselection:`Item --> Upload` :kbd:`Ctrl+U` (Linux), :kbd:`Ctrl+U` (Windows), :kbd:`⌘U` (macOS)
 
     Allows you to upload new items from your computer to the device. This feature is not supported by some gPhoto2 based devices. See :menuselection:`Device --> Information` for details.
 
@@ -112,14 +112,14 @@ The Item Menu
 
     Allows you to mark as downloaded selected items from the device.
 
-:menuselection:`Item --> Toggle Lock` :kbd:`Ctrl+G`
+:menuselection:`Item --> Toggle Lock` :kbd:`Ctrl+G` (Linux), :kbd:`Ctrl+G` (Windows), :kbd:`⌘G` (macOS)
 
     Allows you to lock selected items from the device for the deletion (read only). This feature is not supported by some gPhoto2 based devices. See :menuselection:`Device --> Information` for details.
 
 The View Menu
 -------------
 
-:menuselection:`View --> Show History` :kbd:`Ctrl+H`
+:menuselection:`View --> Show History` :kbd:`Ctrl+H` (Linux), :kbd:`Ctrl+H` (Windows), :kbd:`⌘H` (macOS)
 
     Show the history view with all exchanges between the computer and the device.
 

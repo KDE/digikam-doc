@@ -25,12 +25,12 @@
 
     .. |icon_hamburger| image:: images/menu_icon_hamburger.webp
 
-    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F`, or when you **Hide Menubar** :kbd:`Ctrl+M`, the main menu will be available on the right side of the toolbar with the **Hamburger Button** |icon_hamburger|.
+    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS), or when you **Hide Menubar** :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS), the main menu will be available on the right side of the toolbar with the **Hamburger Button** |icon_hamburger|.
 
 The Browse Menu
 ---------------
 
-The Browse menu provides access to the same views you can see on the :ref:`Left Sidebar <main_window>`, accessible through  :kbd:`Ctrl+Shift+Fn` (with *Fn* equals :kbd:`F1`, :kbd:`F2`, :kbd:`F3`, etc.). In addition there are **Back** :kbd:`Alt+Left` and **Forward** :kbd:`Alt+Right` menu items that will lead you through the history of your digiKam use in the same way you are used to from an internet browser for example. And finally there is the **Quit** :kbd:`Ctrl+Q` item to leave digiKam.
+The Browse menu provides access to the same views you can see on the :ref:`Left Sidebar <main_window>`, accessible through  :kbd:`Ctrl+Shift+Fn` (Linux), :kbd:`Ctrl+Shift+Fn` (Windows), :kbd:`⌘⇧Fn` (macOS) (with *Fn* equals :kbd:`F1`, :kbd:`F2`, :kbd:`F3`, etc.). In addition there are **Back** :kbd:`Alt+Left` (Linux), :kbd:`Alt+Left` (Windows), :kbd:`⌥Left` (macOS) and **Forward** :kbd:`Alt+Right` (Linux), :kbd:`Alt+Right` (Windows), :kbd:`⌥Right` (macOS) menu items that will lead you through the history of your digiKam use in the same way you are used to from an internet browser for example. And finally there is the **Quit** :kbd:`Ctrl+Q` (Linux), :kbd:`Ctrl+Q` (Windows), :kbd:`⌘Q` (macOS) item to leave digiKam.
 
 .. _menu_mainalbum:
 
@@ -39,7 +39,7 @@ The Album Menu
 
 The first five items of this menu (above the separator) are only active if you are in the Albums View.
 
-:menuselection:`Album --> New...` :kbd:`Ctrl+N`
+:menuselection:`Album --> New...` :kbd:`Ctrl+N` (Linux), :kbd:`Ctrl+N` (Windows), :kbd:`⌘N` (macOS)
 
     Opens a dialog to create a new album folder similar to the album properties dialog described :ref:`there <managing_albums>`. It just has an additional drop down field where you can choose whether the new album is created as a child of the current one or at the root of the current collection.
 
@@ -99,7 +99,7 @@ The Item Menu
 
     Opens the selected image in the digiKam :ref:`Image Editor <image_editor>`.
 
-:menuselection:`Item --> Open With Default Application` :kbd:`Meta-F4`
+:menuselection:`Item --> Open With Default Application` :kbd:`Meta-F4` (Linux), :kbd:`Meta-F4` (Windows), :kbd:`⌃F4` (macOS)
 
     Opens the selected item in the default application according to the mime-type set in your desktop.
 
@@ -113,21 +113,21 @@ The Item Menu
 
     .. note::
 
-        To **Delete permanently** a file, use :kbd:`Shift+Del`
+        To **Delete permanently** a file, use :kbd:`Shift+Del` (Linux), :kbd:`Shift+Del` (Windows), :kbd:`⇧Del` (macOS)
 
-:menuselection:`Item --> Place onto Light Table` :kbd:`Ctrl-L`
+:menuselection:`Item --> Place onto Light Table` :kbd:`Ctrl-L` (Linux), :kbd:`Ctrl-L` (Windows), :kbd:`⌘L` (macOS)
 
     Inserts selection into the :ref:`Light Table <light_table>` thumbbar and puts the Light Table into the foreground.
 
-:menuselection:`Item --> Add to Light Table` :kbd:`Ctrl-Shift-L`
+:menuselection:`Item --> Add to Light Table` :kbd:`Ctrl-Shift-L` (Linux), :kbd:`Ctrl-Shift-L` (Windows), :kbd:`⌘⇧L` (macOS)
 
     Adds selection to the :ref:`Light Table <light_table>` thumbbar and puts the Light Table into the foreground.
 
-:menuselection:`Item --> Add to Current Queue` :kbd:`Ctrl-B`
+:menuselection:`Item --> Add to Current Queue` :kbd:`Ctrl-B` (Linux), :kbd:`Ctrl-B` (Windows), :kbd:`⌘B` (macOS)
 
     Opens the digiKam :ref:`Batch Queue Manager <batch_queue>` and adds selection to the current queue or, if there is no queue yet, to a new queue.
 
-:menuselection:`Item --> Add to New Queue` :kbd:`Ctrl-Shift-B`
+:menuselection:`Item --> Add to New Queue` :kbd:`Ctrl-Shift-B` (Linux), :kbd:`Ctrl-Shift-B` (Windows), :kbd:`⌘⇧B` (macOS)
 
     Opens the digiKam :ref:`Batch Queue Manager <batch_queue>` and puts selection into a new queue.
 
@@ -147,11 +147,11 @@ The Item Menu
 
 :menuselection:`Item --> Rotate`
 
-    Menu entry for rotating the currently selected images lossless Left :kbd:`Ctrl-Shift-Left` or Right :kbd:`Ctrl-Shift-Right` in 90 degree steps (see sub-menu).
+    Menu entry for rotating the currently selected images lossless Left :kbd:`Ctrl-Shift-Left` (Linux), :kbd:`Ctrl-Shift-Left` (Windows), :kbd:`⌘⇧Left` (macOS) or Right :kbd:`Ctrl-Shift-Right` (Linux), :kbd:`Ctrl-Shift-Right` (Windows), :kbd:`⌘⇧Right` (macOS) in 90 degree steps (see sub-menu).
 
 :menuselection:`Item -->Flip`
 
-    Menu entry for flipping the currently selected images lossless Horizontally :kbd:`Ctrl-\*` or Vertically :kbd:`Ctrl-/` (see sub-menu).
+    Menu entry for flipping the currently selected images lossless Horizontally :kbd:`Ctrl-\*` (Linux), :kbd:`Ctrl-\*` (Windows), :kbd:`⌘\*` (macOS) or Vertically :kbd:`Ctrl-/` (Linux), :kbd:`Ctrl-/` (Windows), :kbd:`⌘/` (macOS) (see sub-menu).
 
 :menuselection:`Item --> Auto Rotate/Flip using Exif information`
 
@@ -194,7 +194,7 @@ The Edit Menu
 
 Beside the usual **Cut**, **Copy** and **Paste** the Edit Menu contains the following items:
 
-:menuselection:`Edit --> Copy Properties` :kbd:`Ctrl+Shift+C`
+:menuselection:`Edit --> Copy Properties` :kbd:`Ctrl+Shift+C` (Linux), :kbd:`Ctrl+Shift+C` (Windows), :kbd:`⌘⇧C` (macOS)
 
     Copy the properties (rating, labels, tags, captions, date, template) of the selected image to the clipboard.
 
@@ -202,7 +202,7 @@ Beside the usual **Cut**, **Copy** and **Paste** the Edit Menu contains the foll
 
     Copy the properties of the selected image as formatted plain text to the system clipboard, suitable for pasting into external text editors or notes.
 
-:menuselection:`Edit --> Paste Properties` :kbd:`Ctrl+Shift+V`
+:menuselection:`Edit --> Paste Properties` :kbd:`Ctrl+Shift+V` (Linux), :kbd:`Ctrl+Shift+V` (Windows), :kbd:`⌘⇧V` (macOS)
 
     Open the selective paste dialog to apply copied properties to the currently selected images.
 
@@ -214,15 +214,15 @@ Beside the usual **Cut**, **Copy** and **Paste** the Edit Menu contains the foll
 
     Open the selective paste metadata dialog to apply chosen metadata tags to the currently selected images, honoring target format capabilities and sidecar settings.
 
-:menuselection:`Edit --> Select All` :kbd:`Ctrl+A`
+:menuselection:`Edit --> Select All` :kbd:`Ctrl+A` (Linux), :kbd:`Ctrl+A` (Windows), :kbd:`⌘A` (macOS)
 
     Select all images currently shown.
 
-:menuselection:`Edit --> Select None` :kbd:`Ctrl+Shift+A`
+:menuselection:`Edit --> Select None` :kbd:`Ctrl+Shift+A` (Linux), :kbd:`Ctrl+Shift+A` (Windows), :kbd:`⌘⇧A` (macOS)
 
     Un-select all items in the current view.
 
-:menuselection:`Edit --> Invert Selection` :kbd:`Ctrl+I`
+:menuselection:`Edit --> Invert Selection` :kbd:`Ctrl+I` (Linux), :kbd:`Ctrl+I` (Windows), :kbd:`⌘I` (macOS)
 
     Invert the current selection.
 
@@ -269,17 +269,17 @@ The View Menu
 
     Start Slide-Show of all items in current window.
 
-:menuselection:`View --> Slideshow --> Selection` :kbd:`Alt+F9`
+:menuselection:`View --> Slideshow --> Selection` :kbd:`Alt+F9` (Linux), :kbd:`Alt+F9` (Windows), :kbd:`⌥F9` (macOS)
 
     Start Slide-Show on selected items.
 
-:menuselection:`View --> Slideshow --> With All Sub-Albums` :kbd:`Shift+F9`
+:menuselection:`View --> Slideshow --> With All Sub-Albums` :kbd:`Shift+F9` (Linux), :kbd:`Shift+F9` (Windows), :kbd:`⇧F9` (macOS)
 
     Slide-Show that recurses through the current album tree.
 
 .. _menu_mainpresentation:
 
-:menuselection:`View --> Presentation...` :kbd:`Alt+Shift+F9`
+:menuselection:`View --> Presentation...` :kbd:`Alt+Shift+F9` (Linux), :kbd:`Alt+Shift+F9` (Windows), :kbd:`⌥⇧F9` (macOS)
 
     Tool to display an advanced slide show with Album items.
 
@@ -295,7 +295,7 @@ The View Menu
 
 .. _menu_mainfullscreen:
 
-:menuselection:`View --> Full Screen Mode` :kbd:`Ctrl+Shift+F`
+:menuselection:`View --> Full Screen Mode` :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS)
 
     Switch to full screen (Return with the same keyboard shortcut).
 
@@ -311,21 +311,21 @@ The View Menu
 
 .. _menu_mainviewzoomin:
 
-:menuselection:`View --> Zoom in` :kbd:`Ctrl++,+`
+:menuselection:`View --> Zoom in` :kbd:`Ctrl++` (Linux), :kbd:`Ctrl++` (Windows), :kbd:`⌘+` (macOS)
 
     Increase preview or the thumbnail size of the currently selected Album.
 
 .. _menu_mainviewzoomout:
 
-:menuselection:`View --> Zoom out` :kbd:`Ctrl+-,-`
+:menuselection:`View --> Zoom out` :kbd:`Ctrl+-` (Linux), :kbd:`Ctrl+-` (Windows), :kbd:`⌘-` (macOS)
 
     Decrease preview or the thumbnail size of the currently selected Album.
 
-:menuselection:`View --> Fit to Window` :kbd:`Ctrl+Alt+E`
+:menuselection:`View --> Fit to Window` :kbd:`Ctrl+Alt+E` (Linux), :kbd:`Ctrl+Alt+E` (Windows), :kbd:`⌘⌥E` (macOS)
 
     Will size the item it fits snug into the window.
 
-:menuselection:`View --> Zoom to 100%` :kbd:`Ctrl+,`
+:menuselection:`View --> Zoom to 100%` :kbd:`Ctrl+,` (Linux), :kbd:`Ctrl+,` (Windows), :kbd:`⌘,` (macOS)
 
     Will show the item full size (meaning 1 item pixel is mapped exactly to 1 screen pixel) in preview mode.
 
@@ -400,15 +400,15 @@ The Tools Menu
 
     Opens the Batch Queue Manager window.
 
-:menuselection:`Tools --> Search...` :kbd:`Ctrl+F`
+:menuselection:`Tools --> Search...` :kbd:`Ctrl+F` (Linux), :kbd:`Ctrl+F` (Windows), :kbd:`⌘F` (macOS)
 
     Switches to the Search View with focus on the simple search field.
 
-:menuselection:`Tools --> Advanced Search...` :kbd:`Ctrl+Alt+F`
+:menuselection:`Tools --> Advanced Search...` :kbd:`Ctrl+Alt+F` (Linux), :kbd:`Ctrl+Alt+F` (Windows), :kbd:`⌘⌥F` (macOS)
 
     Switches to the Search View and launches the advanced search dialog.
 
-:menuselection:`Tools --> Find Duplicates` :kbd:`Ctrl+D`
+:menuselection:`Tools --> Find Duplicates` :kbd:`Ctrl+D` (Linux), :kbd:`Ctrl+D` (Windows), :kbd:`⌘D` (macOS)
 
     Leads to the **Duplicates** tab in the Similarity Search View.
 
@@ -465,7 +465,7 @@ The Import Menu
 
     All currently mounted card readers will be listed here. The function will open the same :ref:`interface <import_overview>` as the Import/Cameras menu item.
 
-:menuselection:`Import --> Add Images...` :kbd:`Ctrl+Alt+I`
+:menuselection:`Import --> Add Images...` :kbd:`Ctrl+Alt+I` (Linux), :kbd:`Ctrl+Alt+I` (Windows), :kbd:`⌘⌥I` (macOS)
 
     After asking for the source folder with the standard Open dialog of your OS the function will display the images in that folder in the same :ref:`interface <import_overview>` as the Import/Cameras menu item.
 
@@ -477,19 +477,19 @@ The Import Menu
 
     This item is only active in the Albums View.
 
-:menuselection:`Import --> Import from Google Photos` :kbd:`Alt+Shift+P`
+:menuselection:`Import --> Import from Google Photos` :kbd:`Alt+Shift+P` (Linux), :kbd:`Alt+Shift+P` (Windows), :kbd:`⌥⇧P` (macOS)
 
     Tool to download files from Google Photos web-service.
 
     See :ref:`Google Photos Import Tool <google_import>` for more information.
 
-:menuselection:`Import --> Import from SmugMug` :kbd:`Alt+Shift+S`
+:menuselection:`Import --> Import from SmugMug` :kbd:`Alt+Shift+S` (Linux), :kbd:`Alt+Shift+S` (Windows), :kbd:`⌥⇧S` (macOS)
 
     Tool to download files from SmugMug web-service.
 
     See :ref:`SmugMug Import Tool <smugmug_import>` for more information.
 
-:menuselection:`Import --> Import from remote storage` :kbd:`Alt+Shift+K`
+:menuselection:`Import --> Import from remote storage` :kbd:`Alt+Shift+K` (Linux), :kbd:`Alt+Shift+K` (Windows), :kbd:`⌥⇧K` (macOS)
 
     Tool to download files from another computer using network.
 
@@ -506,37 +506,37 @@ The Import Menu
 The Export Menu
 ---------------
 
-:menuselection:`Export --> Export to Box...` :kbd:`Ctrl+Alt+Shift+B`
+:menuselection:`Export --> Export to Box...` :kbd:`Ctrl+Alt+Shift+B` (Linux), :kbd:`Ctrl+Alt+Shift+B` (Windows), :kbd:`⌘⌥⇧B` (macOS)
 
     Tool to upload or update files to Box web-service.
 
     See :ref:`Box Export Tool <box_export>` for more information.
 
-:menuselection:`Export --> Export to Dropbox...` :kbd:`Ctrl+Alt+Shift+D`
+:menuselection:`Export --> Export to Dropbox...` :kbd:`Ctrl+Alt+Shift+D` (Linux), :kbd:`Ctrl+Alt+Shift+D` (Windows), :kbd:`⌘⌥⇧D` (macOS)
 
     Tool to upload or update files to Dropbox web-service.
 
     See :ref:`Dropbox Export Tool <dropbox_export>` for more information.
 
-:menuselection:`Export --> Export to Flickr...` :kbd:`Ctrl+Alt+Shift+R`
+:menuselection:`Export --> Export to Flickr...` :kbd:`Ctrl+Alt+Shift+R` (Linux), :kbd:`Ctrl+Alt+Shift+R` (Windows), :kbd:`⌘⌥⇧R` (macOS)
 
     Tool to upload or update files to Flickr web-service.
 
     See :ref:`Flickr Export Tool <flickr_export>` for more information.
 
-:menuselection:`Export --> Export to Google Drive...` :kbd:`Ctrl+Alt+Shift+G`
+:menuselection:`Export --> Export to Google Drive...` :kbd:`Ctrl+Alt+Shift+G` (Linux), :kbd:`Ctrl+Alt+Shift+G` (Windows), :kbd:`⌘⌥⇧G` (macOS)
 
     Tool to upload or update files to Google Drive web-service.
 
     See :ref:`Google Export Tool <google_export>` for more information.
 
-:menuselection:`Export --> Export to Google Photos...` :kbd:`Ctrl+Alt+Shift+P`
+:menuselection:`Export --> Export to Google Photos...` :kbd:`Ctrl+Alt+Shift+P` (Linux), :kbd:`Ctrl+Alt+Shift+P` (Windows), :kbd:`⌘⌥⇧P` (macOS)
 
     Tool to upload or update files to Google Photos web-service.
 
     See :ref:`Google Export Tool <google_export>` for more information.
 
-:menuselection:`Export --> Export to Imageshack` :kbd:`Ctrl+Alt+Shift+M`
+:menuselection:`Export --> Export to Imageshack` :kbd:`Ctrl+Alt+Shift+M` (Linux), :kbd:`Ctrl+Alt+Shift+M` (Windows), :kbd:`⌘⌥⇧M` (macOS)
 
     Tool to upload or update files to Imageshack web-service.
 
@@ -548,19 +548,19 @@ The Export Menu
 
     See :ref:`Imgur Export Tool <imgur_export>` for more information.
 
-:menuselection:`Export --> Export to INaturalist` :kbd:`Ctrl+Alt+Shift+N`
+:menuselection:`Export --> Export to INaturalist` :kbd:`Ctrl+Alt+Shift+N` (Linux), :kbd:`Ctrl+Alt+Shift+N` (Windows), :kbd:`⌘⌥⇧N` (macOS)
 
     Tool to upload or update files to INaturalist web-service.
 
     See :ref:`INaturalist Export Tool <inaturalist_export>` for more information.
 
-:menuselection:`Export --> Export to Onedrive` :kbd:`Ctrl+Alt+Shift+O`
+:menuselection:`Export --> Export to Onedrive` :kbd:`Ctrl+Alt+Shift+O` (Linux), :kbd:`Ctrl+Alt+Shift+O` (Windows), :kbd:`⌘⌥⇧O` (macOS)
 
     Tool to upload or update files to Onedrive web-service.
 
     See :ref:`Onedrive Export Tool <one_drive>` for more information.
 
-:menuselection:`Export --> Export to Pinterest` :kbd:`Ctrl+Alt+Shift+I`
+:menuselection:`Export --> Export to Pinterest` :kbd:`Ctrl+Alt+Shift+I` (Linux), :kbd:`Ctrl+Alt+Shift+I` (Windows), :kbd:`⌘⌥⇧I` (macOS)
 
     Tool to upload or update files to Pinterest web-service.
 
@@ -572,7 +572,7 @@ The Export Menu
 
     See :ref:`Piwigo Export Tool <piwigo_export>` for more information.
 
-:menuselection:`Export --> Export to SmugMug` :kbd:`Ctrl+Alt+Shift+S`
+:menuselection:`Export --> Export to SmugMug` :kbd:`Ctrl+Alt+Shift+S` (Linux), :kbd:`Ctrl+Alt+Shift+S` (Windows), :kbd:`⌘⌥⇧S` (macOS)
 
     Tool to upload or update files to SmugMug web-service.
 
@@ -584,7 +584,7 @@ The Export Menu
 
     See :ref:`Twitter Export Tool <twitter_export>` for more information.
 
-:menuselection:`Export --> Export to local storage` :kbd:`Ctrl+Alt+Shift+L`
+:menuselection:`Export --> Export to local storage` :kbd:`Ctrl+Alt+Shift+L` (Linux), :kbd:`Ctrl+Alt+Shift+L` (Windows), :kbd:`⌘⌥⇧L` (macOS)
 
     Tool to copy files somewhere in your computer outside your collections.
 
@@ -596,7 +596,7 @@ The Export Menu
 
     See :ref:`MediaWiki Export Tool <media_wiki>` for more information.
 
-:menuselection:`Export --> Export to remote storage` :kbd:`Ctrl+Alt+Shift+K`
+:menuselection:`Export --> Export to remote storage` :kbd:`Ctrl+Alt+Shift+K` (Linux), :kbd:`Ctrl+Alt+Shift+K` (Windows), :kbd:`⌘⌥⇧K` (macOS)
 
     Tool to upload files to another computer using network.
 
@@ -611,7 +611,7 @@ The Settings Menu
 
     Enable or disable the main digiKam toolbar.
 
-:menuselection:`Settings --> Show Menubar` :kbd:`Ctrl+M`
+:menuselection:`Settings --> Show Menubar` :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS)
 
     Enable or disable the main digiKam menu bar.
 
@@ -621,7 +621,7 @@ The Settings Menu
 
     Enable or disable the main digiKam status bar.
 
-:menuselection:`Settings --> Show Thumbbar` :kbd:`Ctrl+T`
+:menuselection:`Settings --> Show Thumbbar` :kbd:`Ctrl+T` (Linux), :kbd:`Ctrl+T` (Windows), :kbd:`⌘T` (macOS)
 
     Enable or disable the thumb-bar in the digiKam Icon-View.
 
@@ -639,7 +639,7 @@ The Settings Menu
 
     For a detailed description see the :ref:`digiKam Languages Configuration <languages_settings>` section.
 
-:menuselection:`Settings --> Configure Shortcuts...` :kbd:`Ctrl+Alt+,`
+:menuselection:`Settings --> Configure Shortcuts...` :kbd:`Ctrl+Alt+,` (Linux), :kbd:`Ctrl+Alt+,` (Windows), :kbd:`⌘⌥,` (macOS)
 
     Configure the digiKam shortcuts and manage different schemes of shortcuts.
 
@@ -663,7 +663,7 @@ The Settings Menu
 
     Find more information about the databases and database migration in the :ref:`digiKam databases <database_settings>` section.
 
-:menuselection:`Settings --> Configure digiKam...` :kbd:`Ctrl+Shift+,`
+:menuselection:`Settings --> Configure digiKam...` :kbd:`Ctrl+Shift+,` (Linux), :kbd:`Ctrl+Shift+,` (Windows), :kbd:`⌘⇧,` (macOS)
 
     Launch digiKam configure dialog.
 
@@ -674,11 +674,11 @@ The Settings Menu
 The Help Menu
 -------------
 
-:menuselection:`Help --> What's this?` :kbd:`Shift+F1`
+:menuselection:`Help --> What's this?` :kbd:`Shift+F1` (Linux), :kbd:`Shift+F1` (Windows), :kbd:`⇧F1` (macOS)
 
     Show Contextual help.
 
-:menuselection:`Help --> Find Action` :kbd:`Ctrl+Alt+I`
+:menuselection:`Help --> Find Action` :kbd:`Ctrl+Alt+I` (Linux), :kbd:`Ctrl+Alt+I` (Windows), :kbd:`⌘⌥I` (macOS)
 
     Search a menu action in application window.
 

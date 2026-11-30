@@ -19,7 +19,7 @@ This tool allows the user to upload photos to the SmugMug web-service.
 
 The tool can be used to upload a selection of images from your collection to the remote SmugMug server using the Internet.
 
-When accessing the tool for the first time from the :menuselection:`Export --> Export to SmugMug` :kbd:`Ctrl+Alt+Shift+S` menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into SmugMug:
+When accessing the tool for the first time from the :menuselection:`Export --> Export to SmugMug` :kbd:`Ctrl+Alt+Shift+S` (Linux), :kbd:`Ctrl+Alt+Shift+S` (Windows), :kbd:`⌘⌥⇧S` (macOS) menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into SmugMug:
 
 .. figure:: images/export_smugmug_login.webp
     :alt:

@@ -53,7 +53,7 @@ The Map Utils
 
 The Geolocation Editor can be used to add or edit GPS coordinates stored in picture metadata. The geo-data is stored in the image as Exif tags and the location can be displayed in an internal or external browser map. The Geolocation Editor also offers a :ref:`Reverse Geocoding <geoeditor_reverse>` tool.
 
-The Geolocation Editor can be opened from :menuselection:`Item --> Edit Geolocation` or by pressing :kbd:`Ctrl+Shift+G`. It requires at least one image to be selected, otherwise it will not open.
+The Geolocation Editor can be opened from :menuselection:`Item --> Edit Geolocation` or by pressing :kbd:`Ctrl+Shift+G` (Linux), :kbd:`Ctrl+Shift+G` (Windows), :kbd:`⌘⇧G` (macOS). It requires at least one image to be selected, otherwise it will not open.
 
 .. figure:: images/geoeditor_edit_coordinates.webp
     :alt:

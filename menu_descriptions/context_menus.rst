@@ -50,9 +50,9 @@ Preview
     * :menuselection:`Batch Queue Manager --> Add to Existing Queue`
     * :menuselection:`Rotate --> Left`
     * :menuselection:`Rotate --> Right`
-    * :menuselection:`Advanced Clipboard --> Copy Properties` (:kbd:`Ctrl+Shift+C`)
+    * :menuselection:`Advanced Clipboard --> Copy Properties` (:kbd:`Ctrl+Shift+C` (Linux), :kbd:`Ctrl+Shift+C` (Windows), :kbd:`⌘⇧C` (macOS))
     * :menuselection:`Advanced Clipboard --> Copy Properties as Text`
-    * :menuselection:`Advanced Clipboard --> Paste Properties` (:kbd:`Ctrl+Shift+V`)
+    * :menuselection:`Advanced Clipboard --> Paste Properties` (:kbd:`Ctrl+Shift+V` (Linux), :kbd:`Ctrl+Shift+V` (Windows), :kbd:`⌘⇧V` (macOS))
     * :menuselection:`Advanced Clipboard --> Copy Metadata`
     * :menuselection:`Advanced Clipboard --> Paste Metadata...`
     * :menuselection:`Move to Trash`
@@ -135,9 +135,9 @@ Thumbnails
     * :menuselection:`Cut`
     * :menuselection:`Сору`
     * :menuselection:`Paste`
-    * :menuselection:`Advanced Clipboard --> Copy Properties` (:kbd:`Ctrl+Shift+C`)
+    * :menuselection:`Advanced Clipboard --> Copy Properties` (:kbd:`Ctrl+Shift+C` (Linux), :kbd:`Ctrl+Shift+C` (Windows), :kbd:`⌘⇧C` (macOS))
     * :menuselection:`Advanced Clipboard --> Copy Properties as Text`
-    * :menuselection:`Advanced Clipboard --> Paste Properties` (:kbd:`Ctrl+Shift+V`)
+    * :menuselection:`Advanced Clipboard --> Paste Properties` (:kbd:`Ctrl+Shift+V` (Linux), :kbd:`Ctrl+Shift+V` (Windows), :kbd:`⌘⇧V` (macOS))
     * :menuselection:`Advanced Clipboard --> Copy Metadata`
     * :menuselection:`Advanced Clipboard --> Paste Metadata...`
     * :menuselection:`Rename...`

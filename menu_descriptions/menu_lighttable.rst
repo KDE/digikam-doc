@@ -25,12 +25,12 @@
 
     .. |icon_hamburger| image:: images/menu_icon_hamburger.webp
 
-    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F`, or when you **Hide Menubar** :kbd:`Ctrl+M`, the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
+    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS), or when you **Hide Menubar** :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS), the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
 
 The File Menu
 -------------
 
-:menuselection:`File --> First` :kbd:`Ctrl+Home`
+:menuselection:`File --> First` :kbd:`Ctrl+Home` (Linux), :kbd:`Ctrl+Home` (Windows), :kbd:`⌘Home` (macOS)
 
     Select first item from thumbbar.
 
@@ -42,15 +42,15 @@ The File Menu
 
     Select thumbbar item on the right of current one.
 
-:menuselection:`File --> Last` :kbd:`Ctrl+End`
+:menuselection:`File --> Last` :kbd:`Ctrl+End` (Linux), :kbd:`Ctrl+End` (Windows), :kbd:`⌘End` (macOS)
 
     Select last item from thumbbar.
 
-:menuselection:`File --> On Left` :kbd:`Ctrl+L`
+:menuselection:`File --> On Left` :kbd:`Ctrl+L` (Linux), :kbd:`Ctrl+L` (Windows), :kbd:`⌘L` (macOS)
 
     Load current selected item from thumbbar to the left preview pane.
 
-:menuselection:`File --> On Right` :kbd:`Ctrl+R`
+:menuselection:`File --> On Right` :kbd:`Ctrl+R` (Linux), :kbd:`Ctrl+R` (Windows), :kbd:`⌘R` (macOS)
 
     Load current selected item from thumbbar to the right preview pane.
 
@@ -58,15 +58,15 @@ The File Menu
 
     Opens the selected image in the digiKam :ref:`Image Editor <image_editor>`.
 
-:menuselection:`File --> Open With Default Application` :kbd:`Meta-F4`
+:menuselection:`File --> Open With Default Application` :kbd:`Meta-F4` (Linux), :kbd:`Meta-F4` (Windows), :kbd:`⌃F4` (macOS)
 
     Opens the selected item in the default application according to the mime-type set in your desktop.
 
-:menuselection:`File --> Remove item from Light Table` :kbd:`Ctrl+K`
+:menuselection:`File --> Remove item from Light Table` :kbd:`Ctrl+K` (Linux), :kbd:`Ctrl+K` (Windows), :kbd:`⌘K` (macOS)
 
     Remove the current selected item in thumbbar from the Light Table.
 
-:menuselection:`File --> Remove all items from Light Table` :kbd:`Ctrl+Shift+K`
+:menuselection:`File --> Remove all items from Light Table` :kbd:`Ctrl+Shift+K` (Linux), :kbd:`Ctrl+Shift+K` (Windows), :kbd:`⌘⇧K` (macOS)
 
     Remove all thumbbar items from the Light Table.
 
@@ -76,9 +76,9 @@ The File Menu
 
     .. note::
 
-        To **Delete permanently** a file, use :kbd:`Shift+Del`
+        To **Delete permanently** a file, use :kbd:`Shift+Del` (Linux), :kbd:`Shift+Del` (Windows), :kbd:`⇧Del` (macOS)
 
-:menuselection:`File --> Close` :kbd:`Ctrl+W`
+:menuselection:`File --> Close` :kbd:`Ctrl+W` (Linux), :kbd:`Ctrl+W` (Windows), :kbd:`⌘W` (macOS)
 
     Close digiKam Light Table.
 
@@ -93,11 +93,11 @@ The View Menu
 
 **OpenGL Image Viewer** option is the same entry available in :ref:`Main Window <menu_mainopenglviewer>`.
 
-:menuselection:`View --> Synchronize` :kbd:`Ctrl+Shift+Y`
+:menuselection:`View --> Synchronize` :kbd:`Ctrl+Shift+Y` (Linux), :kbd:`Ctrl+Shift+Y` (Windows), :kbd:`⌘⇧Y` (macOS)
 
     Synchronize the Left and Right Preview panels while reviewing image contents (Pan and Zoom).
 
-:menuselection:`View --> By Pair` :kbd:`Ctrl+Shift+P`
+:menuselection:`View --> By Pair` :kbd:`Ctrl+Shift+P` (Linux), :kbd:`Ctrl+Shift+P` (Windows), :kbd:`⌘⇧P` (macOS)
 
     Open selected item from Thumbbar in the Left Preview panel, and the next item from the Thumbbar in Right Preview panel.
 
@@ -105,19 +105,19 @@ The View Menu
 
     This menu entry host all options to change Zoom level on Left Preview panel. Possible choices are:
 
-    - **Zoom In** :kbd:`Ctrl++`.
-    - **Zoom Out** :kbd:`Ctrl+-`.
-    - **Zoom to 100%** :kbd:`Ctrl+.`.
-    - **Fit to Window** :kbd:`Ctrl+ALt+E`.
+    - **Zoom In** :kbd:`Ctrl++` (Linux), :kbd:`Ctrl++` (Windows), :kbd:`⌘+` (macOS).
+    - **Zoom Out** :kbd:`Ctrl+-` (Linux), :kbd:`Ctrl+-` (Windows), :kbd:`⌘-` (macOS).
+    - **Zoom to 100%** :kbd:`Ctrl+.` (Linux), :kbd:`Ctrl+.` (Windows), :kbd:`⌘.` (macOS).
+    - **Fit to Window** :kbd:`Ctrl+Alt+E` (Linux), :kbd:`Ctrl+Alt+E` (Windows), :kbd:`⌘⌥E` (macOS).
 
 :menuselection:`View --> Right Panel`
 
     This menu entry host all options to change Zoom level on Right Preview panel. Possible choices are:
 
-    - **Zoom In** :kbd:`Ctrl+Shift++`.
-    - **Zoom Out** :kbd:`Ctrl+Shift+-`.
-    - **Zoom to 100%** :kbd:`Ctrl+Shift+.`.
-    - **Fit to Window** :kbd:`Ctrl+Shift+E`.
+    - **Zoom In** :kbd:`Ctrl+Shift++` (Linux), :kbd:`Ctrl+Shift++` (Windows), :kbd:`⌘⇧+` (macOS).
+    - **Zoom Out** :kbd:`Ctrl+Shift+-` (Linux), :kbd:`Ctrl+Shift+-` (Windows), :kbd:`⌘⇧-` (macOS).
+    - **Zoom to 100%** :kbd:`Ctrl+Shift+.` (Linux), :kbd:`Ctrl+Shift+.` (Windows), :kbd:`⌘⇧.` (macOS).
+    - **Fit to Window** :kbd:`Ctrl+Shift+E` (Linux), :kbd:`Ctrl+Shift+E` (Windows), :kbd:`⌘⇧E` (macOS).
 
 **Color Managed View** option is the same entry available in :ref:`Main Window <menu_maincolormanaged>`.
 

@@ -30,7 +30,7 @@ This tool allows the user to upload photos to the Google web services. Two onlin
 
     For a normal Google account, the number of files which can be downloaded at a single time is currently limited to 1000.
 
-The tools can be used to upload an image collection from your computer to the remote Google server using the Internet. Use respectively the :menuselection:`Export --> Export to Google Photo` :kbd:`Ctrl+Alt+Shift+P` and by the :menuselection:`Export --> Export to Google Drive` :kbd:`Ctrl+Alt+Shift+D` menu entries to access these tools, or use the icons from the **Tools** tab in the Right sidebar.
+The tools can be used to upload an image collection from your computer to the remote Google server using the Internet. Use respectively the :menuselection:`Export --> Export to Google Photo` :kbd:`Ctrl+Alt+Shift+P` (Linux), :kbd:`Ctrl+Alt+Shift+P` (Windows), :kbd:`⌘⌥⇧P` (macOS) and by the :menuselection:`Export --> Export to Google Drive` :kbd:`Ctrl+Alt+Shift+D` (Linux), :kbd:`Ctrl+Alt+Shift+D` (Windows), :kbd:`⌘⌥⇧D` (macOS) menu entries to access these tools, or use the icons from the **Tools** tab in the Right sidebar.
 
 .. warning::
 

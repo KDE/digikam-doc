@@ -21,7 +21,7 @@ This tool allows the user to upload photos to the Dropbox web-service.
 
 The tool can be used to upload a selection of images from your collection to the remote Dropbox server using the Internet.
 
-When accessing the tool for the first time from the :menuselection:`Export --> Export to Dropbox` :kbd:`Ctrl+Alt+Shift+D` menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into Dropbox:
+When accessing the tool for the first time from the :menuselection:`Export --> Export to Dropbox` :kbd:`Ctrl+Alt+Shift+D` (Linux), :kbd:`Ctrl+Alt+Shift+D` (Windows), :kbd:`⌘⌥⇧D` (macOS) menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into Dropbox:
 
 .. figure:: images/export_dropbox_login.webp
     :alt:

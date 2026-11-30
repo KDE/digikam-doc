@@ -91,7 +91,7 @@ The status bar will indicate progress while downloading items to your computer.
 Uploading Photographs To Your Camera
 ------------------------------------
 
-To upload photographs from your computer to your camera select :menuselection:`Item --> Upload...` :kbd:`Ctrl+U` in the Import Tool menu. A standard file selection dialog will appear to select the files from your computer for copying to your camera. You can select more than one file using the standard selection methods.
+To upload photographs from your computer to your camera select :menuselection:`Item --> Upload...` :kbd:`Ctrl+U` (Linux), :kbd:`Ctrl+U` (Windows), :kbd:`⌘U` (macOS) in the Import Tool menu. A standard file selection dialog will appear to select the files from your computer for copying to your camera. You can select more than one file using the standard selection methods.
 
 .. figure:: images/camera_upload_select_items.webp
     :alt:

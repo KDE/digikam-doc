@@ -19,7 +19,7 @@ This tool allows the user to upload photos to the ImageShack web-service.
 
 The tool can be used to upload a selection of images from your collection to the remote ImageShack server using the Internet.
 
-When accessing the tool for the first time from the :menuselection:`Export --> Export to ImageShack` :kbd:`Ctrl+Alt+Shift+M` menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into ImageShack:
+When accessing the tool for the first time from the :menuselection:`Export --> Export to ImageShack` :kbd:`Ctrl+Alt+Shift+M` (Linux), :kbd:`Ctrl+Alt+Shift+M` (Windows), :kbd:`⌘⌥⇧M` (macOS) menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into ImageShack:
 
 .. figure:: images/export_imageshack_login.webp
     :alt:

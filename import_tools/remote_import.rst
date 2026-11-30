@@ -16,7 +16,7 @@
 Introduction
 ------------
 
-This tool downloads files into your collections from a remote networked computer. It is available from the :menuselection:`Import --> Import from Remote Storage...` :kbd:`Alt+Shift+K` menu entry or the corresponding icon from the **Tools** tab in the Right Sidebar.
+This tool downloads files into your collections from a remote networked computer. It is available from the :menuselection:`Import --> Import from Remote Storage...` :kbd:`Alt+Shift+K` (Linux), :kbd:`Alt+Shift+K` (Windows), :kbd:`⌥⇧K` (macOS) menu entry or the corresponding icon from the **Tools** tab in the Right Sidebar.
 
 .. figure:: images/import_remote_dialog.webp
     :alt:

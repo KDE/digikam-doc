@@ -112,10 +112,10 @@ The keyboard and mouse can be used to quickly navigate between items in the slid
         :kbd:`Space` key
 
     Slideshow Settings:
-        :kbd:`Alt+P` key
+        :kbd:`Alt+P` (Linux), :kbd:`Alt+P` (Windows), :kbd:`⌥P` (macOS) key
 
     Hide/Show Properties:
-        :kbd:`Alt+Y` key
+        :kbd:`Alt+Y` (Linux), :kbd:`Alt+Y` (Windows), :kbd:`⌥Y` (macOS) key
 
     Quit:
         :kbd:`Esc` key

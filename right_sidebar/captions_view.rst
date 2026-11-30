@@ -61,7 +61,7 @@ In the Date and Time section, which should reflect the time the photograph was t
 Labels
 ------
 
-The Rating section displays a 0...5 star rating scheme that can be used in searches and sort orders. It can be applied by a single mouse click to the 5 stars in the sidebar or with a keyboard shortcut :kbd:`Ctrl+0...5`. To rate a number of images, select them and pop-up the context menu (click with the right mouse button) to apply a common rating.
+The Rating section displays a 0...5 star rating scheme that can be used in searches and sort orders. It can be applied by a single mouse click to the 5 stars in the sidebar or with a keyboard shortcut :kbd:`Ctrl+0...5` (Linux), :kbd:`Ctrl+0...5` (Windows), :kbd:`⌘0...5` (macOS). To rate a number of images, select them and pop-up the context menu (click with the right mouse button) to apply a common rating.
 
 The labels view also allow you to assign Color and Pick tags that you can use in your workflow to classify items.
 

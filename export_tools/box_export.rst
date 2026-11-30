@@ -19,7 +19,7 @@ This tool allows the user to upload photos to the Box web-service.
 
 The tool can be used to upload a selection of images from your collections to the remote Box server using the Internet.
 
-When accessing the tool for the first time from the :menuselection:`Export --> Export to Box` :kbd:`Ctrl+Alt+Shift+B` menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into Box:
+When accessing the tool for the first time from the :menuselection:`Export --> Export to Box` :kbd:`Ctrl+Alt+Shift+B` (Linux), :kbd:`Ctrl+Alt+Shift+B` (Windows), :kbd:`⌘⌥⇧B` (macOS) menu entry, you are taken through the process of obtaining a token which is used for authentication purposes. The following dialog will popup and a browser window will be launched so you can log into Box:
 
 .. figure:: images/export_box_login.webp
     :alt:

@@ -29,7 +29,7 @@ There are four tools involving geolocation in digiKam and two in Showfoto:
 
     - The **Map** tab on the Left Sidebar is the search tool for selecting images based on their GPS data. This is also only available in digiKam.
 
-    - The :ref:`Geolocation Editor <geoeditor_overview>`, the topic of this section, is the tool to set and to edit GPS data. The Geolocation Editor is accessible via :menuselection:`Item --> Edit Geolocation...` :kbd:`Ctrl+Shift+G` (:menuselection:`File --> Edit Geolocation...` in Showfoto).
+    - The :ref:`Geolocation Editor <geoeditor_overview>`, the topic of this section, is the tool to set and to edit GPS data. The Geolocation Editor is accessible via :menuselection:`Item --> Edit Geolocation...` :kbd:`Ctrl+Shift+G` (Linux), :kbd:`Ctrl+Shift+G` (Windows), :kbd:`⌘⇧G` (macOS) (:menuselection:`File --> Edit Geolocation...` in Showfoto).
 
     - The :ref:`Map <maps_view>` tab on the Right Sidebar shows a map with a marker or a thumbnail to indicate the GPS location of the selected image. The map display is purely informative. The GPS coordinates are displayed below the map, along with the time the image was taken.
 

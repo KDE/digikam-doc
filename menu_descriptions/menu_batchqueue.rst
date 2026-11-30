@@ -25,20 +25,20 @@
 
     .. |icon_hamburger| image:: images/menu_icon_hamburger.webp
 
-    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F`, or when you **Hide Menubar** :kbd:`Ctrl+M`, the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
+    When switching into **Full-Screen Mode** :kbd:`Ctrl+Shift+F` (Linux), :kbd:`Ctrl+Shift+F` (Windows), :kbd:`⌘⇧F` (macOS), or when you **Hide Menubar** :kbd:`Ctrl+M` (Linux), :kbd:`Ctrl+M` (Windows), :kbd:`⌘M` (macOS), the main menu will be available on the right side of toolbar with the **Hamburger Button** |icon_hamburger|.
 
 The Queues Menu
 ---------------
 
-:menuselection:`Queues --> Run` :kbd:`Ctrl+P`
+:menuselection:`Queues --> Run` :kbd:`Ctrl+P` (Linux), :kbd:`Ctrl+P` (Windows), :kbd:`⌘P` (macOS)
 
     Run the current selected queue from the **Queues** stack.
 
-:menuselection:`Queues --> Run All` :kbd:`Ctrl+Alt+P`
+:menuselection:`Queues --> Run All` :kbd:`Ctrl+Alt+P` (Linux), :kbd:`Ctrl+Alt+P` (Windows), :kbd:`⌘⌥P` (macOS)
 
     Run all queues from the **Queues** stack.
 
-:menuselection:`Queues --> Stop` :kbd:`Ctrl+S`
+:menuselection:`Queues --> Stop` :kbd:`Ctrl+S` (Linux), :kbd:`Ctrl+S` (Windows), :kbd:`⌘S` (macOS)
 
     Cancel current execution from the **Queues** stack.
 
@@ -54,7 +54,7 @@ The Queues Menu
 
     Create a new **Workflow** based the settings of the current queue.
 
-:menuselection:`Queues --> Remove Items` :kbd:`Ctrl+K`
+:menuselection:`Queues --> Remove Items` :kbd:`Ctrl+K` (Linux), :kbd:`Ctrl+K` (Windows), :kbd:`⌘K` (macOS)
 
     Remove selected items from the current queue.
 
@@ -62,11 +62,11 @@ The Queues Menu
 
     Remove items already processed from the current queue.
 
-:menuselection:`Queues --> Clear Queue` :kbd:`Ctrl+Shift+K`
+:menuselection:`Queues --> Clear Queue` :kbd:`Ctrl+Shift+K` (Linux), :kbd:`Ctrl+Shift+K` (Windows), :kbd:`⌘⇧K` (macOS)
 
     Remove all items from the current queue.
 
-:menuselection:`Queues --> Close` :kbd:`Ctrl+W`
+:menuselection:`Queues --> Close` :kbd:`Ctrl+W` (Linux), :kbd:`Ctrl+W` (Windows), :kbd:`⌘W` (macOS)
 
     Close digiKam Batch Queue Manager.
 
