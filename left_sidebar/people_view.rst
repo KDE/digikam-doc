@@ -378,6 +378,34 @@ For Face Recognition, there is only one setting the user can adjust to control h
 
 - **Accuracy**: Lower accuracy settings will produce more suggestions but will increase the number of incorrect suggestions. The default setting of 7 is recommended for normal use.
 
+.. _birth_dates_settings:
+
+Birth Dates Settings
+~~~~~~~~~~~~~~~~~~~~
+
+The **Birth Dates** section controls :ref:`age-aware face recognition <age_aware_recognition>`, which uses the birth dates entered in the :ref:`Person Details <person_birth_dates>` of each person.
+
+- **Use Birth Dates (Age-Aware Recognition)**: the master switch for the whole feature, including the rule below about photos taken before a person's birth. It is on by default. When it is off, recognition behaves exactly as it does without birth dates.
+
+- **Never suggest a person for photos taken before their birth**: a firm rule. One day of leeway allows for time zones and camera clocks that are set slightly wrong.
+
+- **Only trust capture dates from metadata (ignore file dates)**: applies the firm rule only when the photo's date comes from its Exif, XMP or IPTC metadata. Scanned prints and copied files often carry the date of the scan or the copy, which could wrongly hide a correct match. Keeping this option on is recommended.
+
+- **Prefer reference photos of the person at a similar age**: when digiKam compares a face with a person's confirmed photos, photos of that person at a similar age count a little more.
+
+- **Age influence**: how much age can matter, from 0% to 50%, with 25% by default. At 25%, a reference photo taken at a very different age keeps at least 75% of its weight. Age only adjusts confidence; it never rules out a match on its own.
+
+Unchecking **Prefer reference photos of the person at a similar age**, or setting **Age influence** to 0%, turns off only the age weighting. The rule about photos taken before a person's birth keeps working until you uncheck **Use Birth Dates (Age-Aware Recognition)**.
+
+.. figure:: images/left_sidebar_faces_settings_birthdates.webp
+    :alt:
+    :align: center
+    :width: 300px
+
+    The digiKam Face Management Birth Dates Settings View
+
+These settings apply to every workflow: **Scan new images**, **Scan all images** and **Recognize faces only**. A change takes effect at the next scan, without restarting digiKam.
+
 Work on all processor cores
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
@@ -385,6 +413,67 @@ Face detection and face recognition can be time-consuming tasks depending on the
 
 .. tip::
    Because of technical limitations on Windows, multi-core support for MariaDB databases does not perform well. For better performance, we recommend using a SQLite database instead.
+
+.. _age_aware_recognition:
+
+Age-Aware Recognition
+---------------------
+
+digiKam can use the birth dates of the people in your collection, together with the capture date of each photo, to improve face suggestions. It does this in two ways:
+
+- **A firm rule**: a person is never suggested for a photo taken before they were born.
+
+- **A gentle preference**: confirmed photos of a person at a similar age count a little more when digiKam compares faces.
+
+People without a birth date are handled exactly as before. To use the feature, enter birth dates in the :ref:`Person Details <person_birth_dates>` of the people concerned, then choose the options in the :ref:`Birth Dates settings <birth_dates_settings>`.
+
+When a Birth Date Changes
+~~~~~~~~~~~~~~~~~~~~~~~~~
+
+When you save a new or changed birth date, digiKam checks the unconfirmed suggestions of that person in the background. Any suggestion on a photo taken before the new birth date goes back to **Unknown**. This usually takes a few moments, but it can take longer for a person with very many unconfirmed suggestions.
+
+- Confirmed faces are never changed. If a confirmed face predates the birth date, either the birth date or the photo date is probably wrong, and the decision is left to you.
+
+- Moving a birth date earlier does not restore suggestions that were removed before. Run **Recognize faces only** again to get fresh suggestions.
+
+Example
+~~~~~~~
+
+This example uses a family collection from 2004 to 2014 with two brothers who looked alike as babies. The younger brother was born on 2009-11-09.
+
+- **Birth dates off**: the younger brother got 234 suggestions. Many of them were on photos from 2005 to early 2009, taken before he was born, which show his older brother.
+
+- **Birth dates on**: he got 28 suggestions, all on photos taken after his birth. The earlier photos went back to his older brother.
+
+- **Birth date moved to 2014**: his earlier suggestions were removed, and his confirmed faces stayed untouched.
+
+Why Some Same-Age Suggestions Remain
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+Because the age preference is gentle, siblings who looked alike at the same age can still be confused. This is most likely when one child has many confirmed photos at a given age and the other has only a few. digiKam then follows the stronger set of examples, even with birth dates set.
+
+To improve this, confirm more photos of each person at the ages that get mixed up, especially in early childhood, and then run **Recognize faces only** again. Each confirmed photo gives digiKam a better reference for how that person looked at that age.
+
+Current Limitations
+~~~~~~~~~~~~~~~~~~~
+
+- **Automatic suggestions only**: the birth date checks apply only to suggestions made by a face scan. Names that you assign to faces by hand are never checked or changed. This is a deliberate design decision.
+
+- **Capture dates**: the feature depends on the capture date of each photo. With **Only trust capture dates from metadata** on, photos without a date in their metadata, such as many scans, screenshots and edited copies, are not filtered by the birth date rule. Setting the correct date with the :ref:`Time Adjust <time_adjust>` tool, from :menuselection:`Item --> Adjust Time & Date`, gives the feature a date to use.
+
+- **Birth dates only**: there is no date of death or last seen date, so nothing stops a person from being suggested for photos taken after their death.
+
+- **Close ages**: twins and siblings close in age get little help, because their ages in any photo are the same or nearly the same.
+
+- **Few reference photos**: a person with only a few confirmed photos at a given age may still lose to a look-alike relative with many photos at that age.
+
+- **Approximate dates**: a wide uncertainty on an approximate birth year weakens the firm rule, since digiKam uses the earliest possible date.
+
+- **Rechecks**: after a birth date change, only unconfirmed suggestions are rechecked, and confirmed faces that predate the birth date are not flagged in the interface. There is no maintenance tool yet to recheck the whole collection at once.
+
+- **Face training after migration**: :ref:`Database Migration <database_migration>` copies birth dates, but not the face recognition training. Rebuild it afterwards with :menuselection:`Tools --> Maintenance...`, by checking **Face engine management** and then **Rebuild all training data**.
+
+- **Varying counts**: **Recognize faces only** processes only the images that still have unknown faces, so the number of suggestions can vary a little between runs.
 
 Special Cases
 -------------

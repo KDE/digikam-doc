@@ -62,7 +62,7 @@ You can delete a tag by clicking with the right mouse button on the tag you want
 
 You can move the position of a tag within the tree by dragging and dropping it into the desired position. A menu will appear giving you the option to **Move** the tag. This works in both the left and right sidebars. A tag can only be in one place in the tree at a time.
 
-You can set the Tag Properties by clicking with the right mouse button on a tag and selecting **Properties...**. The Tag Properties allow you to change the name of the tag, the icon used in the Tag tree and the shortcut.
+You can set the Tag Properties by clicking with the right mouse button on a tag and selecting **Properties...**. The Tag Properties allow you to change the name of the tag, the icon used in the Tag tree and the shortcut. For people, the dialog also shows the :ref:`Person Details <person_birth_dates>` used by age-aware face recognition.
 
 .. figure:: images/left_sidebar_tag_properties.webp
     :alt:
@@ -125,6 +125,37 @@ A more viable solution would be to replace the *Zoo Animal* branch by a single t
 
 - Wild
 - Zoo
+
+.. _person_birth_dates:
+
+Person Details
+~~~~~~~~~~~~~~
+
+For tags in the **People** hierarchy, the Tag Properties dialog also shows a **Person Details** section. Open it by clicking with the right mouse button on a person in the **People** view and selecting **Properties...** from the context menu. The section appears only for people that already exist, not while you create a new tag.
+
+The birth date entered here is used by :ref:`age-aware face recognition <age_aware_recognition>`. The **Birth date** list sets how well the date is known:
+
+- **Unknown**: no birth date. Age checks are off for this person. This is the default, and such people are handled exactly as before.
+
+- **Exact date**: the full date of birth.
+
+- **Year only**: only the year of birth is known.
+
+- **Approximate year**: a best guess with an **Uncertainty** of up to 50 years, for example 1948 with an uncertainty of 3 years.
+
+Birth dates can be entered from 1800 up to today. With an approximate year, digiKam always uses the earliest possible birth date, so an uncertain entry can never wrongly rule out a correct match.
+
+**Priority individual (for example immediate family)** gives this person's reference photos slightly more weight during recognition, about 5% by default. It is meant for the people who make up most of a collection.
+
+A summary line at the bottom of the section confirms what digiKam will do, for example **Never suggested for photos taken before 1990-05-14. 36 years old today.** The date is shown in the date format of your system.
+
+.. figure:: images/left_sidebar_tag_person_details.webp
+    :alt:
+    :align: center
+
+    The Person Details Section of the Tag Properties Dialog
+
+Birth dates are stored in the digiKam database with the person's tag. They work with every supported database type, and :ref:`Database Migration <database_migration>` copies them with the rest of your data.
 
 
 .. _tag_manager:
