@@ -163,74 +163,11 @@ You can review information decoded by ExifTool for the selected image in the Exi
     The Metadata View from the Right Sidebar Displaying ExifTool Information
 
 
-.. _copy_paste_metadata:
+.. _copy_paste_metadata_redirect:
 
 Copy and Paste Metadata
 -----------------------
 
-digiKam allows you to copy embedded file metadata (EXIF, IPTC, and XMP) from one image and selectively paste it onto one or more target images, or across an entire album. This feature complements the :ref:`item properties clipboard <copy_paste_properties>` by operating directly on the file metadata layer via the powerful MetaEngine/DMetadata backend.
+digiKam supports selectively copying embedded file metadata (EXIF, IPTC, and XMP) from one image and pasting it onto other items, external text editors, or across an entire album with strict whitelist safety discipline.
 
-Ways to Copy and Paste Metadata:
-
-1. **Context Menu:** Right-click on an image in the thumbnail Icon-View or Preview mode and choose :menuselection:`Advanced Copy/Paste --> Copy Metadata`. Then select one or more target images, right-click, and choose :menuselection:`Advanced Copy/Paste --> Paste Metadata...`.
-2. **Main Menu:** The actions are also available from the main application menu under :menuselection:`Edit --> Copy Metadata` and :menuselection:`Edit --> Paste Metadata...`.
-3. **Pasting to External Editors as Plain Text:** In addition to internal metadata transfer, triggering :menuselection:`Copy Metadata` automatically populates the operating system clipboard with a human-readable plain-text summary of all discoverable metadata tags (`tagKey: value`). You can paste this text directly into external applications such as Kate, text editors, email clients, or command-line scripts without needing a separate action.
-4. **Drag and Drop to Items:** In the thumbnail Icon-View, click and drag a source image onto a target image (or over multiple selected target images). From the pop-up menu that appears upon drop, choose :menuselection:`Assign Metadata Here...` to open the selective paste dialog.
-5. **Drag and Drop to Album:** Drag a source image and drop it onto an album folder in the left sidebar album tree view. From the pop-up menu, select :menuselection:`Assign Metadata to Album...`. digiKam opens the metadata paste dialog and applies the selected tags across all items contained in the target album.
-
-The Whitelist Principle
-~~~~~~~~~~~~~~~~~~~~~~~
-
-To prevent metadata corruption and ensure data integrity, digiKam enforces a strict **whitelist principle**:
-
-* **Allowed (Descriptive & Attribution Tags):** Only descriptive, attribution, and rights metadata can be copied between items:
-  - **Content & Captions:** Titles, descriptions, captions, headlines, user comments, and special instructions.
-  - **Attribution & Rights:** Authors, photographers, byline, credit, copyright notices, usage terms, and creator contact information.
-  - **Keywords & Subjects:** Localized tags, keywords (IPTC / XMP Bag), and subject codes.
-  - **Location & Geolocation:** Country, state/province, city, sublocation, intellectual genre, and GPS coordinates (latitude, longitude, altitude).
-  - **Creation Timestamps:** Original capture and digitization dates (:code:`Exif.Photo.DateTimeOriginal`, :code:`Xmp.photoshop.DateCreated`).
-* **Excluded (Capture Conditions & File Properties):** Hardware exposure settings (shutter speed, aperture, ISO, focal length, flash, metering mode, white balance), camera make and model, image dimensions/orientation, file modification dates (:code:`Exif.Image.DateTime`), camera manufacturer makernotes (Canon, Nikon, Sony, etc.), and agency transmission envelopes are strictly forbidden, as copying them would record false physical properties about the target image.
-
-Selective Paste Metadata Dialog
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-.. figure:: images/right_sidebar_paste_metadata.webp
-    :alt:
-    :align: center
-
-    The Selective Paste Metadata Dialog
-
-When pasting metadata, digiKam displays the **Paste Metadata** dialog containing all whitelisted tags discovered in the source image:
-
-* **Tag Selection:** Each tag is displayed with its standard Exiv2 key name (e.g. :code:`Exif.Image.Artist`, :code:`Xmp.dc.title`), data type, and preview value. You can selectively check only the specific tags you wish to transfer.
-* **Selection Controls:** Use :guilabel:`Select All`, :guilabel:`Select None`, or :guilabel:`Invert Selection` to quickly adjust your tag selection.
-* **Search Bar:** Quickly filter the displayed tags by key name or description.
-* **Help:** Opens the digiKam online handbook directly to this documentation section.
-
-Merge Semantics and Multi-Container Synchronization
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-The paste operation employs non-destructive **selective merge** semantics:
-
-* **Selective Merge:** Only the tags explicitly checked in the dialog are updated on target files. Unselected tags, preexisting camera hardware tags, and untouched containers on the target files remain completely preserved.
-* **Multi-Container Coherence:** Where standard fields exist across multiple containers (such as capture date across EXIF, IPTC, and XMP, or localized titles and comments with language qualifiers), digiKam's high-level synchronization helpers update all corresponding representations synchronously to ensure format coherence.
-* **Format Capability Filtering:** Target files are evaluated before writing. If a target file format does not support a specific metadata container (for example, formats without IPTC support), unsupported tags are safely skipped without failing the rest of the batch. Audio and video files are excluded from image metadata pasting.
-* **Sidecar and Storage Behavior:** Changes are written honoring your digiKam :ref:`Metadata Settings <metadata_settings>`:
-  - If XMP sidecar writing is enabled, changes are automatically written to companion :file:`.xmp` sidecars.
-  - If embedded metadata writing is enabled, tags are persisted directly into the image files.
-  - Lazy synchronization queues file writes according to the active configuration.
-* **Database & Map View Refresh:** When GPS geolocation tags are pasted, digiKam immediately updates the target item's position in the database. The Map View and right sidebar metadata panels automatically refresh to display the newly assigned geographic coordinates.
-
-Multi-Item Selection Behaviors
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-digiKam handles metadata copying and pasting predictably across single and multiple selections:
-
-* **One-to-Many (1 -> N):**
-  When you copy metadata from a single source image and select multiple target images before choosing :menuselection:`Paste Metadata...`, the selective dialog appears once for the entire batch. Once you confirm your tag selection, digiKam iteratively applies the chosen metadata across all target files in a background worker thread. A progress notification is displayed in the bottom-right corner while the batch is processed in the background, ensuring the user interface remains fully responsive. Target file format capabilities and sidecar settings are evaluated individually for each destination item.
-
-* **Many-to-One (N -> 1):**
-  The metadata clipboard is designed as a single-source operation to prevent contradictory or conflicting metadata payloads. If multiple source images are selected when triggering :menuselection:`Copy Metadata`, digiKam takes the currently focused item (or the first selected item in the list) as the authoritative source of metadata. When you subsequently paste onto a single target image, that source item's metadata tags are transferred.
-
-* **Many-to-Many (N -> N):**
-  When multiple images are selected during copy and multiple images are selected during paste, the clipboard takes the first/current item from the source selection as the single payload and applies it in batch across all selected target items, showing the progress notification.
+For complete details on the metadata clipboard, the whitelist principle, container synchronization, and multi-selection behaviors, see the :ref:`Copy and Paste Properties and Metadata <copy_paste_metadata>` section in the Image View chapter.

@@ -105,58 +105,11 @@ The Information view allows you to assign a template of textual information to m
 
 For more details about Templates, see the description of the :ref:`Template Settings <templates_settings>` section.
 
-.. _copy_paste_properties:
+.. _copy_paste_properties_redirect:
 
 Copy and Paste Properties
 -------------------------
 
-digiKam provides an easy and flexible way to copy properties (rating, color and pick labels, capture date and time, assigned tags, titles and captions, and metadata template) from one image and apply them to one or more other images, or to an entire album.
+digiKam allows copying and pasting item properties (such as tags, ratings, color and pick labels, timestamps, and captions) directly between images, or assigning them to an entire album via the clipboard and drag-and-drop.
 
-Ways to Copy and Paste Item Properties:
-
-1. **Context Menu:** Right-click on an image in the thumbnail Icon-View or Preview mode and choose :menuselection:`Advanced Copy/Paste --> Copy Properties` (or press :kbd:`Ctrl+Shift+C`). Then select one or more target images, right-click, and choose :menuselection:`Advanced Copy/Paste --> Paste Properties` (or press :kbd:`Ctrl+Shift+V`).
-2. **Main Menu:** The actions are also available from the main application menu under :menuselection:`Edit --> Copy Properties` and :menuselection:`Edit --> Paste Properties`.
-3. **Copy Properties as Text:** In addition to internal property copying, digiKam provides :menuselection:`Advanced Copy/Paste --> Copy Properties as Text` (in the context menu and Edit menu). This action formats the item's properties into a human-readable list and copies it to the system clipboard as plain text, allowing you to paste it into external text editors (such as Kate), notes, or command-line scripts. Standard image file copy/paste across albums is fully preserved alongside this feature.
-4. **Drag and Drop to Items:** In the thumbnail Icon-View, drag one or more source images and drop them onto a target image (or over a selection of target images). From the drop pop-up menu, select :menuselection:`Assign Properties Here...`.
-5. **Drag and Drop to Album:** Drag a source image and drop it onto an album folder in the left sidebar album tree view. From the pop-up menu, select :menuselection:`Assign Properties to Album...`. digiKam opens the paste dialog clearly stating the target album name and the exact count of items that will be affected before you confirm. The assignment is then processed safely in the background.
-
-Selective Paste Dialog
-~~~~~~~~~~~~~~~~~~~~~~
-
-.. figure:: images/right_sidebar_paste_properties.webp
-    :alt:
-    :align: center
-
-    The Selective Paste Properties Dialog
-
-When pasting properties or dropping items, digiKam presents the **Paste Properties** dialog. The dialog features a clear, checkable 3-column table showing each **Property**, the **Amount** of items to apply, and preview **Values**:
-
-* **Rating:** Apply the 0...5 star rating. If the source item is unrated, this option defaults to unchecked to prevent accidental clearing of existing ratings on target images.
-* **Color and Pick Labels:** Apply pick flags and color labels.
-* **Date and Time:** Synchronize capture timestamps. By default, this option is unchecked with an explanatory tooltip to preserve the original capture timestamps of the target photos unless explicitly intended.
-* **Tags:** Assign all tags from the source item. Tags are translated via the database cache for portability across different environments.
-* **Titles and Captions:** Copy localized titles and captions, preserving authors, dates, and language annotations.
-* **Metadata Template:** Apply the metadata template.
-
-The dialog provides convenient selection controls:
-
-* :guilabel:`Select All`: Checks all available properties.
-* :guilabel:`Select None`: Unchecks all properties.
-* :guilabel:`Invert Selection`: Toggles the checked state of all properties.
-* :guilabel:`Help`: Opens the online documentation directly to this section.
-
-Only the selected properties are applied to the target images. Any unchecked attributes on the target images remain completely untouched. When the "Write metadata to files" option is enabled in digiKam settings, the changes are automatically synchronized with the file's embedded metadata and XMP sidecars.
-
-Multi-Item Selection Behaviors
-~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-
-digiKam manages property transfers consistently regardless of how many images are selected during the copy and paste operations:
-
-* **One-to-Many (1 -> N):**
-  When properties are copied from a single image and multiple target images are selected prior to pasting, the **Paste Properties** dialog is presented once for the entire selection. Upon confirmation, all chosen properties (rating, labels, date and time, tags, captions, and templates) are applied iteratively across all target images in a background task. A progress notification is displayed in the bottom-right corner while the batch is processed in the background, ensuring that applying properties to large batches of images does not block the application.
-
-* **Many-to-One (N -> 1):**
-  The item properties clipboard operates as a single-source mechanism to avoid ambiguous or contradictory property assignments. If multiple images are selected when you trigger :menuselection:`Copy Properties`, digiKam takes the currently focused image (or the first image in the selection) as the authoritative reference source. When pasting to a single target image, that source item's properties are transferred.
-
-* **Many-to-Many (N -> N):**
-  If multiple images are selected during copy and multiple images are selected during paste, the clipboard uses the primary/first item of the source selection as the template and applies it in batch across all selected target images, displaying the progress notification.
+For complete documentation on how to use the advanced clipboard, the selective paste dialog, and multi-item batch selection behaviors, see the :ref:`Copy and Paste Properties and Metadata <copy_paste_properties>` section in the Image View chapter.
