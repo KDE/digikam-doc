@@ -249,7 +249,7 @@ Once you have assigned a tag to a few photographs, you can have digiKam try to m
 
     The digiKam Face Management Icon-View with newly recognized faces with a suggested tag of **Adam**.
 
-Face Recognition is faster than Face Detection but it still makes sense to use the **Search-in** tab to restrict the scan to certain albums or tags in the Albums tab, such as the **Unknown** tag. See the :ref:`Seach-in <search_in_tab>` tab.
+Face Recognition is faster than Face Detection but it still makes sense to use the **Search-in** tab to restrict the scan to certain albums or tags in the Albums tab, such as the **Unknown** tag, or to specific file types using the file type filter. See the :ref:`Search-in <search_in_tab>` tab.
 
 .. figure:: images/left_sidebar_faces_tag_validate_iconview.webp
     :alt:
@@ -271,8 +271,10 @@ By default, faces are categorized based on their name. You can change this behav
 .. note::
     digiKam does not keep a record of rejected faces. The same face might be suggested in future recognition scans. To avoid this, you can either label the face with a new name or choose to **ignore** it.
 
-How recognition works
-~~~~~~~~~~~~~~~~~~~~~
+.. _how_recognition_works:
+
+How Recognition Works
+---------------------
 
 Face recognition in digiKam is cumulative. When more faces are confirmed to a tag name, digiKam can find more faces that are similar. When first building your library, it may take several recognition scans of your library to recognize all of the similar detected faces. This allows digiKam to learn different aspects of faces, and helps it to recognize the same person at different ages.
 
@@ -306,6 +308,29 @@ The **Search-in** tab lets you choose which albums and image tags to include in 
     :width: 300px
 
     The digiKam Face Management Search-in View
+
+The **Search-in** tab also provides a file type filter. By default, the
+**All file types** option is enabled and the scan processes every item found
+in the selected albums and tags, which is the recommended behavior for normal
+use. Uncheck this option to restrict the scan to specific file formats.
+
+When the option is unchecked, a list of the image file types registered in
+the database is displayed, each one with the number of items of that format.
+Only the items whose file type is checked in the list are scanned for faces.
+If you uncheck the last checked file type, the **All file types** option is
+automatically selected again, so a scan is never silently reduced to nothing.
+
+This filter is especially useful when the collection contains grouped pairs of
+the same shot, for example RAW and JPEG files. Scanning both files of each pair
+doubles the scan time and produces every face twice in the results. Restricting
+the scan to a single file type, typically JPEG, processes each shot only once.
+
+.. note::
+
+    Items passed explicitly to a scan, for example a selection sent from the
+    icon-view, are never filtered: an explicit selection is always scanned
+    whatever its file type. The file type filter only applies to the items
+    collected from the albums and tags selected in the **Search-in** tab.
 
 
 .. _settings_tab:
