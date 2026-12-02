@@ -76,6 +76,8 @@ This view supports editing of camera time-stamp properties.
     - **Digitization date and time**: this checkbox allows you to edit the date and time when the image was stored as digital data. If, for example, an image was captured by a digital still camera and at the same time the file was recorded, then Original and Digitization date and time will have the same values. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date.
     - **Digitization sub-second**: this checkbox allows you to edit the fractions of seconds for the date and time when the image was stored as digital data.
 
+The sub-second fields accept only digits, which represent the decimal part of the seconds. Leading zeros are significant: ``05`` means 0.05 seconds, while ``5`` means 0.5 seconds. If a sub-second checkbox is enabled but its field is left empty, no value is stored in the file.
+
 .. figure:: images/metadata_editor_exif_date.webp
     :alt:
     :align: center
