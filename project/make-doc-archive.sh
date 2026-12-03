@@ -39,6 +39,8 @@ echo ">> Creating ${ARCHIVE} from ${SRC_DIR} (branch ${BRANCH}, commit ${COMMIT}
 tar -cJf "$OUT_DIR/${ARCHIVE}" \
     --exclude='./.git' \
     --exclude='./build' \
+    --exclude='./locale' \
+    --exclude='./LICENSE' \
     --exclude='*.webp' \
     -C "$SRC_DIR" .
 
