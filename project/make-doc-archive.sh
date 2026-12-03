@@ -15,9 +15,8 @@
 # Example:
 #   ./make-doc-archive.sh /home/gilles/devel/GIT/digikam-doc ~/digikam-doc-blocks
 #
-# Then upload to Vibe: the manifest first, then the .part.NN.txt blocks in
-# numeric order. Vibe decodes, checks the global sha256 and the tar integrity
-# before storing the archive in the digikam-project topic.
+# Script generate the manifest the .part.NN.txt blocks in
+# numeric order.
 
 set -euo pipefail
 
