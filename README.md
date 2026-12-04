@@ -322,7 +322,7 @@ This git workflow is well [documented in this page](https://johneverettcase.com/
 
 - Always use **White Balance** color theme to take screenshots. Select theme from **Settings/Themes** menu.
 
-- Always use **Breeze** widget style and icon theme. Select widget/icon theme from **Setup/Miscs/Appearance** configuration dialog page.
+- Always use **Breeze** widget style and icon theme. Select the widget style from **Setup/Miscs/Appearance** configuration dialog page. The icon theme follows the desktop settings: use Breeze in the desktop configuration.
 
 - No face/people present as possible in photo hosted in screenshots.
 

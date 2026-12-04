@@ -164,7 +164,9 @@ The **Widget style** option selects the default application window decoration an
 
     Even if different widget styles are available, the **Breeze** style gives the best experience on all desktops. It's highly recommended that you do not change this value.
 
-The **Icon theme** option selects the default application icon theme. Theme availability is operating-system dependent. The **Breeze** icons-set is generally the best choice for all operating systems.
+.. note::
+
+    There is no dedicated icon theme option anymore. Under Linux the icon theme is managed by the desktop settings, and in the Windows, macOS and AppImage packages the bundled Breeze icon themes follow the color scheme darkness automatically.
 
 Finally, the **Application font** option customizes the font used everywhere in the application. Note that extra options also exist for customizing fonts for the :ref:`album tree-view <treeview_font>`, the :ref:`icon-view <iconview_font>`, and the :ref:`tooltip <tooltip_font>`.
 

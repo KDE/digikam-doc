@@ -629,7 +629,7 @@ The Settings Menu
 
 :menuselection:`Settings --> Themes`
 
-    Choose from a list (sub-menu) of predefined color themes for the appearance of digiKam.
+    Choose a color theme for the appearance of digiKam: follow the system color scheme (the default), select one of the color themes embedded in digiKam, or pick another color scheme installed on the machine from the **More themes...** sub-menu.
 
     For a detailed description see the :ref:`digiKam Themes Configuration <theme_settings>` section.
 
