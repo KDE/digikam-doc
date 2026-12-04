@@ -235,6 +235,17 @@ In addition to tagging auto-detected faces, you can manually add a face region:
 
         In the :ref:`Miscs Behavior <behavior_settings>` view of the configuration dialog, an option can be turned on to only populate the tags tree-view with the face tags assigned to a face while you enter a name.
 
+Unusable Face Regions
+~~~~~~~~~~~~~~~~~~~~~
+
+Your photos may already contain face regions in their metadata, which digiKam reads when it scans the files. A region is unusable if it is smaller than one pixel or far too large, or if digiKam cannot read the image. Starting with **digiKam 9.3.0**, an unusable region does not create a face tag:
+
+- If the region has a name, digiKam only assigns it to the image as a regular tag. You will find the person in the **Tags** tab of the left sidebar, but there is no face tag for them on this image in the **People** view.
+
+- If the region has no name, it is skipped.
+
+Older versions could save such regions as face tags, which may for example show the whole image as a thumbnail under **Unknown**. They are not removed automatically. To remove one, hover over its thumbnail in the **People** view and click the delete button in the top-right corner. Your other face tags on the image are not affected. However, if you had already ignored several of these on one image, or given them the same name, they may be removed together.
+
 .. _face_recognition:
 
 Face Recognition
