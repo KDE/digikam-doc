@@ -39,6 +39,14 @@ The **Behavior** tab contains many of the options for color management within di
 
 If color management is enabled, then you must select a **Working Color Space** profile. Choices include linear profiles such as sRGB, ECI-RGB, LStar-RGB, Adobe-RGB and CIE-RGB, among others. If you want to print your images, you may want to opt for Adobe RGB. If your images are only for display on the web, sRGB is a better choice. (Adobe RGB will be displayed slightly dull in non-color managed enabled software such as browsers.) However, you can change this profile at any time by selecting another profile, therefore Adobe RGB can be a good choice for storing and image handling as you can always change it to sRGB before releasing an image for your blog. Note: Do not use non-linear profiles as they will change the color balance of your images.
 
+.. note::
+
+    **System Monitor Profile Detection vs. Working Color Space and Manual Selection:** Selecting a **Working Color Space** defines how digiKam stores and edits pixel colors internally and operates independently of your monitor profile. For display on your screen, automatic desktop detection always takes priority over the manual **Monitor profile** selector in the **Profiles** tab:
+
+    - Under **Wayland compositors with native color management** (such as KDE Plasma 6 / KWin), the desktop compositor converts window contents to your monitor's profile, so digiKam renders to the compositor's sRGB target and disables manual monitor selection to prevent double color conversions.
+    - Under **X11**, **Windows**, **macOS**, and **Wayland compositors using ``colord``**, any monitor profile configured in your desktop settings overrides the manual selector.
+    - The manually selected **Monitor profile** in the **Profiles** tab is used only as a fallback when no compositor-managed pipeline or desktop display profile is provided (and your saved manual selection stays preserved in configuration even when system management overrides it). If neither provides a profile, digiKam defaults to sRGB.
+
 The three next sections of this view set digiKam's color management behaviors for when an image is loaded:
 
     - **When the profile of an image does not match the working color space**: digiKam provides two options:
@@ -76,9 +84,15 @@ The **Profiles** tab includes options for setting the ICC Color Profiles for you
 
     The Color Management Profiles Configuration Page
 
-The **Monitor profile** option allows you to select the color profile for your screen.
+The **Monitor profile** option selects the fallback color profile for your screen when your desktop environment does not supply one automatically. When digiKam receives a profile from desktop color settings (under X11, ``colord``, Windows, or macOS), the selector displays ``Monitor Profile From System Settings``. On Wayland desktops advertising native compositor color management (``wp_color_manager_v1``), the selector is disabled and shows ``Managed by your desktop (Wayland color management)`` alongside an explanatory note, and the adjacent information button reports the compositor target profile (**sRGB (Pure Gamma 2.2)**); any previously saved manual monitor profile remains preserved in your configuration. See :ref:`Automatic Monitor Profile Detection <automatic_monitor_profile_detection>` for full details.
 
-The **Use color managed view** is an alternative to using desktop color management. Your image in the editor will be color managed, not your image on the monitor will not be color managed. You can change this option at any time. This can slow down rendering of the image, depending on the speed of your computer.
+.. figure:: ../color_management/images/cm_wayland_monitor_profile.webp
+    :alt:
+    :align: center
+
+    The Monitor Profile Settings Disabled When Wayland Compositor Color Management Is Active
+
+Enable **Use color managed view in editor** to apply display color management when viewing images in the Image Editor (rendering from your working color space to your active monitor profile, or to the Wayland compositor target on compositor-managed desktops), rather than leaving on-screen colors unmanaged. You can toggle this option at any time (for example with :kbd:`F12`). Enabling it can slow down image rendering slightly, depending on the speed of your computer.
 
 **Use color managed view for previews and thumbnails**: Enable this option to also use color management to render previews and thumbnails in Icon-View, Light-Table, and the Import Tool.
 
@@ -86,7 +100,7 @@ The **Default Input color profile** should match the camera make and model you a
 
 The **Output device profile** should match the profile for your output device, usually your printer. This profile is also used to do a :ref:`soft proof <soft_proof>`, so you will be able to preview how an image will be rendered on an output device. Assuming you have the right profiles, it enables you to emulate how your image will render for a particular device. It is particularly useful before printing, because your printer has a smaller gamut than your camera and some printed colors might look saturated. Soft proofing allows you to see and fix any problems manually, before wasting your ink.
 
-The **Color Profiles Repository**: digiKam looks for ICC profiles in a number of default locations e.g. :file:`/usr/share/color/icc`. Set this to the folder where you store extra profiles e.g. :file:`/home/user/.color/icc`, and digiKam will scan these folders when starting up.
+The **Color Profiles Repository**: digiKam looks for ICC profiles in a number of default locations such as :file:`/usr/share/color/icc/` and :file:`~/.local/share/color/icc/`. Set this to an extra folder where you store personal profiles (for example :file:`~/.color/icc/` or a custom directory), and digiKam will scan it at startup.
 
 Advanced Settings
 -----------------

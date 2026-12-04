@@ -69,14 +69,14 @@ You may be surprised that there is a difference between calibrating a monitor an
 
 In contrast to calibration, the process of creating a profile is a characterization of the device that does not involve making any changes or adjustments to the device. Rather it is a measurement process that results in a file that contains a precise mathematical description of the device's color and tonality characteristics. This file is an **ICC profile**. These characteristics include the transfer function from the device's color space to a standardized absolute color space (this is called a Profile Color Space in an ICC profile), the device's **white point**, **black point**, **primaries** and other information. Displays are normally characterized (profiled) in their calibrated state.
 
-Calibrating your monitor technically is not really part of color management. But obviously a properly profiled monitor is a prerequisite for a color-managed workflow. This manual does not cover the important topics of how to calibrate and profile a monitor. The documents available at `Argyll <http://www.argyllcms.com/>`_ are very good and highly recommended reading. To use this software to calibrate and/or profile your monitor, you will need a spectrophotometer. A spectrophotometer (sometimes called a *spider*) is a device for measuring the RGB values of color patches projected onto the monitor screen by calibration/profiling software such as Argyll. The Argyll website maintains an up-to-date list of supported spectrophotometers.
+Calibrating your monitor technically is not really part of color management. But obviously a properly profiled monitor is a prerequisite for a color-managed workflow. This manual does not cover the important topics of how to calibrate and profile a monitor. The documents available at `Argyll <https://www.argyllcms.com/>`_ are very good and highly recommended reading. To use this software to calibrate and/or profile your monitor, you will need a measurement instrument — either a **colorimeter** (such as a Datacolor *Spyder* or Calibrite/X-Rite device) or a **spectrophotometer**. These devices measure the RGB values of color patches projected onto the monitor screen by calibration/profiling software such as ArgyllCMS (often used with a graphical front-end like DisplayCAL). The Argyll website maintains an up-to-date list of supported colorimeters and spectrophotometers.
 
 Calibrating your Monitor
 ------------------------
 
-There are various methods given on the Internet for calibrating a monitor without using a spectrophotometer. These *eye-ball* methods are better than not calibrating your monitor at all, and depending your eyeball and your monitor, can produce quite usable results. But the eye-ball methods are not a true substitute for a properly calibrated and profiled monitor. For the record, calibrating and profiling a monitor with a spectrophotometer, though intimidating at first, is not difficult. Spectrophotometers can be obtained for well under 100€. (If you opt for a more expensive model, make sure you are paying for a better piece of hardware, rather than just a more fully-featured accompanying bit of manufacturer's software that won't run under Linux).
+There are various methods given on the Internet for calibrating a monitor without using a colorimeter or spectrophotometer. These *eye-ball* methods are better than not calibrating your monitor at all, and depending your eyeball and your monitor, can produce quite usable results. But the eye-ball methods are not a true substitute for a properly calibrated and profiled monitor. For the record, calibrating and profiling a monitor with a measurement instrument, though intimidating at first, is not difficult. Entry-level colorimeters can be obtained for well under 100€, while spectrophotometers offer broader spectral measurement capabilities at a higher cost. (If you opt for a more expensive model, make sure you are paying for a better piece of hardware, rather than just a more fully-featured accompanying bit of manufacturer's software that won't run under Linux).
 
-`Argyll <http://www.argyllcms.com/>`_ documentation will guide you through the process of calibrating and profiling your monitor, without your having to learn very much color management theory. And if/when you learn enough about color management to realize that you want or need a more detailed monitor profile of a particular type, for a particular purpose, the Argyll software have all the advanced capabilities you could possibly hope for.
+`Argyll <https://www.argyllcms.com/>`_ documentation will guide you through the process of calibrating and profiling your monitor, without your having to learn very much color management theory. And if/when you learn enough about color management to realize that you want or need a more detailed monitor profile of a particular type, for a particular purpose, the Argyll software has all the advanced capabilities you could possibly hope for.
 
 Assuming you've decided to work exclusively in the sRGB color space, what *digiKam buttons* must be used after a monitor calibration? If your monitor has been calibrated to the sRGB standard and you work exclusively in the sRGB color space, then you can disable color management in digiKam. You don't need to tell digiKam what monitor profile to use because digiKam defaults to using the sRGB color space as the monitor color space profile. And you don't need to tell digiKam to use a color-managed workflow because digiKam defaults to using sRGB for your camera, printer, and working space.
 
@@ -86,12 +86,42 @@ Assuming you've decided to work exclusively in the sRGB color space, what *digiK
 
     The digiKam Monitor Profile Settings from Color Management Setup Page
 
-But if you want to take the first steps toward a color-managed workflow, then navigate to :menuselection:`Settings --> Configure digiKam... --> Color Management page` to enable color management in the Behavior tab, and then switch to the Profile tab to select sRGB as your **monitor profile**, your **camera profile**, your **working space** profile, and your **printer profile**. If you've also used `Argyll <http://www.argyllcms.com/>`_ to produce a monitor profile (preferably after you calibrated your monitor) named :file:`mymonitorprofile.icc`, then tell digiKam to use it instead of sRGB as your monitor profile.
+But if you want to take the first steps toward a color-managed workflow, then navigate to :menuselection:`Settings --> Configure digiKam... --> Color Management page` to enable color management in the Behavior tab, and then switch to the Profile tab to select sRGB as your **monitor profile** (when not already supplied by your desktop environment), your **camera profile**, your **working space** profile, and your **printer profile**. If you've also used `Argyll <https://www.argyllcms.com/>`_ to produce a monitor profile (preferably after you calibrated your monitor) named :file:`mymonitorprofile.icc`, assign it in your desktop display color settings or — if your session does not provide desktop profile detection — select it in digiKam as your monitor profile instead of sRGB.
 
+
+.. _automatic_monitor_profile_detection:
+
+Automatic Monitor Profile Detection
+-----------------------------------
+
+Modern versions of digiKam automatically detect your display color management configuration from the desktop environment on **Wayland**, **X11**, **Windows**, and **macOS**. Instead of configuring the same monitor ICC profile twice, your monitor profile is expected to be configured in your desktop or operating system display settings; digiKam queries the desktop configuration automatically and applies it when rendering previews, thumbnails, and the Image Editor. On multi-monitor setups, digiKam tracks which screen displays the active window and resolves the profile for that specific monitor.
+
+On **Linux**, digiKam resolves display color management in the following order:
+
+1. **Compositor-managed Wayland sessions** (desktops advertising the ``wp_color_manager_v1`` protocol, such as **KDE Plasma 6 / KWin**): When the Wayland compositor manages surface colors natively, the compositor itself performs the final color conversion into each display's configured color space (either the screen's EDID-derived built-in profile or a custom ICC profile selected in Plasma's **Display Configuration** settings). Because the desktop already converts surfaces for your monitor, digiKam delivers its content in the **sRGB** target expected by the compositor (using a pure gamma 2.2 curve) rather than applying a second monitor-ICC transform on top, preventing double color conversion on wide-gamut screens. Images edited in wider working spaces (such as Adobe RGB or ProPhoto RGB) are still accurately converted into that compositor target so colors remain consistent across digiKam and the rest of the desktop.
+
+   .. figure:: images/kde_plasma_display_color_profile.webp
+       :alt:
+       :align: center
+
+       Assigning a Per-Display ICC Color Profile in KDE Plasma 6 Display Settings
+
+   When compositor color management is active, the **Monitor profile** selector in :menuselection:`Settings --> Configure digiKam... --> Color Management --> Profiles` is disabled and shows ``Managed by your desktop (Wayland color management)`` with an explanatory note underneath, while any previously selected manual profile remains preserved in your configuration.
+
+   .. figure:: images/cm_wayland_monitor_profile.webp
+       :alt:
+       :align: center
+
+       The digiKam Monitor Profile Selector Disabled Under Wayland Compositor Color Management
+
+2. **Wayland compositors without native color management** (for example GNOME or compositors that do not expose ``wp_color_manager_v1``): digiKam falls back to querying the system ``colord`` daemon over D-Bus to retrieve the ICC profile assigned to the screen showing the window.
+3. **X11 sessions:** digiKam reads the per-screen ``_ICC_PROFILE`` X11 property populated by your desktop color management service (such as ``colord``).
+
+On **Windows** and **macOS**, digiKam queries **Windows Color System (WCS)** and **ColorSync** respectively for the profile associated with the window's screen. Across all platforms, if neither compositor-managed color management nor a system-provided monitor profile is available, digiKam falls back to the manual **Monitor profile** configured in the **Profiles** tab of digiKam's Color Management settings, or defaults to **sRGB** when no manual profile is selected.
 
 Monitor Profiles Storage
 ------------------------
-Windows, MacOS and Linux store their monitor profiles in different places.
+Windows, macOS, and Linux store their monitor profiles in different places.
 
 On **Windows**, the default search paths include:
 
@@ -110,15 +140,15 @@ On **macOS**, the default search paths include:
     - :file:`~/.local/share/icc/`
     - :file:`~/.color/icc/`
 
-On **Linux**, the default search paths include:
+On **Linux**, digiKam searches standard XDG data directories (:envvar:`XDG_DATA_DIRS` and :envvar:`XDG_DATA_HOME`), including:
 
-    - :file:`/usr/share/color/icc/`
+    - :file:`/usr/share/color/icc/` (including shared system profiles under :file:`/usr/share/color/icc/colord/`)
     - :file:`/usr/local/share/color/icc/`
     - :file:`~/.local/share/color/icc/`
-    - :file:`~/.local/share/icc/`
+    - :file:`~/.local/share/icc/` (used by modern desktop sessions and ``colord`` for per-user profiles)
     - :file:`~/.color/icc/`
 
-Under Linux and macOS, your personal ICC profiles are generally located in the :file:`~/local/share/color/icc` folder from your home directory.
+On modern Linux desktops, user-installed and calibrated personal ICC profiles are typically stored in :file:`~/.local/share/color/icc/` or :file:`~/.local/share/icc/`, whereas system-wide profiles imported for all users via desktop color settings or ``colormgr`` are managed by ``colord`` under :file:`/var/lib/colord/icc/` and :file:`/usr/share/color/icc/colord/`. Desktop-assigned display profiles resolved through ``colord`` or KDE Plasma's display settings are picked up automatically regardless of folder location.
 
 .. figure:: images/cm_profile_repositories.webp
     :alt:
