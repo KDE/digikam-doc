@@ -1,0 +1,92 @@
+# Translation of docs_digikam_org_import_tools___immich_import into Russian.
+# Copyright (C) Licensed under the terms of the <a href="https://spdx.org/licenses/GFDL-1.2-or-later.html">GNU Free Documentation License 1.2+</a> unless stated otherwise
+# This file is distributed under the same license as the Digikam Manual package.
+# Alexander Yavorsky <kekcuha@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: docs_digikam_org_import_tools___immich_import\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-11-27 02:32+0000\n"
+"PO-Revision-Date: 2026-12-03 15:15+0200\n"
+"Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
+"Language-Team: Russian <kde-russian@lists.kde.ru>\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
+"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+
+#: ../../import_tools/immich_import.rst:-1
+msgid "digiKam Import from Immich Web-Service"
+msgstr "Импорт из веб-службы Immich в digiKam"
+
+#: ../../import_tools/immich_import.rst:-1
+msgid "digiKam, documentation, user manual, photo management, open source, free, learn, easy, immich, import, self-hosted"
+msgstr ""
+"digiKam, документация, руководство пользователя, управление фотографиями, "
+"открытый исходный код, свободное ПО, изучение, простота, immich, импорт, "
+"собственный сервер"
+
+#: ../../import_tools/immich_import.rst:14
+msgid ":ref:`Import from Immich <import_tools>`"
+msgstr ":ref:`Импорт из Immich <import_tools>`"
+
+#: ../../import_tools/immich_import.rst:16
+msgid "This tool downloads photos from an Immich server."
+msgstr "Этот инструмент загружает фотографии с сервера Immich."
+
+#: ../../import_tools/immich_import.rst:18
+msgid "`Immich <https://immich.app/>`_ is an open source, self-hosted photo and video backup platform. You run the Immich server yourself, on your own hardware, and this tool connects digiKam to that server so the albums and tagged photos stored on it can be brought into digiKam."
+msgstr ""
+"`Immich <https://immich.app/>`_ — платформа с открытым исходным кодом для "
+"резервного копирования фотографий и видео, которая разворачивается на "
+"собственном сервере. Сервер Immich пользователь запускает сам, на своём "
+"оборудовании, а этот инструмент подключает digiKam к этому серверу, чтобы "
+"хранящиеся на нём альбомы и фотографии с метками можно было перенести в "
+"digiKam."
+
+#: ../../import_tools/immich_import.rst:20
+msgid "Use the :menuselection:`Import --> Import from Immich` menu entry to access this tool. It shares a window and the connection settings with the companion upload tool described in the :ref:`Export To Immich <immich_export>` chapter: at the top of the window, enter the **Server URL** of your Immich server and an **API key**, then press the **Connect** button to load the contents of the server. The API key is created in the Immich web interface and needs the permissions listed in the export chapter. With stored settings, the tool connects automatically when it opens, and pressing **Connect** again reloads the contents."
+msgstr ""
+"Чтобы открыть этот инструмент, выберите пункт меню :menuselection:`Импорт --"
+"> Импорт из Immich`. Он использует общее окно и общие параметры подключения "
+"с парным инструментом выгрузки, описанным в главе :ref:`Экспорт в Immich "
+"<immich_export>`: в верхней части окна введите **Адрес сервера** Immich и "
+"**Ключ API**, затем нажмите кнопку **Подключиться**, чтобы загрузить "
+"содержимое сервера. Ключ API создаётся в веб-интерфейсе Immich, и ему нужны "
+"права, перечисленные в главе об экспорте. Если параметры сохранены, "
+"инструмент подключается автоматически при открытии, а повторное нажатие "
+"кнопки **Подключиться** обновляет содержимое."
+
+#: ../../import_tools/immich_import.rst:26
+msgid "The Immich Import Tool Dialog"
+msgstr "Диалог инструмента импорта из Immich"
+
+#: ../../import_tools/immich_import.rst:28
+msgid "The tool presents the contents of the server as tiles: one for each album, and one for each tag, sorted by name, with a filter field to narrow the list. Selecting a tile previews its photos as thumbnails, which can be sorted before downloading."
+msgstr ""
+"Содержимое сервера показывается в виде плиток: по одной на каждый альбом и "
+"на каждую метку, отсортированных по имени; поле фильтра позволяет сократить "
+"список. При выборе плитки её фотографии показываются в виде миниатюр, "
+"которые можно отсортировать перед загрузкой."
+
+#: ../../import_tools/immich_import.rst:30
+msgid "The **Download to** field holds the local folder the photos are written to, and is remembered between sessions. Press the **Download** button to transfer the photos of the selected album or tag. A progress bar follows the transfer, the **Cancel** button aborts it, and when the transfer ends a line in the window summarises the outcome."
+msgstr ""
+"Поле **Сохранить в** содержит локальную папку, в которую записываются "
+"фотографии; оно запоминается между сеансами. Нажмите кнопку **Получить**, "
+"чтобы перенести фотографии выбранного альбома или метки. За ходом передачи "
+"следит индикатор выполнения, кнопка **Прервать передачу** прерывает её, а по "
+"окончании передачи в окне появляется строка с итогами."
+
+#: ../../import_tools/immich_import.rst:32
+msgid "The photos are written as originals, each with the XMP sidecar the server provides, so the tags, rating, caption and GPS position stored in Immich arrive in digiKam with them. A file that already exists in the folder is not downloaded again, but its sidecar is refreshed, so metadata changed in Immich still reaches digiKam."
+msgstr ""
+"Фотографии записываются как оригиналы, каждая вместе с файлом XMP-"
+"приложения, который предоставляет сервер, поэтому метки, оценка, подпись и "
+"координаты GPS, хранящиеся в Immich, попадают в digiKam вместе с ними. Файл, "
+"который уже есть в папке, повторно не загружается, но его файл XMP-"
+"приложения обновляется, поэтому изменённые в Immich метаданные всё равно "
+"попадают в digiKam."
