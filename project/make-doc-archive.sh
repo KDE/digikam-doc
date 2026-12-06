@@ -1,6 +1,7 @@
 #!/bin/bash
 
-# SPDX-FileCopyrightText: 2013-2026 by Gilles Caulier, <caulier dot gilles at gmail dot com>
+# SPDX-FileCopyrightText : 2026 by Gilles Caulier  <caulier dot gilles at gmail dot com>
+# SPDX-License-Identifier: BSD-3-Clause
 #
 # make-doc-archive.sh
 # Variant of make-source-archive.sh for the digikam-doc repository (Sphinx/RST).
@@ -17,7 +18,7 @@
 # Example:
 #   ./make-doc-archive.sh /home/gilles/devel/GIT/digikam-doc ~/digikam-doc-blocks
 #
-# The script generate the manifest the .part.NN.txt blocks in numeric order.
+# The script generate the manifest and the .part.NN.txt blocks in numeric order.
 #
 
 set -euo pipefail
