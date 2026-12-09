@@ -67,7 +67,7 @@ The **Thumbnail click action** option allows to choose what should happen when y
 
 .. _iconview_font:
 
-The **Icon View font** option allows you to select the font used to display text under icon-view items.
+The **Icon View font** option allows you to select the font used to display text under icon-view items. This text size is independent from the thumbnail size: the thumbnail size slider at the bottom right of the main window does not change the text size. Use the **System Font** mode to follow the desktop font settings, or the **Custom Font** mode to select a specific font and size with the *Choose...* button.
 
 .. _thumbnails_resolution:
 
@@ -86,7 +86,7 @@ The **People Tree View icon size** option configures the size in pixels of the T
 
 .. _treeview_font:
 
-The **Tree View font** option sets the font used to display text in nested album hierarchies.
+The **Tree View font** option sets the font used to display text in nested album hierarchies. The same font is used by all the trees of the Left and Right Sidebars (Albums, Tags, Dates, Searches, People). Use the **System Font** mode to follow the desktop font settings, or the **Custom Font** mode to select a specific font and size with the *Choose...* button. Combined with the **Tree View icon size** option above, this is the way to adapt the sidebars text and icons to high resolution screens.
 
 The option **Show a count of items in Tree Views** will display the number of items inside a folder or assigned to a tag behind the album/tag name. The count shown depends on whether the subfolders/-tags are folded out or not and on the :menuselection:`View --> Include Album Sub-Tree` and the :menuselection:`View --> Include Tag Sub-Tree` settings in the main menu.
 

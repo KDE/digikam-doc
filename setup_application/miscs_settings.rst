@@ -168,7 +168,12 @@ The **Widget style** option selects the default application window decoration an
 
     There is no dedicated icon theme option anymore. Under Linux the icon theme is managed by the desktop settings, and in the Windows, macOS and AppImage packages the bundled Breeze icon themes follow the color scheme darkness automatically.
 
-Finally, the **Application font** option customizes the font used everywhere in the application. Note that extra options also exist for customizing fonts for the :ref:`album tree-view <treeview_font>`, the :ref:`icon-view <iconview_font>`, and the :ref:`tooltip <tooltip_font>`.
+Finally, the **Application font** option customizes the font used everywhere in the application. Two modes are available:
+
+- **System Font**: digiKam uses the font provided by the desktop and follows the desktop font settings. This is the default, and nothing is stored in the configuration file.
+- **Custom Font**: you can pick any font and size with the *Choose...* button. The custom font is stored in the configuration file and overrides the desktop font settings. This is the recommended way to change the text size of digiKam on Windows and macOS, where no desktop font settings are available for digiKam.
+
+Note that extra options also exist for customizing fonts for the :ref:`album tree-view <treeview_font>`, the :ref:`icon-view <iconview_font>`, and the :ref:`tooltip <tooltip_font>`.
 
 .. _grouping_settings:
 
