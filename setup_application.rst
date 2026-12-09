@@ -24,6 +24,7 @@ This section explains all of the customized settings you can use to setup or cus
    :glob:
 
    setup_application/config_overview.rst
+   setup_application/fonts_overview.rst
    setup_application/database_settings.rst
    setup_application/collections_settings.rst
    setup_application/views_settings.rst
