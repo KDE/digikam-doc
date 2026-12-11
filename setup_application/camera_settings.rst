@@ -51,6 +51,10 @@ Clicking on a camera in the list from the left will display the supported ports 
 
 At the very bottom is where you set the path for a USB or FireWire (IEEE-1394 or i-link) Mass Storage camera. This box becomes active once you select USB or FireWire Mass Storage camera in the camera list. You need to enter the path where you mount the camera, usually :file:`/mnt/camera` or :file:`/mnt/removable`.
 
+.. note::
+
+    Under macOS, the gPhoto2 drivers are not used and the connection widgets dedicated to gPhoto2 are not shown. The **Auto-Detect** button fills the device port natively through the Apple ImageCaptureCore framework, and a **USB Mass Storage** port stays reachable for the mounted cameras, the card readers, and the removable volumes enumerated through DiskArbitration.
+
 To be able to use your digital camera with digiKam, connect the camera to your computer, switch the camera to the image display mode and turn it on.
 
 Try and see if digiKam can auto-detect the camera; if not, you can set the camera model and port manually. Once you have the camera setup, go to the **Cameras** menu in the main interface and you will see the camera listed in the menu.

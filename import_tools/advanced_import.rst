@@ -40,7 +40,7 @@ The new filename that digiKam will use for downloaded images will be shown under
 
 .. caution::
 
-    Issues with the gPhoto2 drivers mean that digiKam cannot currently read metadata from RAW files when importing from a camera. You might want to first import the files while preserving camera filenames, and then using the rename function (:kbd:`F2`) to rename them after the import.
+    When the camera is driven through the gPhoto2 driver, digiKam cannot currently read metadata from RAW files when importing from a camera. You might want to first import the files while preserving camera filenames, and then using the rename function (:kbd:`F2`) to rename them after the import.
 
     Another solution is to instead import using a memory card reader and the USB Mass Storage driver.
 

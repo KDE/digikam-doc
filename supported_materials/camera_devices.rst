@@ -18,11 +18,13 @@
 Introduction
 ------------
 
-An easy-to-use camera interface is provided that will download photographs directly from your digital camera into digiKam Albums. More than `2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/support.php>`_ are supported by the gPhoto library. Of course, any media or card reader supported by your operating system will also interface with digiKam.
+An easy-to-use camera interface is provided that will download photographs directly from your digital camera into digiKam Albums. On Linux and Windows, more than `2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/support.php>`_ are supported through the gPhoto library. Under macOS, the cameras and the storage devices are enumerated natively through the Apple ImageCaptureCore and DiskArbitration frameworks, without any third-party camera library. Of course, any media or card reader supported by your operating system will also interface with digiKam.
 
 .. note::
 
     Camera import is currently not supported on Windows Systems due limitations in the Gphoto2 library.
+
+    Under macOS, the camera devices are driven natively by the Apple ImageCaptureCore framework, as described in the dedicated section below.
 
     digiKam fully supports RAW files, using the libraw library for reading and processing RAW image files. You can find out if your particular camera is supported by accessing the :menuselection:`Help --> Supported RAW Cameras` menu.
 
@@ -47,6 +49,17 @@ Many older digital still cameras used the Serial Port to communicate with host c
 
     The digiKam Setup Dialog to Configure a gPhoto Camera Device
 
+Transfers using Apple ImageCaptureCore under MacOS
+--------------------------------------------------
+
+Under macOS, digiKam drives the digital cameras natively through the Apple ImageCaptureCore framework, the same engine behind the Image Capture application. The gPhoto library is not used at all: the historical conflicts with the macOS PTP daemon, which used to claim the USB port of the connected camera, are gone with the native driver.
+
+The PTP and MTP devices are enumerated automatically, including the iPhone and iPad devices connected over USB. The cameras are auto-detected with their native device ports, and the :menuselection:`Import --> Cameras` menu updates automatically when a device is plugged or unplugged. A device protected by a passcode, typically an iPhone, appears with an access restriction: unlock the device on its screen to browse and download its contents.
+
+The native driver supports the item listing with the file properties recorded by the device, the thumbnails rendered by the Image Capture framework, the download, the upload, the deletion of items, and the tethered capture with the devices that support the remote triggering.
+
+The memory cards, the card readers, and the USB mass storage volumes are enumerated natively as well, through the DiskArbitration framework. Each volume is identified by its native volume UUID, so the **already downloaded** flags recorded by digiKam stay stable across sessions. The mounted volumes appear automatically in the :menuselection:`Import --> USB Storage Devices` and :menuselection:`Import --> Card Readers` menus.
+
 Transfers using Mass Storage device
 -----------------------------------
 
@@ -56,6 +69,6 @@ For devices that are not directly supported by gPhoto, there is support for the 
 
     - **FireWire Mass Storage**: a computer interface using communication protocols developed primarily by Apple Computer in the 1990s. FireWire offers high-speed communications and isochronous real-time data services. Like USB Mass Storage, this standard provides an interface to a variety of storage devices, including digital still cameras, although few cameras support FireWire.
 
-To use a generic Mass Storage device with digiKam, select :menuselection:`Import --> Camera --> Add Camera Manually...`, add your device and set the correct mount point path.
+To use a generic Mass Storage device with digiKam, select :menuselection:`Import --> Camera --> Add Camera Manually...`, add your device and set the correct mount point path. Under macOS, the mounted volumes are proposed automatically in the import menus, and a manually added Mass Storage device is identified by its native volume UUID.
 
 For details see the :ref:`Camera settings <camera_settings>` section of the Setup Application chapter.

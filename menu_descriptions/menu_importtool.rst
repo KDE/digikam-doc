@@ -32,7 +32,7 @@ The Device Menu
 
 :menuselection:`Device --> Capture`
 
-    Perform tethered shooting with your camera (supported only by `gPhoto2 devices <http://gphoto.org/doc/remote/>`_).
+    Perform tethered shooting with your camera (supported by `gPhoto2 devices <http://gphoto.org/doc/remote/>`_ and by the native Image Capture devices under macOS).
 
 :menuselection:`Device --> Information`
 
