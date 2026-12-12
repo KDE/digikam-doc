@@ -18,13 +18,13 @@
 Introduction
 ------------
 
-An easy-to-use camera interface is provided that will download photographs directly from your digital camera into digiKam Albums. On Linux and Windows, more than `2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/support.php>`_ are supported through the gPhoto library. Under macOS, the cameras and the storage devices are enumerated natively through the Apple ImageCaptureCore and DiskArbitration frameworks, without any third-party camera library. Of course, any media or card reader supported by your operating system will also interface with digiKam.
+An easy-to-use camera interface is provided that will download photographs directly from your digital camera into digiKam Albums. On Linux, more than `2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/support.php>`_ are supported through the gPhoto library. Under macOS, the cameras and the storage devices are enumerated natively through the Apple ImageCaptureCore and DiskArbitration frameworks, and under Windows through the Windows Portable Devices API, without any third-party camera library. Of course, any media or card reader supported by your operating system will also interface with digiKam.
 
 .. note::
 
-    Camera import is currently not supported on Windows Systems due limitations in the Gphoto2 library.
-
     Under macOS, the camera devices are driven natively by the Apple ImageCaptureCore framework, as described in the dedicated section below.
+
+    Under Windows, the camera devices are driven natively by the Windows Portable Devices API, as described in the dedicated section below.
 
     digiKam fully supports RAW files, using the libraw library for reading and processing RAW image files. You can find out if your particular camera is supported by accessing the :menuselection:`Help --> Supported RAW Cameras` menu.
 
@@ -60,6 +60,17 @@ The native driver supports the item listing with the file properties recorded by
 
 The memory cards, the card readers, and the USB mass storage volumes are enumerated natively as well, through the DiskArbitration framework. Each volume is identified by its native volume UUID, so the **already downloaded** flags recorded by digiKam stay stable across sessions. The mounted volumes appear automatically in the :menuselection:`Import --> USB Storage Devices` and :menuselection:`Import --> Card Readers` menus.
 
+Transfers using Windows Portable Devices under Windows
+------------------------------------------------------
+
+Under Windows, digiKam drives the digital cameras natively through the Windows Portable Devices API, the same engine behind the device view of the Windows Explorer. The gPhoto library is not used at all: the historical limitation that kept the camera import unusable on this platform, due to the conflicts of the gPhoto2 driver with the native Windows device stack, is gone with the native driver.
+
+The PTP and MTP devices are enumerated automatically, including the smartphones and the iPhone and iPad devices connected over USB, even when the device does not expose a drive letter. The cameras are auto-detected with their native device paths, and the :menuselection:`Import --> Cameras` menu updates automatically when a device is plugged or unplugged. A device protected by a passcode, typically an iPhone, appears with an access restriction: unlock the device on its screen and accept the trust dialog to browse and download its contents.
+
+The native driver supports the item listing with the file properties recorded by the device, the thumbnails, the download, the upload, and the deletion of items, according to the capabilities reported by each device. The thumbnails are rendered from the item contents, as the Windows Portable Devices API does not expose the thumbnails embedded by the devices. The tethered capture is not supported yet by the native driver.
+
+The memory cards, the card readers, and the USB mass storage volumes are enumerated natively as well, through the Windows volume manager. Each volume is identified by its native volume GUID, so the **already downloaded** flags recorded by digiKam stay stable across sessions, even when the drive letter changes. The mounted volumes appear automatically in the :menuselection:`Import --> USB Storage Devices` and :menuselection:`Import --> Card Readers` menus.
+
 Transfers using Mass Storage device
 -----------------------------------
 
@@ -69,6 +80,6 @@ For devices that are not directly supported by gPhoto, there is support for the 
 
     - **FireWire Mass Storage**: a computer interface using communication protocols developed primarily by Apple Computer in the 1990s. FireWire offers high-speed communications and isochronous real-time data services. Like USB Mass Storage, this standard provides an interface to a variety of storage devices, including digital still cameras, although few cameras support FireWire.
 
-To use a generic Mass Storage device with digiKam, select :menuselection:`Import --> Camera --> Add Camera Manually...`, add your device and set the correct mount point path. Under macOS, the mounted volumes are proposed automatically in the import menus, and a manually added Mass Storage device is identified by its native volume UUID.
+To use a generic Mass Storage device with digiKam, select :menuselection:`Import --> Camera --> Add Camera Manually...`, add your device and set the correct mount point path. Under macOS, the mounted volumes are proposed automatically in the import menus, and a manually added Mass Storage device is identified by its native volume UUID. Under Windows, the mounted volumes are proposed automatically in the import menus as well, and a manually added Mass Storage device is identified by its native volume GUID.
 
 For details see the :ref:`Camera settings <camera_settings>` section of the Setup Application chapter.
