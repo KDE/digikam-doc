@@ -30,6 +30,53 @@ An easy-to-use camera interface is provided that will download photographs direc
 
     See the :ref:`RAW Decoding Settings <setup_raw>` section for information on setting up digiKam to work with RAW files. And see the :ref:`RAW Workflow <rawprocessing_workflow>` section for a description of how to work with RAW files in digiKam.
 
+The camera and the storage device support of digiKam is built on different native back-ends, one per operating system, completed by the generic Mass Storage flow available everywhere. The following table summarizes the capabilities of each back-end, and each one is described in a dedicated section below.
+
+.. list-table::
+   :widths: 10 10 18 16 12 12 10 12
+   :header-rows: 1
+
+   * - Back-end
+     - Operating system
+     - Devices
+     - Auto-detection and hotplug
+     - Thumbnails
+     - Upload and deletion
+     - Tethered capture
+     - Storage volume identity
+   * - gPhoto
+     - Linux
+     - The `2700+ supported PTP and MTP cameras <http://www.gphoto.org/proj/libgphoto2/support.php>`_, and the legacy serial port cameras.
+     - The gPhoto2 device ports and the Solid hotplug notifications.
+     - Through the gPhoto library, when it is built with libexif.
+     - Supported, with the item locking.
+     - Supported with the gPhoto2 remote devices.
+     - The mount point path.
+   * - Apple ImageCaptureCore
+     - macOS
+     - The PTP and MTP devices, including the iPhone and iPad devices connected over USB.
+     - Native, with the import menus updated on plug and unplug.
+     - Rendered by the Image Capture framework.
+     - Supported.
+     - Supported with the devices that support the remote triggering.
+     - The native volume UUID, through DiskArbitration.
+   * - Windows Portable Devices
+     - Windows
+     - The PTP and MTP devices, the smartphones, and the iPhone and iPad devices connected over USB, even without a drive letter.
+     - Native, with the import menus updated on plug and unplug.
+     - Rendered from the item contents, as the embedded thumbnails are not exposed.
+     - According to the capabilities reported by each device.
+     - Not supported yet.
+     - The native volume GUID, stable when the drive letter changes.
+   * - USB Mass Storage
+     - Linux, macOS, and Windows
+     - The digital cameras exposing the Mass Storage class, the card readers, and the removable volumes.
+     - The mounted volumes are proposed automatically under macOS and Windows, and through the mount point path under Linux.
+     - Read from the item files on the mounted volume.
+     - Through the mounted file system.
+     - Not supported.
+     - The mount point path under Linux, and the native volume UUID or GUID under macOS and Windows.
+
 Most current digital cameras store data on Compact Flash™ Memory cards and use USB or FireWire (IEEE-1394 or i-link) connections for data transmission. The actual transfers to a host computer are commonly carried out using the USB Mass Storage device class (so that the camera appears as a disk drive) or using the Picture Transfer Protocol (PTP) and its derivatives. Alternatively, older cameras may use a Serial Port (RS-232) connection.
 
 Transfers using gPhoto: PTP and Serial Port
