@@ -562,17 +562,14 @@ msgid "The digiKam Manual Face Tagging Editor"
 msgstr "Editor manuálneho označovania tvárí digiKam"
 
 #: ../../left_sidebar/people_view.rst:226
-#, fuzzy
-#| msgid ""
-#| "Instead of clicking on **Add A Face Tag** icon, you can draw a face "
-#| "region while holding :kbd:`Ctrl` key."
 msgid ""
 "Instead of clicking on **Add A Face Tag** icon, you can draw a face region "
 "while holding :kbd:`Ctrl` (Linux), :kbd:`Ctrl` (Windows), :kbd:`⌘` (macOS) "
 "key."
 msgstr ""
 "Namiesto kliknutia na ikonu **Pridať značku tváre** môžete nakresliť oblasť "
-"tváre pri podržaní klávesu :kbd:`Ctrl`."
+"tváre pri podržaní klávesu :kbd:`Ctrl` (Linux), :kbd:`Ctrl` (Windows), "
+":kbd:`⌘` (macOS)."
 
 #: ../../left_sidebar/people_view.rst:228
 msgid ""
@@ -616,7 +613,7 @@ msgstr ""
 
 #: ../../left_sidebar/people_view.rst:239
 msgid "Unusable Face Regions"
-msgstr ""
+msgstr "Nepoužiteľné oblasti tvárí"
 
 #: ../../left_sidebar/people_view.rst:241
 msgid ""
@@ -626,6 +623,10 @@ msgid ""
 "Starting with **digiKam 9.3.0**, an unusable region does not create a face "
 "tag:"
 msgstr ""
+"Vaše fotografie už môžu mať v metadátach oblasti tvárí, ktoré digiKam načíta "
+"pri skenovaní súborov. Oblasť je nepoužiteľná, ak je menšia ako jeden pixel "
+"alebo príliš veľká, alebo ak digiKam nedokáže obrázok načítať. Od verzie "
+"**digiKam 9.3.0** nepoužiteľná oblasť nevytvorí značku tváre:"
 
 #: ../../left_sidebar/people_view.rst:243
 msgid ""
@@ -633,10 +634,13 @@ msgid ""
 "tag. You will find the person in the **Tags** tab of the left sidebar, but "
 "there is no face tag for them on this image in the **People** view."
 msgstr ""
+"Ak má oblasť meno, digiKam ho obrázku priradí len ako bežnú značku. Osobu "
+"nájdete na karte **Značky** ľavého bočného panela, ale v zobrazení **Ľudia** "
+"pre ňu na tomto obrázku nie je značka tváre."
 
 #: ../../left_sidebar/people_view.rst:245
 msgid "If the region has no name, it is skipped."
-msgstr ""
+msgstr "Ak oblasť nemá meno, preskočí sa."
 
 #: ../../left_sidebar/people_view.rst:247
 msgid ""
@@ -648,6 +652,13 @@ msgid ""
 "several of these on one image, or given them the same name, they may be "
 "removed together."
 msgstr ""
+"Staršie verzie mohli takéto oblasti uložiť ako značky tvárí, ktoré napríklad "
+"ukazujú celý obrázok ako miniatúru v časti **Neznámy**. Automaticky sa "
+"neodstránia. Ak chcete niektorú odstrániť, prejdite myšou nad jej miniatúru "
+"v zobrazení **Ľudia** a kliknite na tlačidlo vymazania v pravom hornom rohu. "
+"Ostatné značky tvárí na obrázku to neovplyvní. Ak ste však na jednom obrázku "
+"už niekoľko takých ignorovali alebo ste im dali rovnaké meno, môžu sa "
+"odstrániť spolu."
 
 #: ../../left_sidebar/people_view.rst:252
 msgid "Face Recognition"
@@ -682,12 +693,6 @@ msgstr ""
 "navrhovanou značkou **Adam**."
 
 #: ../../left_sidebar/people_view.rst:263
-#, fuzzy
-#| msgid ""
-#| "Face Recognition is faster than Face Detection but it still makes sense "
-#| "to use the **Search-in** tab to restrict the scan to certain albums or "
-#| "tags in the Albums tab, such as the **Unknown** tag. See the :ref:`Seach-"
-#| "in <search_in_tab>` tab."
 msgid ""
 "Face Recognition is faster than Face Detection but it still makes sense to "
 "use the **Search-in** tab to restrict the scan to certain albums or tags in "
@@ -696,8 +701,9 @@ msgid ""
 msgstr ""
 "Rozpoznávanie tvárí je rýchlejšie ako detekcia tvárí, ale stále má zmysel "
 "použiť záložku **Prehľadávať v** na obmedzenie skenovania na určité albumy "
-"alebo značky v záložke Albumy, napríklad na značku **Neznámy**. Pozrite si "
-"záložku :ref:`Prehľadávať v <search_in_tab>`."
+"alebo značky v záložke Albumy, napríklad na značku **Neznámy**, alebo na "
+"určité typy súborov pomocou filtra typov súborov. Pozrite si záložku "
+":ref:`Prehľadávať v <search_in_tab>`."
 
 #: ../../left_sidebar/people_view.rst:270
 msgid ""
@@ -774,8 +780,6 @@ msgstr ""
 "tvár označiť novým menom alebo ju **ignorovať**."
 
 #: ../../left_sidebar/people_view.rst:288
-#, fuzzy
-#| msgid "How recognition works"
 msgid "How Recognition Works"
 msgstr "Ako funguje rozpoznávanie"
 
@@ -904,6 +908,11 @@ msgid ""
 "normal use. Uncheck this option to restrict the scan to specific file "
 "formats."
 msgstr ""
+"Záložka **Prehľadávať v** ponúka aj filter typov súborov. Predvolene je "
+"zapnutá voľba **Všetky typy súborov** a skenovanie spracuje každú položku "
+"nájdenú vo vybraných albumoch a značkách, čo je odporúčané správanie pri "
+"bežnom používaní. Zrušením označenia tejto voľby obmedzíte skenovanie na "
+"určité formáty súborov."
 
 #: ../../left_sidebar/people_view.rst:328
 msgid ""
@@ -913,6 +922,12 @@ msgid ""
 "If you uncheck the last checked file type, the **All file types** option is "
 "automatically selected again, so a scan is never silently reduced to nothing."
 msgstr ""
+"Keď voľba nie je označená, zobrazí sa zoznam typov obrázkových súborov "
+"evidovaných v databáze, každý s počtom položiek daného formátu. Na tváre sa "
+"skenujú len položky, ktorých typ súboru je v zozname označený. Ak zrušíte "
+"označenie posledného označeného typu súboru, automaticky sa znova vyberie "
+"voľba **Všetky typy súborov**, takže skenovanie sa nikdy potichu nezredukuje "
+"na nič."
 
 #: ../../left_sidebar/people_view.rst:334
 msgid ""
@@ -922,6 +937,11 @@ msgid ""
 "results. Restricting the scan to a single file type, typically JPEG, "
 "processes each shot only once."
 msgstr ""
+"Tento filter je užitočný najmä vtedy, keď zbierka obsahuje zoskupené dvojice "
+"toho istého záberu, napríklad súbory RAW a JPEG. Skenovanie oboch súborov "
+"každej dvojice zdvojnásobí čas skenovania a každú tvár vo výsledkoch zobrazí "
+"dvakrát. Obmedzenie skenovania na jeden typ súboru, zvyčajne JPEG, spracuje "
+"každý záber len raz."
 
 #: ../../left_sidebar/people_view.rst:341
 msgid ""
@@ -930,6 +950,10 @@ msgid ""
 "whatever its file type. The file type filter only applies to the items "
 "collected from the albums and tags selected in the **Search-in** tab."
 msgstr ""
+"Položky výslovne odovzdané skenovaniu, napríklad výber poslaný zo zobrazenia "
+"ikon, sa nikdy nefiltrujú: výslovný výber sa skenuje vždy bez ohľadu na typ "
+"súboru. Filter typov súborov sa vzťahuje len na položky zozbierané z albumov "
+"a značiek vybraných na záložke **Prehľadávať v**."
 
 #: ../../left_sidebar/people_view.rst:350
 msgid "Settings Tab"

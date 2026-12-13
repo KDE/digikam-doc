@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
+"POT-Creation-Date: 2026-12-12 02:26+0000\n"
 "PO-Revision-Date: 2024-12-07 14:47+0100\n"
 "Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
 "Language-Team: \n"
@@ -42,12 +42,23 @@ msgid "Introduction"
 msgstr "Inleiding"
 
 #: ../../supported_materials/camera_devices.rst:21
+#, fuzzy
+#| msgid ""
+#| "An easy-to-use camera interface is provided that will download "
+#| "photographs directly from your digital camera into digiKam Albums. More "
+#| "than `2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/support."
+#| "php>`_ are supported by the gPhoto library. Of course, any media or card "
+#| "reader supported by your operating system will also interface with "
+#| "digiKam."
 msgid ""
 "An easy-to-use camera interface is provided that will download photographs "
-"directly from your digital camera into digiKam Albums. More than `2700 "
-"digital cameras <http://www.gphoto.org/proj/libgphoto2/support.php>`_ are "
-"supported by the gPhoto library. Of course, any media or card reader "
-"supported by your operating system will also interface with digiKam."
+"directly from your digital camera into digiKam Albums. On Linux and Windows, "
+"more than `2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/"
+"support.php>`_ are supported through the gPhoto library. Under macOS, the "
+"cameras and the storage devices are enumerated natively through the Apple "
+"ImageCaptureCore and DiskArbitration frameworks, without any third-party "
+"camera library. Of course, any media or card reader supported by your "
+"operating system will also interface with digiKam."
 msgstr ""
 "Een gemakkelijk te gebruiken camera-interface wordt geboden, dat foto's "
 "direct download van uw digitale camera in albums van digiKam. Meer dan `2700 "
@@ -66,6 +77,12 @@ msgstr ""
 
 #: ../../supported_materials/camera_devices.rst:27
 msgid ""
+"Under macOS, the camera devices are driven natively by the Apple "
+"ImageCaptureCore framework, as described in the dedicated section below."
+msgstr ""
+
+#: ../../supported_materials/camera_devices.rst:29
+msgid ""
 "digiKam fully supports RAW files, using the libraw library for reading and "
 "processing RAW image files. You can find out if your particular camera is "
 "supported by accessing the :menuselection:`Help --> Supported RAW Cameras` "
@@ -76,7 +93,7 @@ msgstr ""
 "specifieke camera wordt ondersteund door het menu :menuselection:`Help --> "
 "Ondersteunde RAW-camera's` te gebruiken."
 
-#: ../../supported_materials/camera_devices.rst:29
+#: ../../supported_materials/camera_devices.rst:31
 msgid ""
 "See the :ref:`RAW Decoding Settings <setup_raw>` section for information on "
 "setting up digiKam to work with RAW files. And see the :ref:`RAW Workflow "
@@ -88,7 +105,7 @@ msgstr ""
 "de sectie :ref:`RAW werkmethode <rawprocessing_workflow>` voor een "
 "beschrijving van hoe te werken met RAW-bestanden in digiKam."
 
-#: ../../supported_materials/camera_devices.rst:31
+#: ../../supported_materials/camera_devices.rst:33
 msgid ""
 "Most current digital cameras store data on Compact Flash™ Memory cards and "
 "use USB or FireWire (IEEE-1394 or i-link) connections for data transmission. "
@@ -105,11 +122,11 @@ msgstr ""
 "Protocol (PTP) en zijn afgeleiden. Alternatief, oudere camera's kunnen een "
 "Seriële poort (RS-232) gebruiken."
 
-#: ../../supported_materials/camera_devices.rst:34
+#: ../../supported_materials/camera_devices.rst:36
 msgid "Transfers using gPhoto: PTP and Serial Port"
 msgstr "Overdracht met gPhoto: PTP en seriële poort"
 
-#: ../../supported_materials/camera_devices.rst:36
+#: ../../supported_materials/camera_devices.rst:38
 msgid ""
 "digiKam employs the gPhoto library to communicate with digital still "
 "cameras. gPhoto is a free, redistributable set of digital camera software "
@@ -128,7 +145,7 @@ msgstr ""
 "computers en andere perifere apparaten zonder de noodzaak van extra "
 "apparaatstuurprogramma's."
 
-#: ../../supported_materials/camera_devices.rst:38
+#: ../../supported_materials/camera_devices.rst:40
 msgid ""
 "Many older digital still cameras used the Serial Port to communicate with "
 "host computers. Because photographs are big files and serial port transfers "
@@ -145,7 +162,7 @@ msgstr ""
 "is te vinden op `deze URL <http://www.gphoto.org/proj/libgphoto2/support.php"
 "\">`_."
 
-#: ../../supported_materials/camera_devices.rst:42
+#: ../../supported_materials/camera_devices.rst:44
 msgid ""
 "gPhoto needs to be built with libexif to properly retrieve thumbnails for "
 "use in digiKam. Exif support is required for thumbnail retrieval on some "
@@ -158,16 +175,58 @@ msgstr ""
 "ondersteuning niet is ingesteld in gPhoto, dan kunt u mogelijk geen "
 "miniaturen zien of het ophalen van miniaturen kan erg langzaam zijn."
 
-#: ../../supported_materials/camera_devices.rst:48
+#: ../../supported_materials/camera_devices.rst:50
 msgid "The digiKam Setup Dialog to Configure a gPhoto Camera Device"
 msgstr ""
 "De opzetdialoog van digiKam voor het configureren van een gPhoto-camera"
 
-#: ../../supported_materials/camera_devices.rst:51
+#: ../../supported_materials/camera_devices.rst:53
+msgid "Transfers using Apple ImageCaptureCore under MacOS"
+msgstr ""
+
+#: ../../supported_materials/camera_devices.rst:55
+msgid ""
+"Under macOS, digiKam drives the digital cameras natively through the Apple "
+"ImageCaptureCore framework, the same engine behind the Image Capture "
+"application. The gPhoto library is not used at all: the historical conflicts "
+"with the macOS PTP daemon, which used to claim the USB port of the connected "
+"camera, are gone with the native driver."
+msgstr ""
+
+#: ../../supported_materials/camera_devices.rst:57
+msgid ""
+"The PTP and MTP devices are enumerated automatically, including the iPhone "
+"and iPad devices connected over USB. The cameras are auto-detected with "
+"their native device ports, and the :menuselection:`Import --> Cameras` menu "
+"updates automatically when a device is plugged or unplugged. A device "
+"protected by a passcode, typically an iPhone, appears with an access "
+"restriction: unlock the device on its screen to browse and download its "
+"contents."
+msgstr ""
+
+#: ../../supported_materials/camera_devices.rst:59
+msgid ""
+"The native driver supports the item listing with the file properties "
+"recorded by the device, the thumbnails rendered by the Image Capture "
+"framework, the download, the upload, the deletion of items, and the tethered "
+"capture with the devices that support the remote triggering."
+msgstr ""
+
+#: ../../supported_materials/camera_devices.rst:61
+msgid ""
+"The memory cards, the card readers, and the USB mass storage volumes are "
+"enumerated natively as well, through the DiskArbitration framework. Each "
+"volume is identified by its native volume UUID, so the **already "
+"downloaded** flags recorded by digiKam stay stable across sessions. The "
+"mounted volumes appear automatically in the :menuselection:`Import --> USB "
+"Storage Devices` and :menuselection:`Import --> Card Readers` menus."
+msgstr ""
+
+#: ../../supported_materials/camera_devices.rst:64
 msgid "Transfers using Mass Storage device"
 msgstr "Overdrachten met massa-opslag-apparaat"
 
-#: ../../supported_materials/camera_devices.rst:53
+#: ../../supported_materials/camera_devices.rst:66
 msgid ""
 "For devices that are not directly supported by gPhoto, there is support for "
 "the Mass Storage protocol, which is well supported under GNU/Linux®. This "
@@ -179,7 +238,7 @@ msgstr ""
 "GNU/Linux®. Dit omvat vele digitale camera's en geheugenkaartenlezers. "
 "Massaopslaginterfaces zijn:"
 
-#: ../../supported_materials/camera_devices.rst:55
+#: ../../supported_materials/camera_devices.rst:68
 msgid ""
 "**USB Mass Storage**: a computer interface using communication protocols "
 "defined by the USB Implementers Forum that runs on the Universal Serial Bus. "
@@ -194,7 +253,7 @@ msgstr ""
 "recente digitale camera's ondersteunen USB versie 1 en eventueel zullen ze "
 "USB versie 2 ondersteunen."
 
-#: ../../supported_materials/camera_devices.rst:57
+#: ../../supported_materials/camera_devices.rst:70
 msgid ""
 "**FireWire Mass Storage**: a computer interface using communication "
 "protocols developed primarily by Apple Computer in the 1990s. FireWire "
@@ -210,17 +269,24 @@ msgstr ""
 "interface naar een verscheidenheid van opslagapparaten, inclusief digitale "
 "fotocamera's, hoewel een paar camera's FireWire ondersteunen."
 
-#: ../../supported_materials/camera_devices.rst:59
+#: ../../supported_materials/camera_devices.rst:72
+#, fuzzy
+#| msgid ""
+#| "To use a generic Mass Storage device with digiKam, select :menuselection:"
+#| "`Import --> Camera --> Add Camera Manually...`, add your device and set "
+#| "the correct mount point path."
 msgid ""
 "To use a generic Mass Storage device with digiKam, select :menuselection:"
 "`Import --> Camera --> Add Camera Manually...`, add your device and set the "
-"correct mount point path."
+"correct mount point path. Under macOS, the mounted volumes are proposed "
+"automatically in the import menus, and a manually added Mass Storage device "
+"is identified by its native volume UUID."
 msgstr ""
 "Om een generiek massaopslagapparaat met digiKam te gebruiken, selecteer :"
 "menuselection:`Importeren --> Camera --> Camera handmatig toevoegen...`, om "
 "uw apparaat toe te voegen en stel het juiste koppelingspad in."
 
-#: ../../supported_materials/camera_devices.rst:61
+#: ../../supported_materials/camera_devices.rst:74
 msgid ""
 "For details see the :ref:`Camera settings <camera_settings>` section of the "
 "Setup Application chapter."

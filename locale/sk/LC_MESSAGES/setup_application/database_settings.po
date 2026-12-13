@@ -20,11 +20,6 @@ msgid "digiKam Database Settings"
 msgstr "Nastavenia databázy digiKam"
 
 #: ../../setup_application/database_settings.rst:-1
-#, fuzzy
-#| msgid ""
-#| "digiKam, documentation, user manual, photo management, open source, free, "
-#| "learn, easy, database, setup, mariadb, sqlite, migration, local, remote, "
-#| "server"
 msgid ""
 "digiKam, documentation, user manual, photo management, open source, free, "
 "learn, easy, database, setup, mariadb, sqlite, postgresql, migration, local, "
@@ -32,7 +27,7 @@ msgid ""
 msgstr ""
 "digiKam, dokumentácia, používateľská príručka, správa fotografií, open "
 "source, zadarmo, naučiť sa, jednoduché, databáza, nastavenie, mariadb, "
-"sqlite, migrácia, lokálne, vzdialené, server"
+"sqlite, postgresql, migrácia, lokálne, vzdialené, server"
 
 #: ../../setup_application/database_settings.rst:14
 msgid ":ref:`Database Settings <setup_application>`"
@@ -632,10 +627,8 @@ msgstr ""
 "konfiguračných súboroch :file:`my.ini` alebo :file:`~/.my.cnf`."
 
 #: ../../setup_application/database_settings.rst:237
-#, fuzzy
-#| msgid "The SQLite Database"
 msgid "The PostgreSQL Database"
-msgstr "Databáza SQLite"
+msgstr "Databáza PostgreSQL"
 
 #: ../../setup_application/database_settings.rst:241
 msgid ""
@@ -645,6 +638,11 @@ msgid ""
 "large collections hosted on a dedicated server, and for setups where several "
 "digiKam installations share one database server."
 msgstr ""
+"Od verzie **digiKam 9.3.0** podporuje digiKam popri SQLite a MariaDB aj "
+"`PostgreSQL <https://en.wikipedia.org/wiki/PostgreSQL>`_ (verziu **13 alebo "
+"novšiu**) ako backend typu klient-server. PostgreSQL sa hodí pre veľké "
+"zbierky na vyhradenom serveri a pre zostavy, kde viacero inštalácií digiKam "
+"zdieľa jeden databázový server."
 
 #: ../../setup_application/database_settings.rst:243
 msgid ""
@@ -653,6 +651,10 @@ msgid ""
 "installed and reachable through the network (a local Unix socket or "
 "localhost TCP also works)."
 msgstr ""
+"Na rozdiel od MariaDB podporuje digiKam PostgreSQL len ako externý server: "
+"neexistuje režim „interného“ pribaleného servera PostgreSQL. Server musí byť "
+"nainštalovaný a dostupný cez sieť (funguje aj lokálny soket Unix alebo TCP "
+"na localhost)."
 
 #: ../../setup_application/database_settings.rst:245
 msgid ""
@@ -661,6 +663,11 @@ msgid ""
 "database with one PostgreSQL schema per logical database. digiKam creates "
 "missing schemas itself at connect time, so pre-creating them is optional."
 msgstr ""
+"digiKam ukladá svoje štyri logické databázy (Core, Thumbs, Similarity, Face) "
+"na server. Môžu to byť štyri samostatné fyzické databázy alebo jedna "
+"zdieľaná databáza s jednou schémou PostgreSQL pre každú logickú databázu. "
+"Chýbajúce schémy si digiKam pri pripojení vytvorí sám, takže ich vopred "
+"vytvárať nemusíte."
 
 #: ../../setup_application/database_settings.rst:247
 msgid ""
@@ -670,21 +677,21 @@ msgid ""
 "older than PostgreSQL 13, ``citext`` is not a trusted extension and a "
 "database administrator must run ``CREATE EXTENSION citext;`` once."
 msgstr ""
+"Rola PostgreSQL, ktorú digiKam používa, potrebuje na databáze oprávnenie "
+"**CREATE** a bežné práva na čítanie a zápis: digiKam ho používa na "
+"vytvorenie schém a rozšírenia ``citext`` pri pripojení. Na serveroch "
+"starších ako PostgreSQL 13 nie je ``citext`` dôveryhodné rozšírenie a "
+"správca databázy musí raz spustiť ``CREATE EXTENSION citext;``."
 
 #: ../../setup_application/database_settings.rst:249
-#, fuzzy
-#| msgid ""
-#| "Follow the instructions below, if you don’t have a dedicated user account "
-#| "and a digiKam database already set up. Run the commands in MariaDB "
-#| "server, after replacing *password* with the correct one."
 msgid ""
 "Follow the instructions below if you do not have a dedicated role and "
 "database set up yet. Run the commands on the PostgreSQL server as an "
 "administrator, after replacing the values in angle brackets:"
 msgstr ""
-"Postupujte podľa pokynov nižšie, ak nemáte vyhradený používateľský účet a "
-"databázu digiKam už nastavenú. Spustite príkazy na serveri MariaDB po "
-"nahradení *password* správnym heslom."
+"Ak ešte nemáte nastavenú vyhradenú rolu a databázu, postupujte podľa pokynov "
+"nižšie. Príkazy spustite na serveri PostgreSQL ako správca po nahradení "
+"hodnôt v lomených zátvorkách:"
 
 #: ../../setup_application/database_settings.rst:256
 msgid ""
@@ -693,35 +700,29 @@ msgid ""
 "Otherwise, a single database is enough: digiKam keeps each logical database "
 "in its own schema."
 msgstr ""
+"Ak uprednostňujete jednu fyzickú databázu pre každé logické úložisko, "
+"zopakujte krok ``CREATE DATABASE`` pre databázy miniatúr, podobnosti a "
+"tvárí. Inak stačí jedna databáza: digiKam drží každú logickú databázu vo "
+"vlastnej schéme."
 
 #: ../../setup_application/database_settings.rst:258
-#, fuzzy
-#| msgid ""
-#| "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
-#| "and then under the **Database** section, select MariaDB Server from the "
-#| "drop down list."
 msgid ""
 "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
 "and then under the **Database** section, select PostgreSQL Server from the "
 "drop down list."
 msgstr ""
 "Teraz v digiKam prejdite na :menuselection:`Nastavenia --> Konfigurovať "
-"digiKam...` a potom v časti **Databáza** vyberte MariaDB Server z "
+"digiKam...` a potom v časti **Databáza** vyberte PostgreSQL Server z "
 "rozbaľovacieho zoznamu."
 
 #: ../../setup_application/database_settings.rst:260
-#, fuzzy
-#| msgid ""
-#| "Enter the IP address of your MariaDB server in the **Host Name** field "
-#| "and specify the correct port in the **Host Port** field (the default port "
-#| "is 3306)."
 msgid ""
 "Enter the host name of your PostgreSQL server in the **Host Name** field and "
 "specify the correct port in the **Host Port** field (the default port is "
 "5432)."
 msgstr ""
-"Zadajte IP adresu vášho servera MariaDB do poľa **Názov hostiteľa** a "
-"zadajte správny port do poľa **Port hostiteľa** (predvolený port je 3306)."
+"Zadajte názov hostiteľa vášho servera PostgreSQL do poľa **Názov hostiteľa** "
+"a zadajte správny port do poľa **Port hostiteľa** (predvolený port je 5432)."
 
 #: ../../setup_application/database_settings.rst:262
 msgid ""
@@ -730,12 +731,18 @@ msgid ""
 "with schemas *digikam_core*, *digikam_thumbs*, *digikam_face*, and "
 "*digikam_similarity*."
 msgstr ""
+"V rozšírených nastaveniach nastavte názvy databázy a schém pre štyri logické "
+"databázy. Predvolene všetky štyri zdieľajú jednu databázu s názvom *digikam* "
+"so schémami *digikam_core*, *digikam_thumbs*, *digikam_face* a "
+"*digikam_similarity*."
 
 #: ../../setup_application/database_settings.rst:264
 msgid ""
 "To check whether the database connection works properly, press the **Check "
 "Connection** button."
 msgstr ""
+"Ak chcete overiť, či pripojenie k databáze funguje správne, stlačte tlačidlo "
+"**Skontrolovať pripojenie**."
 
 #: ../../setup_application/database_settings.rst:266
 msgid ""
@@ -744,6 +751,10 @@ msgid ""
 "thumbnails, face, and similarity data to the PostgreSQL server, including "
 "the face training data."
 msgstr ""
+"Na migráciu existujúcej zbierky zo SQLite alebo MariaDB do PostgreSQL "
+"použite nástroj :ref:`Migrácia databázy <database_migration>`: skopíruje na "
+"server PostgreSQL údaje jadra, miniatúr, tvárí a podobnosti vrátane "
+"trénovacích údajov tvárí."
 
 #: ../../setup_application/database_settings.rst:269
 msgid "Database Type Criteria"
@@ -877,12 +888,6 @@ msgid "Database Migration"
 msgstr "Migrácia databázy..."
 
 #: ../../setup_application/database_settings.rst:332
-#, fuzzy
-#| msgid ""
-#| "digiKam comes up with an exclusive tool named **Database Migration**, "
-#| "that allows users to migrate their data. For example, the migration tool "
-#| "can help you move all your data from a SQLite database into a MariaDB "
-#| "database, or vice versa."
 msgid ""
 "digiKam comes up with an exclusive tool named **Database Migration**, that "
 "allows users to migrate their data. For example, the migration tool can help "
@@ -893,7 +898,8 @@ msgstr ""
 "digiKam prichádza s exkluzívnym nástrojom s názvom **Migrácia databázy**, "
 "ktorý umožňuje používateľom migrovať ich dáta. Napríklad migračný nástroj "
 "vám môže pomôcť presunúť všetky vaše dáta z databázy SQLite do databázy "
-"MariaDB alebo naopak."
+"MariaDB alebo naopak. Od verzie digiKam 9.3.0 dokáže nástroj migrovať aj do "
+"PostgreSQL a z neho."
 
 #: ../../setup_application/database_settings.rst:334
 msgid ""
@@ -977,13 +983,6 @@ msgid "Database Statistics"
 msgstr "Databázová štatistika"
 
 #: ../../setup_application/database_settings.rst:364
-#, fuzzy
-#| msgid ""
-#| "digiKam provides a unique tool to show the statistics from your "
-#| "collections. It includes count of images, videos (including individual "
-#| "count by image format), tags etc. this also includes the **Database "
-#| "Backend** (Sqlite or MariaDB) and the **Database Path** (where your "
-#| "collection is located)."
 msgid ""
 "digiKam provides a unique tool to show the statistics from your collections. "
 "It includes count of images, videos (including individual count by image "
@@ -993,8 +992,9 @@ msgid ""
 msgstr ""
 "digiKam poskytuje jedinečný nástroj na zobrazenie štatistík z vašich "
 "kolekcií. Zahŕňa počet obrázkov, videí (vrátane individuálneho počtu podľa "
-"formátu obrázka), štítky atď. Zahŕňa tiež **Back-end databázy** (Sqlite "
-"alebo MariaDB) a **Cestu k databáze** (kde sa nachádza vaša kolekcia)."
+"formátu obrázka), štítky atď. Zahŕňa tiež **Back-end databázy** (Sqlite, "
+"MariaDB alebo PostgreSQL) a **Cestu k databáze** (kde sa nachádza vaša "
+"kolekcia)."
 
 #: ../../setup_application/database_settings.rst:366
 msgid ""
