@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_supported_materials___camera_devices\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-12 02:26+0000\n"
-"PO-Revision-Date: 2026-12-12 07:49+0200\n"
+"POT-Creation-Date: 2026-12-13 03:06+0000\n"
+"PO-Revision-Date: 2026-12-13 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -46,38 +46,40 @@ msgstr "Введение"
 #: ../../supported_materials/camera_devices.rst:21
 msgid ""
 "An easy-to-use camera interface is provided that will download photographs "
-"directly from your digital camera into digiKam Albums. On Linux and Windows, "
-"more than `2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/"
-"support.php>`_ are supported through the gPhoto library. Under macOS, the "
-"cameras and the storage devices are enumerated natively through the Apple "
-"ImageCaptureCore and DiskArbitration frameworks, without any third-party "
-"camera library. Of course, any media or card reader supported by your "
-"operating system will also interface with digiKam."
+"directly from your digital camera into digiKam Albums. On Linux, more than "
+"`2700 digital cameras <http://www.gphoto.org/proj/libgphoto2/support.php>`_ "
+"are supported through the gPhoto library. Under macOS, the cameras and the "
+"storage devices are enumerated natively through the Apple ImageCaptureCore "
+"and DiskArbitration frameworks, and under Windows through the Windows "
+"Portable Devices API, without any third-party camera library. Of course, any "
+"media or card reader supported by your operating system will also interface "
+"with digiKam."
 msgstr ""
 "Предусмотрен простой в использовании интерфейс для работы с камерой, который "
-"получает фотографии напрямую с цифровой камеры в альбомы digiKam. В Linux и "
-"Windows более `2700 цифровых камер <http://www.gphoto.org/proj/libgphoto2/"
-"support.php>`_ поддерживаются через библиотеку gPhoto. В macOS камеры и "
-"устройства хранения перечисляются встроенными средствами системы через "
-"платформы Apple ImageCaptureCore и DiskArbitration, без сторонних библиотек "
-"для работы с камерами. Разумеется, любой носитель или устройство чтения карт "
-"памяти, поддерживаемые операционной системой, также будут работать с digiKam."
+"получает фотографии напрямую с цифровой камеры в альбомы digiKam. В Linux "
+"более `2700 цифровых камер <http://www.gphoto.org/proj/libgphoto2/support."
+"php>`_ поддерживаются через библиотеку gPhoto. В macOS и Windows камеры и "
+"устройства хранения перечисляются встроенными средствами системы, без "
+"сторонних библиотек для работы с камерами: в macOS — через платформы Apple "
+"ImageCaptureCore и DiskArbitration, в Windows — через API Windows Portable "
+"Devices. Разумеется, любой носитель или устройство чтения карт памяти, "
+"поддерживаемые операционной системой, также будут работать с digiKam."
 
 #: ../../supported_materials/camera_devices.rst:25
-msgid ""
-"Camera import is currently not supported on Windows Systems due limitations "
-"in the Gphoto2 library."
-msgstr ""
-"Импорт с камеры в настоящее время не поддерживается в системах Windows из-за "
-"ограничений библиотеки Gphoto2."
-
-#: ../../supported_materials/camera_devices.rst:27
 msgid ""
 "Under macOS, the camera devices are driven natively by the Apple "
 "ImageCaptureCore framework, as described in the dedicated section below."
 msgstr ""
 "В macOS камеры работают через встроенную платформу Apple ImageCaptureCore, "
 "как описано в соответствующем разделе ниже."
+
+#: ../../supported_materials/camera_devices.rst:27
+msgid ""
+"Under Windows, the camera devices are driven natively by the Windows "
+"Portable Devices API, as described in the dedicated section below."
+msgstr ""
+"В Windows камеры работают через встроенный API Windows Portable Devices, как "
+"описано в соответствующем разделе ниже."
 
 #: ../../supported_materials/camera_devices.rst:29
 msgid ""
@@ -104,6 +106,203 @@ msgstr ""
 
 #: ../../supported_materials/camera_devices.rst:33
 msgid ""
+"The camera and the storage device support of digiKam is built on different "
+"native back-ends, one per operating system, completed by the generic Mass "
+"Storage flow available everywhere. The following table summarizes the "
+"capabilities of each back-end, and each one is described in a dedicated "
+"section below."
+msgstr ""
+"Поддержка камер и устройств хранения в digiKam построена на системных "
+"модулях, отдельных для каждой операционной системы, и дополнена общим для "
+"всех систем способом работы с устройствами массового хранения. В таблице "
+"ниже сведены возможности каждого модуля; подробно каждый из них описан в "
+"соответствующем разделе ниже."
+
+#: ../../supported_materials/camera_devices.rst:39
+msgid "Back-end"
+msgstr "Модуль"
+
+#: ../../supported_materials/camera_devices.rst:40
+msgid "Operating system"
+msgstr "Операционная система"
+
+#: ../../supported_materials/camera_devices.rst:41
+msgid "Devices"
+msgstr "Устройства"
+
+#: ../../supported_materials/camera_devices.rst:42
+msgid "Auto-detection and hotplug"
+msgstr "Автоопределение и горячее подключение"
+
+#: ../../supported_materials/camera_devices.rst:43
+msgid "Thumbnails"
+msgstr "Миниатюры"
+
+#: ../../supported_materials/camera_devices.rst:44
+msgid "Upload and deletion"
+msgstr "Загрузка на устройство и удаление"
+
+#: ../../supported_materials/camera_devices.rst:45
+msgid "Tethered capture"
+msgstr "Съёмка с управлением с компьютера"
+
+#: ../../supported_materials/camera_devices.rst:46
+msgid "Storage volume identity"
+msgstr "Идентификация тома"
+
+#: ../../supported_materials/camera_devices.rst:47
+msgid "gPhoto"
+msgstr "gPhoto"
+
+#: ../../supported_materials/camera_devices.rst:48
+msgid "Linux"
+msgstr "Linux"
+
+#: ../../supported_materials/camera_devices.rst:49
+msgid ""
+"The `2700+ supported PTP and MTP cameras <http://www.gphoto.org/proj/"
+"libgphoto2/support.php>`_, and the legacy serial port cameras."
+msgstr ""
+"`Более 2700 поддерживаемых камер PTP и MTP <http://www.gphoto.org/proj/"
+"libgphoto2/support.php>`_, а также старые камеры с последовательным портом."
+
+#: ../../supported_materials/camera_devices.rst:50
+msgid "The gPhoto2 device ports and the Solid hotplug notifications."
+msgstr "Порты устройств gPhoto2 и уведомления Solid о горячем подключении."
+
+#: ../../supported_materials/camera_devices.rst:51
+msgid "Through the gPhoto library, when it is built with libexif."
+msgstr "Через библиотеку gPhoto, если она собрана с libexif."
+
+#: ../../supported_materials/camera_devices.rst:52
+msgid "Supported, with the item locking."
+msgstr "Поддерживаются, включая блокировку объектов."
+
+#: ../../supported_materials/camera_devices.rst:53
+msgid "Supported with the gPhoto2 remote devices."
+msgstr "Поддерживается для удалённых устройств gPhoto2."
+
+#: ../../supported_materials/camera_devices.rst:54
+msgid "The mount point path."
+msgstr "Путь точки подключения."
+
+#: ../../supported_materials/camera_devices.rst:55
+msgid "Apple ImageCaptureCore"
+msgstr "Apple ImageCaptureCore"
+
+#: ../../supported_materials/camera_devices.rst:56
+msgid "macOS"
+msgstr "macOS"
+
+#: ../../supported_materials/camera_devices.rst:57
+msgid ""
+"The PTP and MTP devices, including the iPhone and iPad devices connected "
+"over USB."
+msgstr "Устройства PTP и MTP, включая iPhone и iPad, подключённые по USB."
+
+#: ../../supported_materials/camera_devices.rst:58
+#: ../../supported_materials/camera_devices.rst:66
+msgid "Native, with the import menus updated on plug and unplug."
+msgstr ""
+"Встроенными средствами системы; меню импорта обновляются при подключении и "
+"отключении."
+
+#: ../../supported_materials/camera_devices.rst:59
+msgid "Rendered by the Image Capture framework."
+msgstr "Создаются платформой Image Capture."
+
+#: ../../supported_materials/camera_devices.rst:60
+msgid "Supported."
+msgstr "Поддерживаются."
+
+#: ../../supported_materials/camera_devices.rst:61
+msgid "Supported with the devices that support the remote triggering."
+msgstr "Поддерживается для устройств с удалённым спуском затвора."
+
+#: ../../supported_materials/camera_devices.rst:62
+msgid "The native volume UUID, through DiskArbitration."
+msgstr "Системный UUID тома, через DiskArbitration."
+
+#: ../../supported_materials/camera_devices.rst:63
+msgid "Windows Portable Devices"
+msgstr "Windows Portable Devices"
+
+#: ../../supported_materials/camera_devices.rst:64
+msgid "Windows"
+msgstr "Windows"
+
+#: ../../supported_materials/camera_devices.rst:65
+msgid ""
+"The PTP and MTP devices, the smartphones, and the iPhone and iPad devices "
+"connected over USB, even without a drive letter."
+msgstr ""
+"Устройства PTP и MTP, смартфоны, а также iPhone и iPad, подключённые по USB, "
+"даже без буквы диска."
+
+#: ../../supported_materials/camera_devices.rst:67
+msgid ""
+"Rendered from the item contents, as the embedded thumbnails are not exposed."
+msgstr ""
+"Создаются по содержимому объектов, поскольку встроенные миниатюры недоступны."
+
+#: ../../supported_materials/camera_devices.rst:68
+msgid "According to the capabilities reported by each device."
+msgstr "В зависимости от возможностей, о которых сообщает устройство."
+
+#: ../../supported_materials/camera_devices.rst:69
+msgid "Not supported yet."
+msgstr "Пока не поддерживается."
+
+#: ../../supported_materials/camera_devices.rst:70
+msgid "The native volume GUID, stable when the drive letter changes."
+msgstr "Системный GUID тома, не зависящий от смены буквы диска."
+
+#: ../../supported_materials/camera_devices.rst:71
+msgid "USB Mass Storage"
+msgstr "Устройства массового хранения USB"
+
+#: ../../supported_materials/camera_devices.rst:72
+msgid "Linux, macOS, and Windows"
+msgstr "Linux, macOS и Windows"
+
+#: ../../supported_materials/camera_devices.rst:73
+msgid ""
+"The digital cameras exposing the Mass Storage class, the card readers, and "
+"the removable volumes."
+msgstr ""
+"Цифровые камеры, работающие как устройства массового хранения, устройства "
+"чтения карт памяти и съёмные тома."
+
+#: ../../supported_materials/camera_devices.rst:74
+msgid ""
+"The mounted volumes are proposed automatically under macOS and Windows, and "
+"through the mount point path under Linux."
+msgstr ""
+"В macOS и Windows подключённые тома предлагаются автоматически, в Linux — по "
+"пути точки подключения."
+
+#: ../../supported_materials/camera_devices.rst:75
+msgid "Read from the item files on the mounted volume."
+msgstr "Считываются из файлов на подключённом томе."
+
+#: ../../supported_materials/camera_devices.rst:76
+msgid "Through the mounted file system."
+msgstr "Через подключённую файловую систему."
+
+#: ../../supported_materials/camera_devices.rst:77
+msgid "Not supported."
+msgstr "Не поддерживается."
+
+#: ../../supported_materials/camera_devices.rst:78
+msgid ""
+"The mount point path under Linux, and the native volume UUID or GUID under "
+"macOS and Windows."
+msgstr ""
+"Путь точки подключения в Linux, системный UUID тома в macOS и GUID тома в "
+"Windows."
+
+#: ../../supported_materials/camera_devices.rst:80
+msgid ""
 "Most current digital cameras store data on Compact Flash™ Memory cards and "
 "use USB or FireWire (IEEE-1394 or i-link) connections for data transmission. "
 "The actual transfers to a host computer are commonly carried out using the "
@@ -120,11 +319,11 @@ msgstr ""
 "альтернативы старые фотоаппараты могут использовать подключение через "
 "последовательный порт (RS-232)."
 
-#: ../../supported_materials/camera_devices.rst:36
+#: ../../supported_materials/camera_devices.rst:83
 msgid "Transfers using gPhoto: PTP and Serial Port"
 msgstr "Передача с использованием gPhoto: PTP и последовательный порт"
 
-#: ../../supported_materials/camera_devices.rst:38
+#: ../../supported_materials/camera_devices.rst:85
 msgid ""
 "digiKam employs the gPhoto library to communicate with digital still "
 "cameras. gPhoto is a free, redistributable set of digital camera software "
@@ -142,7 +341,7 @@ msgstr ""
 "Association, который позволяет передавать изображения с цифровых камер на "
 "компьютеры и другие периферийные устройства без дополнительных драйверов."
 
-#: ../../supported_materials/camera_devices.rst:40
+#: ../../supported_materials/camera_devices.rst:87
 msgid ""
 "Many older digital still cameras used the Serial Port to communicate with "
 "host computers. Because photographs are big files and serial port transfers "
@@ -159,7 +358,7 @@ msgstr ""
 "можно найти `по этому адресу <http://www.gphoto.org/proj/libgphoto2/support."
 "php>`_."
 
-#: ../../supported_materials/camera_devices.rst:44
+#: ../../supported_materials/camera_devices.rst:91
 msgid ""
 "gPhoto needs to be built with libexif to properly retrieve thumbnails for "
 "use in digiKam. Exif support is required for thumbnail retrieval on some "
@@ -172,15 +371,15 @@ msgstr ""
 "включена в gPhoto, миниатюры могут не показываться, а извлечение миниатюр "
 "может быть очень медленным."
 
-#: ../../supported_materials/camera_devices.rst:50
+#: ../../supported_materials/camera_devices.rst:97
 msgid "The digiKam Setup Dialog to Configure a gPhoto Camera Device"
 msgstr "Диалог настройки digiKam для настройки камеры gPhoto"
 
-#: ../../supported_materials/camera_devices.rst:53
+#: ../../supported_materials/camera_devices.rst:100
 msgid "Transfers using Apple ImageCaptureCore under MacOS"
 msgstr "Передача данных через Apple ImageCaptureCore в macOS"
 
-#: ../../supported_materials/camera_devices.rst:55
+#: ../../supported_materials/camera_devices.rst:102
 msgid ""
 "Under macOS, digiKam drives the digital cameras natively through the Apple "
 "ImageCaptureCore framework, the same engine behind the Image Capture "
@@ -194,7 +393,7 @@ msgstr ""
 "встроенным драйвером исчезли давние конфликты со службой PTP в macOS, "
 "которая занимала порт USB подключённой камеры."
 
-#: ../../supported_materials/camera_devices.rst:57
+#: ../../supported_materials/camera_devices.rst:104
 msgid ""
 "The PTP and MTP devices are enumerated automatically, including the iPhone "
 "and iPad devices connected over USB. The cameras are auto-detected with "
@@ -212,7 +411,7 @@ msgstr ""
 "чтобы просматривать и загружать его содержимое, разблокируйте устройство на "
 "его экране."
 
-#: ../../supported_materials/camera_devices.rst:59
+#: ../../supported_materials/camera_devices.rst:106
 msgid ""
 "The native driver supports the item listing with the file properties "
 "recorded by the device, the thumbnails rendered by the Image Capture "
@@ -225,7 +424,7 @@ msgstr ""
 "управлением с компьютера на устройствах, поддерживающих удалённый спуск "
 "затвора."
 
-#: ../../supported_materials/camera_devices.rst:61
+#: ../../supported_materials/camera_devices.rst:108
 msgid ""
 "The memory cards, the card readers, and the USB mass storage volumes are "
 "enumerated natively as well, through the DiskArbitration framework. Each "
@@ -238,15 +437,90 @@ msgstr ""
 "перечисляются встроенными средствами системы, через платформу "
 "DiskArbitration. Каждый том опознаётся по системному UUID тома, поэтому "
 "отметки **уже загружено**, которые ставит digiKam, сохраняются между "
-"сеансами. Подключённые тома автоматически появляются в меню "
+"сеансами. Подключённые тома автоматически появляются в меню :menuselection:"
+"`Импорт --> Устройства хранения USB` и :menuselection:`Импорт --> Устройства "
+"чтения карт памяти`."
+
+#: ../../supported_materials/camera_devices.rst:111
+msgid "Transfers using Windows Portable Devices under Windows"
+msgstr "Передача данных через Windows Portable Devices в Windows"
+
+#: ../../supported_materials/camera_devices.rst:113
+msgid ""
+"Under Windows, digiKam drives the digital cameras natively through the "
+"Windows Portable Devices API, the same engine behind the device view of the "
+"Windows Explorer. The gPhoto library is not used at all: the historical "
+"limitation that kept the camera import unusable on this platform, due to the "
+"conflicts of the gPhoto2 driver with the native Windows device stack, is "
+"gone with the native driver."
+msgstr ""
+"В Windows digiKam работает с цифровыми камерами встроенными средствами "
+"системы через API Windows Portable Devices — тот же, на котором построен "
+"просмотр устройств в Проводнике Windows. Библиотека gPhoto не используется "
+"вовсе: с встроенным драйвером исчезло давнее ограничение, из-за которого "
+"импорт с камеры на этой платформе не работал (драйвер gPhoto2 конфликтовал с "
+"системными драйверами устройств Windows)."
+
+#: ../../supported_materials/camera_devices.rst:115
+msgid ""
+"The PTP and MTP devices are enumerated automatically, including the "
+"smartphones and the iPhone and iPad devices connected over USB, even when "
+"the device does not expose a drive letter. The cameras are auto-detected "
+"with their native device paths, and the :menuselection:`Import --> Cameras` "
+"menu updates automatically when a device is plugged or unplugged. A device "
+"protected by a passcode, typically an iPhone, appears with an access "
+"restriction: unlock the device on its screen and accept the trust dialog to "
+"browse and download its contents."
+msgstr ""
+"Устройства PTP и MTP перечисляются автоматически, включая смартфоны, а также "
+"iPhone и iPad, подключённые по USB, даже если у устройства нет буквы диска. "
+"Камеры определяются автоматически вместе с их системными путями устройств, а "
+"меню :menuselection:`Импорт --> Камеры` обновляется автоматически при "
+"подключении и отключении устройства. Устройство, защищённое код-паролем "
+"(обычно iPhone), показывается с ограничением доступа: чтобы просматривать и "
+"загружать его содержимое, разблокируйте устройство на его экране и "
+"подтвердите доверие к компьютеру."
+
+#: ../../supported_materials/camera_devices.rst:117
+msgid ""
+"The native driver supports the item listing with the file properties "
+"recorded by the device, the thumbnails, the download, the upload, and the "
+"deletion of items, according to the capabilities reported by each device. "
+"The thumbnails are rendered from the item contents, as the Windows Portable "
+"Devices API does not expose the thumbnails embedded by the devices. The "
+"tethered capture is not supported yet by the native driver."
+msgstr ""
+"Встроенный драйвер поддерживает вывод списка объектов со свойствами файлов, "
+"записанными устройством, миниатюры, загрузку с устройства и на устройство, а "
+"также удаление объектов — в зависимости от возможностей, о которых сообщает "
+"устройство. Миниатюры создаются по содержимому объектов, поскольку API "
+"Windows Portable Devices не даёт доступа к миниатюрам, встроенным "
+"устройством. Съёмка с управлением с компьютера встроенным драйвером пока не "
+"поддерживается."
+
+#: ../../supported_materials/camera_devices.rst:119
+msgid ""
+"The memory cards, the card readers, and the USB mass storage volumes are "
+"enumerated natively as well, through the Windows volume manager. Each volume "
+"is identified by its native volume GUID, so the **already downloaded** flags "
+"recorded by digiKam stay stable across sessions, even when the drive letter "
+"changes. The mounted volumes appear automatically in the :menuselection:"
+"`Import --> USB Storage Devices` and :menuselection:`Import --> Card "
+"Readers` menus."
+msgstr ""
+"Карты памяти, устройства чтения карт памяти и тома USB-накопителей также "
+"перечисляются встроенными средствами системы, через диспетчер томов Windows. "
+"Каждый том опознаётся по системному GUID тома, поэтому отметки **уже "
+"загружено**, которые ставит digiKam, сохраняются между сеансами, даже если "
+"буква диска изменилась. Подключённые тома автоматически появляются в меню "
 ":menuselection:`Импорт --> Устройства хранения USB` и :menuselection:`Импорт "
 "--> Устройства чтения карт памяти`."
 
-#: ../../supported_materials/camera_devices.rst:64
+#: ../../supported_materials/camera_devices.rst:122
 msgid "Transfers using Mass Storage device"
 msgstr "Передача с использованием устройства массового хранения"
 
-#: ../../supported_materials/camera_devices.rst:66
+#: ../../supported_materials/camera_devices.rst:124
 msgid ""
 "For devices that are not directly supported by gPhoto, there is support for "
 "the Mass Storage protocol, which is well supported under GNU/Linux®. This "
@@ -258,7 +532,7 @@ msgstr ""
 "Это относится ко многим цифровым камерам и устройствам чтения карт памяти. "
 "Интерфейсы массового хранения:"
 
-#: ../../supported_materials/camera_devices.rst:68
+#: ../../supported_materials/camera_devices.rst:126
 msgid ""
 "**USB Mass Storage**: a computer interface using communication protocols "
 "defined by the USB Implementers Forum that runs on the Universal Serial Bus. "
@@ -273,7 +547,7 @@ msgstr ""
 "современные цифровые камеры поддерживают USB версии 1, а в дальнейшем будут "
 "поддерживать USB версии 2."
 
-#: ../../supported_materials/camera_devices.rst:70
+#: ../../supported_materials/camera_devices.rst:128
 msgid ""
 "**FireWire Mass Storage**: a computer interface using communication "
 "protocols developed primarily by Apple Computer in the 1990s. FireWire "
@@ -290,24 +564,34 @@ msgstr ""
 "устройств хранения, включая цифровые камеры, хотя немногие камеры "
 "поддерживают FireWire."
 
-#: ../../supported_materials/camera_devices.rst:72
+#: ../../supported_materials/camera_devices.rst:130
 msgid ""
 "To use a generic Mass Storage device with digiKam, select :menuselection:"
 "`Import --> Camera --> Add Camera Manually...`, add your device and set the "
 "correct mount point path. Under macOS, the mounted volumes are proposed "
 "automatically in the import menus, and a manually added Mass Storage device "
-"is identified by its native volume UUID."
+"is identified by its native volume UUID. Under Windows, the mounted volumes "
+"are proposed automatically in the import menus as well, and a manually added "
+"Mass Storage device is identified by its native volume GUID."
 msgstr ""
 "Чтобы использовать с digiKam обычное устройство массового хранения, выберите "
 ":menuselection:`Импорт --> Камера --> Добавить камеру...`, добавьте "
-"устройство и укажите правильный путь точки подключения. В macOS подключённые "
-"тома автоматически предлагаются в меню импорта, а добавленное вручную "
-"устройство массового хранения опознаётся по системному UUID тома."
+"устройство и укажите правильный путь точки подключения. В macOS и Windows "
+"подключённые тома автоматически предлагаются в меню импорта, а добавленное "
+"вручную устройство массового хранения опознаётся по системному "
+"идентификатору тома: в macOS — по UUID, в Windows — по GUID."
 
-#: ../../supported_materials/camera_devices.rst:74
+#: ../../supported_materials/camera_devices.rst:132
 msgid ""
 "For details see the :ref:`Camera settings <camera_settings>` section of the "
 "Setup Application chapter."
 msgstr ""
 "Подробнее см. в разделе :ref:`Параметры камеры <camera_settings>` главы "
 "«Настройка приложения»."
+
+#~ msgid ""
+#~ "Camera import is currently not supported on Windows Systems due "
+#~ "limitations in the Gphoto2 library."
+#~ msgstr ""
+#~ "Импорт с камеры в настоящее время не поддерживается в системах Windows из-"
+#~ "за ограничений библиотеки Gphoto2."
