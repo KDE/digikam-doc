@@ -83,7 +83,10 @@ smartquotes_excludes = {'languages':[
 # This reStructuredText will be included at the begin of every source file.
 #rst_prolog = ""
 # This reStructuredText will be included at the end of every source file.
-rst_epilog = ""
+# Define a named link target to the EPUB version of the manual for the current
+# build language (the 'language' variable is set at build time by the CI for
+# each translation, see .gitlab-ci.yml). Used by the home page index.rst.
+rst_epilog = ".. _digikam manual epub: https://docs.digikam.org/%s/epub/DigikamManual.epub\n" % language
 
 # -- Options for HTML output -------------------------------------------------
 

@@ -16,7 +16,7 @@ Welcome to the manual for `digiKam <https://www.digikam.org>`_, the free and ope
 
 You can download the current version of digiKam `here <https://www.digikam.org/download/>`_.
 
-You can download this manual as an `EPUB <https://docs.digikam.org/en/epub/DigikamManual.epub>`_.
+You can download this manual as an `EPUB <digikam manual epub_>`_.
 
 ###############
 Getting Started
