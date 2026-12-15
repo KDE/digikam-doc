@@ -270,22 +270,22 @@ Database Type Criteria
 
 See the summary below to choose the right database type depending on your use case.
 
-    ============== ================ ========== ====================================================================================
-    Storage        Type             Items      Remarks
-    ============== ================ ========== ====================================================================================
-    HDD            SQLite           < 500K     **Warning: WAL is mandatory.**
-    HDD            MariaDB-Internal > 500K
-    SSD            SQLite                      WAL is optional.
+    ============== ================== ========== ====================================================================================================================
+    Storage        Type               Items      Remarks
+    ============== ================== ========== ====================================================================================================================
+    HDD            SQLite             < 500K     **Warning: WAL is mandatory.**
+    HDD            MariaDB-Internal   > 500K
+    SSD            SQLite                        WAL is optional.
     SSD            MariaDB-Internal
-    NVME           SQLite                      WAL is optional.
+    NVME           SQLite                        WAL is optional.
     NVME           MariaDB-Internal
-    Removable      SQLite           < 500K     **Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**
-    Removable      MariaDB-Internal > 500K     **Warning: USB 3.1 minimum with NVMe drive.**
-    Network FS     SQLite                      **Prohibited: SQLite databases must be stored on local file system.**
-    Network FS     MariaDB-Internal            **Prohibited: MariaDB databases must be stored on local file system.**
-    Remote         MariaDB-Server              Gigabit Ethernet or higher is recommended.
-    Remote         PostgreSQL-Server           Gigabit Ethernet or higher is recommended. PostgreSQL 13+ required.
-    ============== ================ ========== ====================================================================================
+    Removable      SQLite             < 500K     **Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**
+    Removable      MariaDB-Internal   > 500K     **Warning: USB 3.1 minimum with NVMe drive.**
+    Network FS     SQLite                        **Prohibited: SQLite databases must be stored on local file system.**
+    Network FS     MariaDB-Internal              **Prohibited: MariaDB databases must be stored on local file system.**
+    Remote         MariaDB-Server                Gigabit Ethernet or higher is recommended.
+    Remote         PostgreSQL-Server             Gigabit Ethernet or higher is recommended. PostgreSQL 13+ required.
+    ============== ================== ========== ====================================================================================================================
 
 .. glossary::
 

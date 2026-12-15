@@ -311,9 +311,9 @@ Face Management
 
         **For NVIDIA GPU users** (e.g., GeForce RTX 2070 Super, RTX 3060 Ti, etc.), additional steps are required to ensure successful GPU detection by OpenCV's AI backend. The NVIDIA `Cuda SDKs <https://en.wikipedia.org/wiki/CUDA>`_ must be installed on your system:
 
-        1. Install the **NVIDIA CUDA Toolkit** from the `official NVIDIA website <https://developer.nvidia.com/cuda/toolkit>`_. Select a **Custom** installation and choose only the components **CUDA/Runtime/Libraries/OPENCL** and **CUDA/Runtime/Libraries/CUBLAS**.
+        1. Install the **NVIDIA CUDA Toolkit** from the `official NVIDIA website <https://developer.nvidia.com/cuda/toolkit>`__. Select a **Custom** installation and choose only the components **CUDA/Runtime/Libraries/OPENCL** and **CUDA/Runtime/Libraries/CUBLAS**.
 
-        2. Install the **cuDNN Library** from the `official NVIDIA website <https://developer.nvidia.com/cudnn>`_. Select a **Custom** installation and choose only **cuDNN for CUDA/Runtime**.
+        2. Install the **cuDNN Library** from the `official NVIDIA website <https://developer.nvidia.com/cudnn>`__. Select a **Custom** installation and choose only **cuDNN for CUDA/Runtime**.
 
         3. Set the **`OPENCV_OPENCL_DEVICE`** system environment variable to **`NVIDIA:GPU:0`**. Under Windows, this can be done with the `System Control Panel <https://www.computerhope.com/issues/ch000549.htm>`_.
 
