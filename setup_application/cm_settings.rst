@@ -43,7 +43,7 @@ If color management is enabled, then you must select a **Working Color Space** p
 
     **System Monitor Profile Detection vs. Working Color Space and Manual Selection:** Selecting a **Working Color Space** defines how digiKam stores and edits pixel colors internally and operates independently of your monitor profile. For display on your screen, automatic desktop detection always takes priority over the manual **Monitor profile** selector in the **Profiles** tab:
 
-    - Under **Wayland compositors with native color management** (such as KDE Plasma 6 / KWin), the desktop compositor converts window contents to your monitor's profile, so digiKam renders to the compositor's sRGB target and disables manual monitor selection to prevent double color conversions.
+    - Under **Wayland compositors with native color management** (such as KDE Plasma 6 / KWin), the desktop compositor converts window contents to your monitor's profile, so digiKam tags its content explicitly instead (interface as sRGB + gamma 2.2, image canvases with a negotiated wide-gamut target) and disables manual monitor selection to prevent double color conversions.
     - Under **X11**, **Windows**, **macOS**, and **Wayland compositors using ``colord``**, any monitor profile configured in your desktop settings overrides the manual selector.
     - The manually selected **Monitor profile** in the **Profiles** tab is used only as a fallback when no compositor-managed pipeline or desktop display profile is provided (and your saved manual selection stays preserved in configuration even when system management overrides it). If neither provides a profile, digiKam defaults to sRGB.
 
@@ -84,7 +84,7 @@ The **Profiles** tab includes options for setting the ICC Color Profiles for you
 
     The Color Management Profiles Configuration Page
 
-The **Monitor profile** option selects the fallback color profile for your screen when your desktop environment does not supply one automatically. When digiKam receives a profile from desktop color settings (under X11, ``colord``, Windows, or macOS), the selector displays ``Monitor Profile From System Settings``. On Wayland desktops advertising native compositor color management (``wp_color_manager_v1``), the selector is disabled and shows ``Managed by your desktop (Wayland color management)`` alongside an explanatory note, and the adjacent information button reports the compositor target profile (**sRGB (Pure Gamma 2.2)**); any previously saved manual monitor profile remains preserved in your configuration. See :ref:`Automatic Monitor Profile Detection <automatic_monitor_profile_detection>` for full details.
+The **Monitor profile** option selects the fallback color profile for your screen when your desktop environment does not supply one automatically. When digiKam receives a profile from desktop color settings (under X11, ``colord``, Windows, or macOS), the selector displays ``Monitor Profile From System Settings``. On Wayland desktops advertising native compositor color management (``wp_color_manager_v1``), the selector is disabled and shows ``Managed by your desktop (Wayland color management)`` alongside an explanatory note, and the adjacent information button reports the color target negotiated with the compositor for the current screen; any previously saved manual monitor profile remains preserved in your configuration. See :ref:`Automatic Monitor Profile Detection <automatic_monitor_profile_detection>` for full details.
 
 .. figure:: ../color_management/images/cm_wayland_monitor_profile.webp
     :alt:
@@ -92,7 +92,7 @@ The **Monitor profile** option selects the fallback color profile for your scree
 
     The Monitor Profile Settings Disabled When Wayland Compositor Color Management Is Active
 
-Enable **Use color managed view in editor** to apply display color management when viewing images in the Image Editor (rendering from your working color space to your active monitor profile, or to the Wayland compositor target on compositor-managed desktops), rather than leaving on-screen colors unmanaged. You can toggle this option at any time (for example with :kbd:`F12`). Enabling it can slow down image rendering slightly, depending on the speed of your computer.
+Enable **Use color managed view in editor** to apply display color management when viewing images in the Image Editor (rendering from your working color space to your active monitor profile, or to the Wayland compositor target on compositor-managed desktops), rather than leaving on-screen colors unmanaged. You can toggle this option at any time (for example with :kbd:`F12`). Enabling it can slow down image rendering slightly, depending on the speed of your computer. Under Wayland with the compositor-managed mode, disabling this option reverts the image canvases to the standard sRGB + gamma 2.2 baseline used by the application interface, so the displayed colors stay consistent with the desktop in all cases.
 
 **Use color managed view for previews and thumbnails**: Enable this option to also use color management to render previews and thumbnails in Icon-View, Light-Table, and the Import Tool.
 
