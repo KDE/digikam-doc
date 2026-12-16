@@ -6,17 +6,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
-"PO-Revision-Date: 2024-12-06 11:18+0100\n"
+"POT-Creation-Date: 2026-12-15 09:13+0000\n"
+"PO-Revision-Date: 2026-12-15 12:43+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
-"%100==4 ? 3 : 0);\n"
-"X-Generator: Poedit 3.5\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0);\n"
+"X-Generator: Poedit 3.10\n"
 
 #: ../../import_tools/scanner_import.rst:-1
 msgid "digiKam Import From Digital Scanner"
@@ -36,25 +36,37 @@ msgstr ":ref:`Uvoz iz optičnega bralnika <import_tools>`"
 
 #: ../../import_tools/scanner_import.rst:16
 msgid ""
-"This tool can scan images using a flatbed scanner. It uses an interface for "
-"the `SANE Library <http://sane-project.org/>`_ to control the scanner. It "
-"can save scanned images into all of the main image formats that digiKam "
-"supports."
+"This tool can scan images using a flatbed scanner. The scanners are driven "
+"through the native scanner backends of the platforms: the `SANE Library "
+"<http://sane-project.org/>`_ on Linux and the other Unix platforms, the "
+"Windows Image Acquisition backend under Windows, and the ImageCapture "
+"framework under MacOS. The network scanners answer through the native "
+"discovery of the platforms: the Web Services on Devices discovery under "
+"Windows, the eSCL announcement under MacOS. It can save scanned images into "
+"all of the main image formats that digiKam supports."
 msgstr ""
-"To orodje lahko optično prebira slike z namiznim skenerjem. Za nadzor "
-"optičnega bralnika uporablja vmesnik za `SANE Library <http://sane-project."
-"org/>`_. Skenirane slike lahko shrani v vse glavne formate slik, ki jih "
-"digiKam podpira."
+"To orodje lahko zajema slike s pomočjo namiznega optičnega čitalnika. "
+"Delovanje čitalnikov je zagotovljeno prek izvornih vmesnikov posameznih "
+"platform: knjižnice `SANE <http://sane-project.org/>`_ v sistemih Linux in "
+"drugih sistemih Unix, vmesnika WIA (Windows Image Acquisition) v sistemu "
+"Windows ter ogrodja ImageCapture v sistemu macOS. Omrežni čitalniki so "
+"zaznani prek mehanizmov, ki so lastni posameznim platformam: prek protokola "
+"WSD (Web Services on Devices) v sistemu Windows in protokola eSCL v sistemu "
+"macOS. Zajemljene slike je mogoče shraniti v vse glavne slikovne formate, ki "
+"jih podpira program digiKam."
 
 #: ../../import_tools/scanner_import.rst:20
 msgid ""
-"You can check the status of your scanner support from the SANE project "
-"website by using `this manufacturers list <http://www.sane-project.org/sane-"
-"mfgs.html>`_."
+"On the Unix platforms, you can check the status of your scanner support from "
+"the SANE project website by using `this manufacturers list <http://www.sane-"
+"project.org/sane-mfgs.html>`_. Under Windows and MacOS, the scanner support "
+"follows the device support of the platform itself."
 msgstr ""
-"Stanje podpore za vaš optični bralnik lahko preverite na spletni strani "
-"projekta SANE z uporabo `tega seznama proizvajalcev <http://www.sane-project."
-"org/sane-mfgs.html>`_."
+"Na platformah Unix lahko stanje podpore za svoj optični čitalnik preverite "
+"na spletnem mestu projekta SANE s pomočjo `tega seznama proizvajalcev "
+"<http://www.sane-project.org/sane-mfgs.html>`_. V sistemih Windows in MacOS "
+"je podpora za optične čitalnike odvisna od podpore za naprave, ki jo "
+"zagotavlja sama platforma."
 
 #: ../../import_tools/scanner_import.rst:22
 msgid ""
@@ -95,12 +107,12 @@ msgstr ""
 msgid ""
 "The main window presents the user with three sets of scan options: Basic, "
 "Advanced, and Scanner Specific. The **Basic Options** tab contains the most "
-"common parameters that the SANE scanner backends provide."
+"common parameters that the scanner backends provide."
 msgstr ""
-"V glavnem oknu so uporabniku na voljo trije nizi možnosti skeniranja: "
-"osnovno, napredno in specifično za optični bralnik. Zavihek **Osnovne "
-"možnosti** vsebuje najpogostejše parametre, ki jih ponujajo ozadja skenerja "
-"SANE."
+"Glavno okno uporabniku ponuja tri sklope možnosti skeniranja: osnovne, "
+"napredne in možnosti, specifične za optični čitalnik. Zavihek **Osnovne "
+"možnosti** vsebuje najpogostejše parametre, ki jih zagotavljajo zaledni "
+"moduli optičnega čitalnika."
 
 #: ../../import_tools/scanner_import.rst:42
 msgid "The Basic Options View from Scanner Import Dialog"
@@ -123,22 +135,35 @@ msgstr ""
 #: ../../import_tools/scanner_import.rst:52
 msgid ""
 "The **Scanner Specific Options** tab contains all of the scanner specific "
-"options. The options listed here depend on the SANE parameters supported by "
-"your driver. The scanner import dialog should be able to display most of the "
-"parameter types that SANE provides."
+"options. The options listed here depend on the parameters supported by your "
+"scanner driver. The scanner import dialog should be able to display most of "
+"the parameter types that the backends provide."
 msgstr ""
-"Zavihek **Specifične možnosti optičnega bralnika** vsebuje vse specifične "
-"možnosti optičnega bralnika. Tukaj navedene možnosti so odvisne od "
-"parametrov SANE, ki jih podpira vaš gonilnik. Pogovorno okno za uvoz "
-"optičnega bralnika bi moralo imeti možnost prikazati večino vrst parametrov, "
-"ki jih nudi SANE."
+"Zavihek **Možnosti, specifične za optični bralnik** vsebuje vse možnosti, "
+"specifične za optični bralnik. Možnosti, navedene tukaj, so odvisne od "
+"parametrov, ki jih podpira gonilnik vašega optičnega bralnika. Pogovorno "
+"okno za uvoz optičnega bralnika bi moralo prikazovati večino vrst "
+"parametrov, ki jih ponujajo ozadja."
 
-#: ../../import_tools/scanner_import.rst:58
+#: ../../import_tools/scanner_import.rst:56
+msgid ""
+"The native WIA and ImageCapture backends of the Windows and MacOS platforms "
+"currently expose a smaller set of scanner options than the SANE backend: the "
+"Scanner Specific Options tab can be sparse on these platforms, and some of "
+"the Basic and Advanced options can be absent there."
+msgstr ""
+"Izvorni zaledni sistemi WIA in ImageCapture na platformah Windows in MacOS "
+"trenutno ponujajo manj možnosti za skeniranje kot zaledni sistem SANE; "
+"zavihek z možnostmi, specifičnimi za optični čitalnik, je lahko na teh "
+"platformah precej prazen, manjkajo pa lahko tudi nekatere osnovne in "
+"napredne možnosti."
+
+#: ../../import_tools/scanner_import.rst:62
 msgid "The Specific Options View from Scanner Import Dialog"
 msgstr ""
 "Pogled posebnih možnosti iz pogovornega okna za uvoz optičnega bralnika"
 
-#: ../../import_tools/scanner_import.rst:60
+#: ../../import_tools/scanner_import.rst:64
 msgid ""
 "The settings area in the Scanner Import Dialog can be collapsed or expanded "
 "by clicking on the little arrow on top of the options splitter. The "
@@ -150,15 +175,15 @@ msgstr ""
 "možnosti. Strnjevalnik lahko prekriva območje predogleda, vendar zbledi "
 "proč, ko se kazalec miške premakne ven iz strnjevalnika."
 
-#: ../../import_tools/scanner_import.rst:62
+#: ../../import_tools/scanner_import.rst:66
 msgid "Click on the **Scan** button to scan the entire image."
 msgstr "Za skeniranje celotne slike kliknite gumb **Skeniraj**."
 
-#: ../../import_tools/scanner_import.rst:68
+#: ../../import_tools/scanner_import.rst:72
 msgid "The Digital Preview from Scanner Import Dialog"
 msgstr "Digitalni predogled iz pogovornega okna za uvoz optičnega bralnika"
 
-#: ../../import_tools/scanner_import.rst:70
+#: ../../import_tools/scanner_import.rst:74
 msgid ""
 "To scan a selected portion of an image, first click the **Preview** button "
 "to perform a quick preview scan. Then select the part of the scan area to "
@@ -170,7 +195,7 @@ msgstr ""
 "skeniranja, da izvedete končno skeniranje, preden kliknete gumb Skeniraj. "
 "Prikazal se bo potek skeniranja."
 
-#: ../../import_tools/scanner_import.rst:72
+#: ../../import_tools/scanner_import.rst:76
 msgid ""
 "Sometimes you need only specific parts of an image. Instead of scanning the "
 "whole picture and then using the Image Editor to save different parts of the "
@@ -182,12 +207,12 @@ msgstr ""
 "slike v ločene datoteke, lahko uporabite funkcijo večkratne izbire samega "
 "orodja."
 
-#: ../../import_tools/scanner_import.rst:78
+#: ../../import_tools/scanner_import.rst:82
 msgid "The Multiple Selection over Preview from Scanner Import Dialog"
 msgstr ""
 "Večkratna izbira v predogledu iz pogovornega okna za uvoz optičnega bralnika"
 
-#: ../../import_tools/scanner_import.rst:80
+#: ../../import_tools/scanner_import.rst:84
 msgid ""
 "Scan a preview and then use the left mouse button to select the first part "
 "of the image from the preview. Hover over the selected area with the mouse "
@@ -200,7 +225,7 @@ msgstr ""
 "gumb **Zeleni plus**, da izberete območje. Izbrana območja so označena z "
 "rdečo obrobo. Zdaj na enak način izberite naslednje dele slike."
 
-#: ../../import_tools/scanner_import.rst:82
+#: ../../import_tools/scanner_import.rst:86
 msgid ""
 "To remove a single selection, hover over the area with the mouse cursor and "
 "click on the **Red Minus** button. All selections in the preview can be "
@@ -212,7 +237,7 @@ msgstr ""
 "odstranite tako, da izberete element **Počisti izbire** v kontekstnem "
 "meniju, ki se prikaže s klikom na desni gumb miške."
 
-#: ../../import_tools/scanner_import.rst:84
+#: ../../import_tools/scanner_import.rst:88
 msgid ""
 "If you place two separate images or photos on your scanner and run a preview "
 "scan, the tool will automatically preselect the different areas."
@@ -220,7 +245,7 @@ msgstr ""
 "Če postavite dve ločeni sliki ali fotografiji na optični bralnik in zaženete "
 "skeniranje predogleda, bo orodje samodejno vnaprej izbralo različna področja."
 
-#: ../../import_tools/scanner_import.rst:86
+#: ../../import_tools/scanner_import.rst:90
 msgid ""
 "Once satisfied with the selected areas, start the final batch scan to scan "
 "all the selections. The selected parts of the image are scanned and saved "
@@ -229,6 +254,17 @@ msgstr ""
 "Ko ste zadovoljni z izbranimi območji, začnite končno skeniranje paketa vseh "
 "izbir. Izbrani deli slike se skenirajo in shranijo ločeno v različne "
 "datoteke."
+
+#~ msgid ""
+#~ "This tool can scan images using a flatbed scanner. It uses an interface "
+#~ "for the `SANE Library <http://sane-project.org/>`_ to control the "
+#~ "scanner. It can save scanned images into all of the main image formats "
+#~ "that digiKam supports."
+#~ msgstr ""
+#~ "To orodje lahko optično prebira slike z namiznim skenerjem. Za nadzor "
+#~ "optičnega bralnika uporablja vmesnik za `SANE Library <http://sane-"
+#~ "project.org/>`_. Skenirane slike lahko shrani v vse glavne formate slik, "
+#~ "ki jih digiKam podpira."
 
 #~ msgid "Contents"
 #~ msgstr "Vsebina"

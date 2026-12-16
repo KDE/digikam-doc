@@ -1,16 +1,16 @@
 # Translation of docs_digikam_org_import_tools___scanner_import.po to Catalan
-# Copyright (C) 2023-2024 This_file_is_part_of_KDE
+# Copyright (C) 2023-2026 This_file_is_part_of_KDE
 # Licensed under the <a href="https://spdx.org/licenses/GFDL-1.2-or-later.html">terms of the GNU Free Documentation License 1.2</a> unless stated otherwise
 # This file is distributed under the same license as the digiKam Manual package.
 #
 # SPDX-FileCopyrightText: 2023 Antoni Bella Pérez <antonibella5@yahoo.com>
-# SPDX-FileCopyrightText: 2024 Josep M. Ferrer <txemaq@gmail.com>
+# SPDX-FileCopyrightText: 2024, 2026 Josep M. Ferrer <txemaq@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: digikam-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
-"PO-Revision-Date: 2024-12-06 13:55+0100\n"
+"POT-Creation-Date: 2026-12-15 09:13+0000\n"
+"PO-Revision-Date: 2026-12-15 13:29+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 22.12.3\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 #: ../../import_tools/scanner_import.rst:-1
 msgid "digiKam Import From Digital Scanner"
@@ -39,26 +39,41 @@ msgstr ":ref:`Importar des d'un escàner <import_tools>`"
 # skip-rule: t-acc_obe
 #: ../../import_tools/scanner_import.rst:16
 msgid ""
-"This tool can scan images using a flatbed scanner. It uses an interface for "
-"the `SANE Library <http://sane-project.org/>`_ to control the scanner. It "
-"can save scanned images into all of the main image formats that digiKam "
-"supports."
+"This tool can scan images using a flatbed scanner. The scanners are driven "
+"through the native scanner backends of the platforms: the `SANE Library "
+"<http://sane-project.org/>`_ on Linux and the other Unix platforms, the "
+"Windows Image Acquisition backend under Windows, and the ImageCapture "
+"framework under MacOS. The network scanners answer through the native "
+"discovery of the platforms: the Web Services on Devices discovery under "
+"Windows, the eSCL announcement under MacOS. It can save scanned images into "
+"all of the main image formats that digiKam supports."
 msgstr ""
-"Aquesta eina pot escanejar imatges utilitzant un escàner pla. Utilitza una "
-"interfície de la `biblioteca SANE <http://sane-project.org/>`_ per a "
-"controlar l'escàner. Pot desar les imatges escanejades en tots els formats "
-"d'imatge principals admesos pel digiKam."
+"Aquesta eina pot escanejar imatges utilitzant un escàner pla. Els escàners "
+"són manejats mitjançant els dorsals nadius d'escàner de les plataformes: la "
+"`Biblioteca SANE <http://sane-project.org/>`_ al Linux i les altres "
+"plataformes Unix, el dorsal Windows Image Acquisition al Windows, i l'entorn "
+"de treball ImageCapture al MacOS. Els escàners de xarxa responen a través "
+"del descobriment natiu de les plataformes: el descobriment de serveis web en "
+"dispositius al Windows, l'anunci eSCL al MacOS. Podeu desar imatges "
+"escanejades en tots els formats d'imatge principals que admet el digiKam."
 
 # skip-rule: t-acc_obe
 #: ../../import_tools/scanner_import.rst:20
+#| msgid ""
+#| "You can check the status of your scanner support from the SANE project "
+#| "website by using `this manufacturers list <http://www.sane-project.org/"
+#| "sane-mfgs.html>`_."
 msgid ""
-"You can check the status of your scanner support from the SANE project "
-"website by using `this manufacturers list <http://www.sane-project.org/sane-"
-"mfgs.html>`_."
+"On the Unix platforms, you can check the status of your scanner support from "
+"the SANE project website by using `this manufacturers list <http://www.sane-"
+"project.org/sane-mfgs.html>`_. Under Windows and MacOS, the scanner support "
+"follows the device support of the platform itself."
 msgstr ""
-"Podeu verificar l'estat del suport del vostre escàner des del lloc web del "
-"projecte SANE utilitzant `aquesta llista de fabricants <http://www.sane-"
-"project.org/sane-mfgs.html>`_."
+"A les plataformes Unix, podeu verificar l'estat del suport del vostre "
+"escàner des del lloc web del projecte SANE utilitzant `aquesta llista de "
+"fabricants <http://www.sane-project.org/sane-mfgs.html>`_. Al Windows i el "
+"MacOS, el suport de l'escàner segueix el suport del dispositiu de la mateixa "
+"plataforma."
 
 #: ../../import_tools/scanner_import.rst:22
 msgid ""
@@ -95,15 +110,19 @@ msgstr ""
 "En aquest cas, sortiu de l'eina, connecteu l'escàner i reinicieu el digiKam."
 
 #: ../../import_tools/scanner_import.rst:36
+#| msgid ""
+#| "The main window presents the user with three sets of scan options: Basic, "
+#| "Advanced, and Scanner Specific. The **Basic Options** tab contains the "
+#| "most common parameters that the SANE scanner backends provide."
 msgid ""
 "The main window presents the user with three sets of scan options: Basic, "
 "Advanced, and Scanner Specific. The **Basic Options** tab contains the most "
-"common parameters that the SANE scanner backends provide."
+"common parameters that the scanner backends provide."
 msgstr ""
 "La finestra principal presenta a l'usuari tres conjunts d'opcions "
 "d'escaneig: Bàsic, Avançat i Específic de l'escàner. La pestanya **Opcions "
 "bàsiques** conté els paràmetres més habituals que proporcionen els dorsals "
-"d'escàner SANE."
+"d'escàner."
 
 #: ../../import_tools/scanner_import.rst:42
 msgid "The Basic Options View from Scanner Import Dialog"
@@ -124,24 +143,42 @@ msgstr ""
 "La vista de les opcions avançades des del diàleg d'importació de l'escàner"
 
 #: ../../import_tools/scanner_import.rst:52
+#| msgid ""
+#| "The **Scanner Specific Options** tab contains all of the scanner specific "
+#| "options. The options listed here depend on the SANE parameters supported "
+#| "by your driver. The scanner import dialog should be able to display most "
+#| "of the parameter types that SANE provides."
 msgid ""
 "The **Scanner Specific Options** tab contains all of the scanner specific "
-"options. The options listed here depend on the SANE parameters supported by "
-"your driver. The scanner import dialog should be able to display most of the "
-"parameter types that SANE provides."
+"options. The options listed here depend on the parameters supported by your "
+"scanner driver. The scanner import dialog should be able to display most of "
+"the parameter types that the backends provide."
 msgstr ""
 "La pestanya **Opcions específiques de l'escàner** conté totes les opcions "
 "específiques de l'escàner. Les opcions que s'enumeren aquí depenen dels "
-"paràmetres SANE suportats pel vostre controlador. El diàleg d'importació de "
+"paràmetres admesos pel controlador d'escàner. El diàleg d'importació de "
 "l'escàner hauria de poder mostrar la majoria dels tipus de paràmetres que "
-"proporciona el SANE."
+"proporciona els dorsals."
 
-#: ../../import_tools/scanner_import.rst:58
+#: ../../import_tools/scanner_import.rst:56
+msgid ""
+"The native WIA and ImageCapture backends of the Windows and MacOS platforms "
+"currently expose a smaller set of scanner options than the SANE backend: the "
+"Scanner Specific Options tab can be sparse on these platforms, and some of "
+"the Basic and Advanced options can be absent there."
+msgstr ""
+"Els dorsals nadius WIA i ImageCapture de les plataformes Windows i MacOS "
+"actualment exposen un conjunt més petit d'opcions d'escàner que el dorsal "
+"SANE: la pestanya d'opcions específiques de l'escàner pot ser auster en "
+"aquestes plataformes, i poden mancar algunes de les opcions bàsiques i "
+"avançades."
+
+#: ../../import_tools/scanner_import.rst:62
 msgid "The Specific Options View from Scanner Import Dialog"
 msgstr ""
 "La vista de les opcions específiques des del diàleg d'importació de l'escàner"
 
-#: ../../import_tools/scanner_import.rst:60
+#: ../../import_tools/scanner_import.rst:64
 msgid ""
 "The settings area in the Scanner Import Dialog can be collapsed or expanded "
 "by clicking on the little arrow on top of the options splitter. The "
@@ -153,15 +190,15 @@ msgstr ""
 "d'opcions. El reductor pot superposar l'àrea de vista prèvia, però s'esvaeix "
 "quan el cursor del ratolí es mou fora del reductor."
 
-#: ../../import_tools/scanner_import.rst:62
+#: ../../import_tools/scanner_import.rst:66
 msgid "Click on the **Scan** button to scan the entire image."
 msgstr "Feu clic al botó **Escaneja** per a escanejar la imatge sencera."
 
-#: ../../import_tools/scanner_import.rst:68
+#: ../../import_tools/scanner_import.rst:72
 msgid "The Digital Preview from Scanner Import Dialog"
 msgstr "La vista prèvia digital des del diàleg d'importació de l'escàner"
 
-#: ../../import_tools/scanner_import.rst:70
+#: ../../import_tools/scanner_import.rst:74
 msgid ""
 "To scan a selected portion of an image, first click the **Preview** button "
 "to perform a quick preview scan. Then select the part of the scan area to "
@@ -174,7 +211,7 @@ msgstr ""
 "l'escaneig final, abans de fer clic al botó d'escaneig. Es mostrarà el "
 "progrés de l'escaneig."
 
-#: ../../import_tools/scanner_import.rst:72
+#: ../../import_tools/scanner_import.rst:76
 msgid ""
 "Sometimes you need only specific parts of an image. Instead of scanning the "
 "whole picture and then using the Image Editor to save different parts of the "
@@ -186,13 +223,13 @@ msgstr ""
 "desar les diferents parts de la imatge en fitxers separats, podeu fer servir "
 "la característica de selecció múltiple de l'eina."
 
-#: ../../import_tools/scanner_import.rst:78
+#: ../../import_tools/scanner_import.rst:82
 msgid "The Multiple Selection over Preview from Scanner Import Dialog"
 msgstr ""
 "La selecció múltiple sobre la vista prèvia del diàleg d'importació de "
 "l'escàner"
 
-#: ../../import_tools/scanner_import.rst:80
+#: ../../import_tools/scanner_import.rst:84
 msgid ""
 "Scan a preview and then use the left mouse button to select the first part "
 "of the image from the preview. Hover over the selected area with the mouse "
@@ -207,7 +244,7 @@ msgstr ""
 "amb una vora vermella. Ara seleccioneu les següents parts de la imatge de la "
 "mateixa manera."
 
-#: ../../import_tools/scanner_import.rst:82
+#: ../../import_tools/scanner_import.rst:86
 msgid ""
 "To remove a single selection, hover over the area with the mouse cursor and "
 "click on the **Red Minus** button. All selections in the preview can be "
@@ -219,7 +256,7 @@ msgstr ""
 "seleccions de la vista prèvia seleccionant l'element **Neteja la selecció** "
 "del menú contextual que es mostra fent clic sobre el botó dret del ratolí."
 
-#: ../../import_tools/scanner_import.rst:84
+#: ../../import_tools/scanner_import.rst:88
 msgid ""
 "If you place two separate images or photos on your scanner and run a preview "
 "scan, the tool will automatically preselect the different areas."
@@ -228,7 +265,7 @@ msgstr ""
 "una vista prèvia d'escaneig, l'eina preseleccionarà automàticament les àrees "
 "diferents."
 
-#: ../../import_tools/scanner_import.rst:86
+#: ../../import_tools/scanner_import.rst:90
 msgid ""
 "Once satisfied with the selected areas, start the final batch scan to scan "
 "all the selections. The selected parts of the image are scanned and saved "
@@ -237,3 +274,15 @@ msgstr ""
 "Si esteu satisfet amb les àrees seleccionades, inicieu l'escaneig final per "
 "a escanejar totes les seleccions. Les parts seleccionades de la imatge "
 "s'escanegen i es desen per separat en fitxers diferents."
+
+# skip-rule: t-acc_obe
+#~ msgid ""
+#~ "This tool can scan images using a flatbed scanner. It uses an interface "
+#~ "for the `SANE Library <http://sane-project.org/>`_ to control the "
+#~ "scanner. It can save scanned images into all of the main image formats "
+#~ "that digiKam supports."
+#~ msgstr ""
+#~ "Aquesta eina pot escanejar imatges utilitzant un escàner pla. Utilitza "
+#~ "una interfície de la `biblioteca SANE <http://sane-project.org/>`_ per a "
+#~ "controlar l'escàner. Pot desar les imatges escanejades en tots els "
+#~ "formats d'imatge principals admesos pel digiKam."
