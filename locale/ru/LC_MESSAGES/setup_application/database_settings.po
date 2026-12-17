@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_setup_application___database_settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 02:29+0000\n"
-"PO-Revision-Date: 2026-11-28 15:18+0200\n"
+"POT-Creation-Date: 2026-12-16 02:39+0000\n"
+"PO-Revision-Date: 2026-12-16 07:54+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -780,17 +780,137 @@ msgstr ""
 "Чтобы выбрать подходящий тип базы данных в зависимости от сценария "
 "использования, ознакомьтесь со сводкой ниже."
 
+#: ../../setup_application/database_settings.rst:274
+msgid "Storage"
+msgstr "Хранение"
+
+#: ../../setup_application/database_settings.rst:274
+msgid "Type"
+msgstr "Тип"
+
+#: ../../setup_application/database_settings.rst:274
+msgid "Items"
+msgstr "Объекты"
+
+#: ../../setup_application/database_settings.rst:274
+msgid "Remarks"
+msgstr "Примечания"
+
+#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:277
 #: ../../setup_application/database_settings.rst:291
 msgid "HDD"
 msgstr "Жёсткий диск"
 
-#: ../../setup_application/database_settings.rst:293
-msgid "Hard Disk Drive."
-msgstr "Жёсткий диск."
+#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:278
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:284
+msgid "SQLite"
+msgstr "SQLite"
 
+#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:282
+msgid "< 500K"
+msgstr "< 500K"
+
+#: ../../setup_application/database_settings.rst:276
+msgid "**Warning: WAL is mandatory.**"
+msgstr "**Внимание: WAL обязателен.**"
+
+#: ../../setup_application/database_settings.rst:277
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:285
+msgid "MariaDB-Internal"
+msgstr "MariaDB — внутренний"
+
+#: ../../setup_application/database_settings.rst:277
+#: ../../setup_application/database_settings.rst:283
+msgid "> 500K"
+msgstr "> 500K"
+
+#: ../../setup_application/database_settings.rst:278
+#: ../../setup_application/database_settings.rst:279
 #: ../../setup_application/database_settings.rst:294
 msgid "SSD"
 msgstr "SSD"
+
+#: ../../setup_application/database_settings.rst:278
+#: ../../setup_application/database_settings.rst:280
+msgid "WAL is optional."
+msgstr "Использование WAL необязательно."
+
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:281
+msgid "NVME"
+msgstr "NVMe"
+
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:300
+msgid "Removable"
+msgstr "Сменный носитель"
+
+#: ../../setup_application/database_settings.rst:282
+msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
+msgstr ""
+"**Внимание! Режим WAL обязателен. Требуется как минимум USB 3.1 и накопитель "
+"NVMe.**"
+
+#: ../../setup_application/database_settings.rst:283
+msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
+msgstr ""
+"**Предупреждение: при использовании накопителя NVMe требуется как минимум "
+"USB 3.1.**"
+
+#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:303
+msgid "Network FS"
+msgstr "Сетевая файловая система"
+
+#: ../../setup_application/database_settings.rst:284
+msgid "**Prohibited: SQLite databases must be stored on local file system.**"
+msgstr ""
+"**Запрещено: базы данных SQLite должны храниться в локальной файловой "
+"системе.**"
+
+#: ../../setup_application/database_settings.rst:285
+msgid "**Prohibited: MariaDB databases must be stored on local file system.**"
+msgstr ""
+"**Запрещено: базы данных MariaDB должны храниться в локальной файловой "
+"системе.**"
+
+#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:306
+msgid "Remote"
+msgstr "Удалённый"
+
+#: ../../setup_application/database_settings.rst:286
+msgid "MariaDB-Server"
+msgstr "Сервер MariaDB"
+
+#: ../../setup_application/database_settings.rst:286
+msgid "Gigabit Ethernet or higher is recommended."
+msgstr "Рекомендуется использовать Gigabit Ethernet или выше."
+
+#: ../../setup_application/database_settings.rst:287
+msgid "PostgreSQL-Server"
+msgstr "Сервер PostgreSQL"
+
+#: ../../setup_application/database_settings.rst:287
+msgid "Gigabit Ethernet or higher is recommended. PostgreSQL 13+ required."
+msgstr ""
+"Рекомендуется использовать Gigabit Ethernet или выше. Требуется PostgreSQL "
+"13 или новее."
+
+#: ../../setup_application/database_settings.rst:293
+msgid "Hard Disk Drive."
+msgstr "Жёсткий диск."
 
 #: ../../setup_application/database_settings.rst:296
 msgid "Solid State Drive."
@@ -804,25 +924,13 @@ msgstr "NVMe"
 msgid "Non-Volatile Memory."
 msgstr "Энергонезависимая память."
 
-#: ../../setup_application/database_settings.rst:300
-msgid "Removable"
-msgstr "Сменный носитель"
-
 #: ../../setup_application/database_settings.rst:302
 msgid "External USB HDD/SSD/NVMe drive."
 msgstr "Внешний накопитель USB HDD/SSD/NVMe."
 
-#: ../../setup_application/database_settings.rst:303
-msgid "Network FS"
-msgstr "Сетевая файловая система"
-
 #: ../../setup_application/database_settings.rst:305
 msgid "Network File System mounted locally."
 msgstr "Сетевая файловая система, подключённая локально."
-
-#: ../../setup_application/database_settings.rst:306
-msgid "Remote"
-msgstr "Удалённый"
 
 #: ../../setup_application/database_settings.rst:308
 msgid "Network server as NAS (Network Attached Storage)."
@@ -1020,64 +1128,3 @@ msgstr ""
 #: ../../setup_application/database_settings.rst:373
 msgid "The digiKam Database Statistics Dialog"
 msgstr "Диалог статистики базы данных digiKam"
-
-#~ msgid "Storage"
-#~ msgstr "Хранение"
-
-#~ msgid "Type"
-#~ msgstr "Тип"
-
-#~ msgid "Items"
-#~ msgstr "Объекты"
-
-#~ msgid "Remarks"
-#~ msgstr "Примечания"
-
-#~ msgid "SQLite"
-#~ msgstr "SQLite"
-
-#~ msgid "< 500K"
-#~ msgstr "< 500K"
-
-#~ msgid "**Warning: WAL is mandatory.**"
-#~ msgstr "**Внимание: WAL обязателен.**"
-
-#~ msgid "MariaDB-Internal"
-#~ msgstr "MariaDB — внутренний"
-
-#~ msgid "> 500K"
-#~ msgstr "> 500K"
-
-#~ msgid "WAL is optional."
-#~ msgstr "Использование WAL необязательно."
-
-#~ msgid "NVME"
-#~ msgstr "NVMe"
-
-#~ msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
-#~ msgstr ""
-#~ "**Внимание! Режим WAL обязателен. Требуется как минимум USB 3.1 и "
-#~ "накопитель NVMe.**"
-
-#~ msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
-#~ msgstr ""
-#~ "**Предупреждение: при использовании накопителя NVMe требуется как минимум "
-#~ "USB 3.1.**"
-
-#~ msgid ""
-#~ "**Prohibited: SQLite databases must be stored on local file system.**"
-#~ msgstr ""
-#~ "**Запрещено: базы данных SQLite должны храниться в локальной файловой "
-#~ "системе.**"
-
-#~ msgid ""
-#~ "**Prohibited: MariaDB databases must be stored on local file system.**"
-#~ msgstr ""
-#~ "**Запрещено: базы данных MariaDB должны храниться в локальной файловой "
-#~ "системе.**"
-
-#~ msgid "MariaDB-Server"
-#~ msgstr "Сервер MariaDB"
-
-#~ msgid "Gigabit Ethernet or higher is recommended."
-#~ msgstr "Рекомендуется использовать Gigabit Ethernet или выше."

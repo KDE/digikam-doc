@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-28 02:29+0000\n"
+"POT-Creation-Date: 2026-12-16 02:39+0000\n"
 "PO-Revision-Date: 2023-05-15 13:52+0100\n"
 "Last-Translator: José Nuno Coelho Pires <zepires@gmail.com>\n"
 "Language-Team: Portuguese <kde-i18n-pt@kde.org>\n"
@@ -913,17 +913,149 @@ msgstr ""
 "Veja o resumo abaixo para escolher o tipo de base de dados correcto, "
 "dependendo dos casos de uso."
 
+#: ../../setup_application/database_settings.rst:274
+msgid "Storage"
+msgstr "Armazenamento"
+
+#: ../../setup_application/database_settings.rst:274
+msgid "Type"
+msgstr "Tipo"
+
+#: ../../setup_application/database_settings.rst:274
+msgid "Items"
+msgstr "Itens"
+
+#: ../../setup_application/database_settings.rst:274
+msgid "Remarks"
+msgstr "Comentários"
+
+#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:277
 #: ../../setup_application/database_settings.rst:291
 msgid "HDD"
 msgstr "HDD (Disco Rígido Mecânico)"
 
-#: ../../setup_application/database_settings.rst:293
-msgid "Hard Disk Drive."
-msgstr "Disco Rígido Mecânico."
+#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:278
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:284
+msgid "SQLite"
+msgstr "SQLite"
 
+#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:282
+msgid "< 500K"
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:276
+msgid "**Warning: WAL is mandatory.**"
+msgstr "**Atenção: o WAL é obrigatório.**"
+
+#: ../../setup_application/database_settings.rst:277
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:285
+#, fuzzy
+#| msgid "MySQL-Internal"
+msgid "MariaDB-Internal"
+msgstr "MySQL Interno"
+
+#: ../../setup_application/database_settings.rst:277
+#: ../../setup_application/database_settings.rst:283
+msgid "> 500K"
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:278
+#: ../../setup_application/database_settings.rst:279
 #: ../../setup_application/database_settings.rst:294
 msgid "SSD"
 msgstr "SSD"
+
+#: ../../setup_application/database_settings.rst:278
+#: ../../setup_application/database_settings.rst:280
+msgid "WAL is optional."
+msgstr "O WAL é opcional."
+
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:281
+msgid "NVME"
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:300
+msgid "Removable"
+msgstr "Removível"
+
+#: ../../setup_application/database_settings.rst:282
+msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
+msgstr ""
+"**Atenção: o WAL é obrigatório. Recomenda-se no mínimo USB 3.1 com uma "
+"unidade NVMe.**"
+
+#: ../../setup_application/database_settings.rst:283
+msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
+msgstr "**Atenção: recomenda-se no mínimo USB 3.1 com uma unidade NVMe.**"
+
+#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:303
+msgid "Network FS"
+msgstr "SF em Rede"
+
+#: ../../setup_application/database_settings.rst:284
+msgid "**Prohibited: SQLite databases must be stored on local file system.**"
+msgstr ""
+"**Proibido: as bases de dados SQLite devem estar guardadas num sistema de "
+"ficheiros local.**"
+
+#: ../../setup_application/database_settings.rst:285
+#, fuzzy
+#| msgid "**Prohibited: MySQL databases must be stored on local file system.**"
+msgid "**Prohibited: MariaDB databases must be stored on local file system.**"
+msgstr ""
+"**Proibido: as bases de dados MySQL devem estar guardadas num sistema de "
+"ficheiros local.**"
+
+#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:306
+msgid "Remote"
+msgstr "Remoto"
+
+#: ../../setup_application/database_settings.rst:286
+#, fuzzy
+#| msgid "MySQL-Server"
+msgid "MariaDB-Server"
+msgstr "Servidor de MySQL"
+
+#: ../../setup_application/database_settings.rst:286
+#, fuzzy
+#| msgid ""
+#| "MariaDB server is supported. Gigabit Ethernet or higher is recommended."
+msgid "Gigabit Ethernet or higher is recommended."
+msgstr ""
+"O servidor MariaDB é suportado. Recomenda-se uma rede Gigabit em Ethernet ou "
+"superior."
+
+#: ../../setup_application/database_settings.rst:287
+msgid "PostgreSQL-Server"
+msgstr ""
+
+#: ../../setup_application/database_settings.rst:287
+#, fuzzy
+#| msgid ""
+#| "MariaDB server is supported. Gigabit Ethernet or higher is recommended."
+msgid "Gigabit Ethernet or higher is recommended. PostgreSQL 13+ required."
+msgstr ""
+"O servidor MariaDB é suportado. Recomenda-se uma rede Gigabit em Ethernet ou "
+"superior."
+
+#: ../../setup_application/database_settings.rst:293
+msgid "Hard Disk Drive."
+msgstr "Disco Rígido Mecânico."
 
 #: ../../setup_application/database_settings.rst:296
 msgid "Solid State Drive."
@@ -937,27 +1069,15 @@ msgstr "NVMe"
 msgid "Non-Volatile Memory."
 msgstr "Memória Não-Volátil."
 
-#: ../../setup_application/database_settings.rst:300
-msgid "Removable"
-msgstr "Removível"
-
 #: ../../setup_application/database_settings.rst:302
 #, fuzzy
 #| msgid "External USB HDD/SDD/NVMe drive."
 msgid "External USB HDD/SSD/NVMe drive."
 msgstr "Unidade USB HDD/SDD/NVMe externa."
 
-#: ../../setup_application/database_settings.rst:303
-msgid "Network FS"
-msgstr "SF em Rede"
-
 #: ../../setup_application/database_settings.rst:305
 msgid "Network File System mounted locally."
 msgstr "Sistema de Ficheiros na Rede (NFS) montado a nível local."
-
-#: ../../setup_application/database_settings.rst:306
-msgid "Remote"
-msgstr "Remoto"
 
 #: ../../setup_application/database_settings.rst:308
 msgid "Network server as NAS (Network Attached Storage)."
@@ -1232,68 +1352,6 @@ msgstr ""
 #: ../../setup_application/database_settings.rst:373
 msgid "The digiKam Database Statistics Dialog"
 msgstr "A Janela de Estatísticas da Base de Dados do digiKam"
-
-#~ msgid "Storage"
-#~ msgstr "Armazenamento"
-
-#~ msgid "Type"
-#~ msgstr "Tipo"
-
-#~ msgid "Items"
-#~ msgstr "Itens"
-
-#~ msgid "Remarks"
-#~ msgstr "Comentários"
-
-#~ msgid "SQLite"
-#~ msgstr "SQLite"
-
-#~ msgid "**Warning: WAL is mandatory.**"
-#~ msgstr "**Atenção: o WAL é obrigatório.**"
-
-#, fuzzy
-#~| msgid "MySQL-Internal"
-#~ msgid "MariaDB-Internal"
-#~ msgstr "MySQL Interno"
-
-#~ msgid "WAL is optional."
-#~ msgstr "O WAL é opcional."
-
-#~ msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
-#~ msgstr ""
-#~ "**Atenção: o WAL é obrigatório. Recomenda-se no mínimo USB 3.1 com uma "
-#~ "unidade NVMe.**"
-
-#~ msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
-#~ msgstr "**Atenção: recomenda-se no mínimo USB 3.1 com uma unidade NVMe.**"
-
-#~ msgid ""
-#~ "**Prohibited: SQLite databases must be stored on local file system.**"
-#~ msgstr ""
-#~ "**Proibido: as bases de dados SQLite devem estar guardadas num sistema de "
-#~ "ficheiros local.**"
-
-#, fuzzy
-#~| msgid ""
-#~| "**Prohibited: MySQL databases must be stored on local file system.**"
-#~ msgid ""
-#~ "**Prohibited: MariaDB databases must be stored on local file system.**"
-#~ msgstr ""
-#~ "**Proibido: as bases de dados MySQL devem estar guardadas num sistema de "
-#~ "ficheiros local.**"
-
-#, fuzzy
-#~| msgid "MySQL-Server"
-#~ msgid "MariaDB-Server"
-#~ msgstr "Servidor de MySQL"
-
-#, fuzzy
-#~| msgid ""
-#~| "MariaDB server is supported. Gigabit Ethernet or higher is recommended."
-#~ msgid "Gigabit Ethernet or higher is recommended."
-#~ msgstr ""
-#~ "O servidor MariaDB é suportado. Recomenda-se uma rede Gigabit em Ethernet "
-#~ "ou superior."
 
 #, fuzzy
 #~| msgid ""

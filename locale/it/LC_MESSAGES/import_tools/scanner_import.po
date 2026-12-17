@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
+"POT-Creation-Date: 2026-12-15 09:13+0000\n"
 "PO-Revision-Date: 2024-12-08 17:22+0100\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
@@ -35,21 +35,27 @@ msgstr ":ref:`Importa da scanner <import_tools>`"
 
 #: ../../import_tools/scanner_import.rst:16
 msgid ""
-"This tool can scan images using a flatbed scanner. It uses an interface for "
-"the `SANE Library <http://sane-project.org/>`_ to control the scanner. It "
-"can save scanned images into all of the main image formats that digiKam "
-"supports."
+"This tool can scan images using a flatbed scanner. The scanners are driven "
+"through the native scanner backends of the platforms: the `SANE Library "
+"<http://sane-project.org/>`_ on Linux and the other Unix platforms, the "
+"Windows Image Acquisition backend under Windows, and the ImageCapture "
+"framework under MacOS. The network scanners answer through the native "
+"discovery of the platforms: the Web Services on Devices discovery under "
+"Windows, the eSCL announcement under MacOS. It can save scanned images into "
+"all of the main image formats that digiKam supports."
 msgstr ""
-"Questo strumento può analizzare immagini tramite un scanner piatto. Per il "
-"controllo dello scanner usa un'interfaccia per la `libreria SANE <http://"
-"sane-project.org/>`_. Può salvare le immagini analizzate in tutti i formati "
-"immagine principali supportati da digiKam."
 
 #: ../../import_tools/scanner_import.rst:20
+#, fuzzy
+#| msgid ""
+#| "You can check the status of your scanner support from the SANE project "
+#| "website by using `this manufacturers list <http://www.sane-project.org/"
+#| "sane-mfgs.html>`_."
 msgid ""
-"You can check the status of your scanner support from the SANE project "
-"website by using `this manufacturers list <http://www.sane-project.org/sane-"
-"mfgs.html>`_."
+"On the Unix platforms, you can check the status of your scanner support from "
+"the SANE project website by using `this manufacturers list <http://www.sane-"
+"project.org/sane-mfgs.html>`_. Under Windows and MacOS, the scanner support "
+"follows the device support of the platform itself."
 msgstr ""
 "Puoi verificare lo stato del supporto del tuo scanner nel sito web del "
 "progetto SANE, utilizzando `questo elenco di produttori <http://www.sane-"
@@ -90,10 +96,15 @@ msgstr ""
 "chiudi lo strumento, collega lo scanner e riavvia digiKam."
 
 #: ../../import_tools/scanner_import.rst:36
+#, fuzzy
+#| msgid ""
+#| "The main window presents the user with three sets of scan options: Basic, "
+#| "Advanced, and Scanner Specific. The **Basic Options** tab contains the "
+#| "most common parameters that the SANE scanner backends provide."
 msgid ""
 "The main window presents the user with three sets of scan options: Basic, "
 "Advanced, and Scanner Specific. The **Basic Options** tab contains the most "
-"common parameters that the SANE scanner backends provide."
+"common parameters that the scanner backends provide."
 msgstr ""
 "La finestra principale mostra tre gruppi di opzioni per la scansione: di "
 "base, avanzate e specifiche dello scanner. La scheda delle **Opzioni di "
@@ -119,11 +130,17 @@ msgstr ""
 "La vista delle opzioni avanzate dalla finestra di dialogo Importa scanner"
 
 #: ../../import_tools/scanner_import.rst:52
+#, fuzzy
+#| msgid ""
+#| "The **Scanner Specific Options** tab contains all of the scanner specific "
+#| "options. The options listed here depend on the SANE parameters supported "
+#| "by your driver. The scanner import dialog should be able to display most "
+#| "of the parameter types that SANE provides."
 msgid ""
 "The **Scanner Specific Options** tab contains all of the scanner specific "
-"options. The options listed here depend on the SANE parameters supported by "
-"your driver. The scanner import dialog should be able to display most of the "
-"parameter types that SANE provides."
+"options. The options listed here depend on the parameters supported by your "
+"scanner driver. The scanner import dialog should be able to display most of "
+"the parameter types that the backends provide."
 msgstr ""
 "La scheda **Opzioni specifiche dello scanner** contiene, appunto, le opzioni "
 "relative allo specifico scanner. Le opzioni elencate qui dipendono dai "
@@ -131,12 +148,20 @@ msgstr ""
 "importazione dello scanner dovrebbe essere in grado di visualizzare la "
 "maggior parte dei parametri offerti da SANE."
 
-#: ../../import_tools/scanner_import.rst:58
+#: ../../import_tools/scanner_import.rst:56
+msgid ""
+"The native WIA and ImageCapture backends of the Windows and MacOS platforms "
+"currently expose a smaller set of scanner options than the SANE backend: the "
+"Scanner Specific Options tab can be sparse on these platforms, and some of "
+"the Basic and Advanced options can be absent there."
+msgstr ""
+
+#: ../../import_tools/scanner_import.rst:62
 msgid "The Specific Options View from Scanner Import Dialog"
 msgstr ""
 "La vista delle opzioni specifiche dalla finestra di dialogo Importa scanner"
 
-#: ../../import_tools/scanner_import.rst:60
+#: ../../import_tools/scanner_import.rst:64
 msgid ""
 "The settings area in the Scanner Import Dialog can be collapsed or expanded "
 "by clicking on the little arrow on top of the options splitter. The "
@@ -149,15 +174,15 @@ msgstr ""
 "anteprima, ma sparisce quando il puntatore del mouse esce dall'area del "
 "contrattore."
 
-#: ../../import_tools/scanner_import.rst:62
+#: ../../import_tools/scanner_import.rst:66
 msgid "Click on the **Scan** button to scan the entire image."
 msgstr "Fai clic sul pulsante **Scansiona** per acquisire l'intera immagine."
 
-#: ../../import_tools/scanner_import.rst:68
+#: ../../import_tools/scanner_import.rst:72
 msgid "The Digital Preview from Scanner Import Dialog"
 msgstr "L'anteprima digitale dalla finestra di dialogo Importa scanner"
 
-#: ../../import_tools/scanner_import.rst:70
+#: ../../import_tools/scanner_import.rst:74
 msgid ""
 "To scan a selected portion of an image, first click the **Preview** button "
 "to perform a quick preview scan. Then select the part of the scan area to "
@@ -169,7 +194,7 @@ msgstr ""
 "dell'area su cui eseguire la scansione finale, prima di premere il tasto "
 "Scansiona. Verrà mostrato l'avanzamento della scansione."
 
-#: ../../import_tools/scanner_import.rst:72
+#: ../../import_tools/scanner_import.rst:76
 msgid ""
 "Sometimes you need only specific parts of an image. Instead of scanning the "
 "whole picture and then using the Image Editor to save different parts of the "
@@ -181,13 +206,13 @@ msgstr ""
 "le diverse parti dell'immagine in file separati, puoi usare la funzionalità "
 "di selezione multipla dello strumento."
 
-#: ../../import_tools/scanner_import.rst:78
+#: ../../import_tools/scanner_import.rst:82
 msgid "The Multiple Selection over Preview from Scanner Import Dialog"
 msgstr ""
 "La selezione multipla sull'anteprima dalla finestra di dialogo Importa "
 "scanner"
 
-#: ../../import_tools/scanner_import.rst:80
+#: ../../import_tools/scanner_import.rst:84
 msgid ""
 "Scan a preview and then use the left mouse button to select the first part "
 "of the image from the preview. Hover over the selected area with the mouse "
@@ -201,7 +226,7 @@ msgstr ""
 "selezionarla. Le aree selezionate hanno il contorno rosso. Ora, allo stesso "
 "modo, seleziona le parti successive dell'immagine."
 
-#: ../../import_tools/scanner_import.rst:82
+#: ../../import_tools/scanner_import.rst:86
 msgid ""
 "To remove a single selection, hover over the area with the mouse cursor and "
 "click on the **Red Minus** button. All selections in the preview can be "
@@ -213,7 +238,7 @@ msgstr ""
 "possono venire rimosse selezionando il comando **Pulisci selezioni** "
 "richiamato dal menu contestuale mediante pulsante destro del mouse."
 
-#: ../../import_tools/scanner_import.rst:84
+#: ../../import_tools/scanner_import.rst:88
 msgid ""
 "If you place two separate images or photos on your scanner and run a preview "
 "scan, the tool will automatically preselect the different areas."
@@ -222,7 +247,7 @@ msgstr ""
 "un'anteprima, lo strumento preselezionerà automaticamente le due diverse "
 "aree."
 
-#: ../../import_tools/scanner_import.rst:86
+#: ../../import_tools/scanner_import.rst:90
 msgid ""
 "Once satisfied with the selected areas, start the final batch scan to scan "
 "all the selections. The selected parts of the image are scanned and saved "
@@ -231,6 +256,17 @@ msgstr ""
 "Una volta che la scelta delle aree ti soddisfano, avvia la serie di "
 "scansioni finali per analizzare tutte le selezioni. Le parti selezionate "
 "dell'immagine vengono acquisite e salvate in file separati."
+
+#~ msgid ""
+#~ "This tool can scan images using a flatbed scanner. It uses an interface "
+#~ "for the `SANE Library <http://sane-project.org/>`_ to control the "
+#~ "scanner. It can save scanned images into all of the main image formats "
+#~ "that digiKam supports."
+#~ msgstr ""
+#~ "Questo strumento può analizzare immagini tramite un scanner piatto. Per "
+#~ "il controllo dello scanner usa un'interfaccia per la `libreria SANE "
+#~ "<http://sane-project.org/>`_. Può salvare le immagini analizzate in tutti "
+#~ "i formati immagine principali supportati da digiKam."
 
 #~ msgid "Contents"
 #~ msgstr "Contenuto"
