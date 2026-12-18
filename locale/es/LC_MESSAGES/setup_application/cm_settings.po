@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_setup_application___cm_settings\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
+"POT-Creation-Date: 2026-12-17 02:24+0000\n"
 "PO-Revision-Date: 2023-01-11 18:38+0100\n"
 "Last-Translator: Eloy Cuadra <ecuadra@eloihr.net>\n"
 "Language-Team: Spanish <kde-l10n-es@kde.org>\n"
@@ -109,19 +109,54 @@ msgid ""
 "color balance of your images."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:42
+#: ../../setup_application/cm_settings.rst:44
+msgid ""
+"**System Monitor Profile Detection vs. Working Color Space and Manual "
+"Selection:** Selecting a **Working Color Space** defines how digiKam stores "
+"and edits pixel colors internally and operates independently of your monitor "
+"profile. For display on your screen, automatic desktop detection always "
+"takes priority over the manual **Monitor profile** selector in the "
+"**Profiles** tab:"
+msgstr ""
+
+#: ../../setup_application/cm_settings.rst:46
+msgid ""
+"Under **Wayland compositors with native color management** (such as KDE "
+"Plasma 6 / KWin), the desktop compositor converts window contents to your "
+"monitor's profile, so digiKam tags its content explicitly instead (interface "
+"as sRGB + gamma 2.2, image canvases with a negotiated wide-gamut target) and "
+"disables manual monitor selection to prevent double color conversions."
+msgstr ""
+
+#: ../../setup_application/cm_settings.rst:47
+msgid ""
+"Under **X11**, **Windows**, **macOS**, and **Wayland compositors using "
+"``colord``**, any monitor profile configured in your desktop settings "
+"overrides the manual selector."
+msgstr ""
+
+#: ../../setup_application/cm_settings.rst:48
+msgid ""
+"The manually selected **Monitor profile** in the **Profiles** tab is used "
+"only as a fallback when no compositor-managed pipeline or desktop display "
+"profile is provided (and your saved manual selection stays preserved in "
+"configuration even when system management overrides it). If neither provides "
+"a profile, digiKam defaults to sRGB."
+msgstr ""
+
+#: ../../setup_application/cm_settings.rst:50
 msgid ""
 "The three next sections of this view set digiKam's color management "
 "behaviors for when an image is loaded:"
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:44
+#: ../../setup_application/cm_settings.rst:52
 msgid ""
 "**When the profile of an image does not match the working color space**: "
 "digiKam provides two options:"
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:46
+#: ../../setup_application/cm_settings.rst:54
 msgid ""
 "**Ask when opening the image**: If an image has an embedded color profile "
 "that does not match the working space profile, digiKam will ask if you want "
@@ -129,7 +164,7 @@ msgid ""
 "embedded profile and assign a different one."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:48
+#: ../../setup_application/cm_settings.rst:56
 msgid ""
 "**Convert the image to the working color space**: If an image has an "
 "embedded color profile that does not match the working space profile, "
@@ -138,20 +173,20 @@ msgid ""
 "space, but not the appearance of the image."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:50
+#: ../../setup_application/cm_settings.rst:58
 msgid ""
 "**When an image has no color profile information**: digiKam provides four "
 "options:"
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:52
+#: ../../setup_application/cm_settings.rst:60
 msgid ""
 "**Ask when opening the image**: If an image has no embedded color profile, "
 "digiKam will ask which color space should be used to interpret the image and "
 "to which color space should it be transformed for editing."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:54
+#: ../../setup_application/cm_settings.rst:62
 msgid ""
 "**Assume it is using the sRGB color space**: This is the best option if the "
 "image is targeted for Internet usage. The **and convert it to the working "
@@ -159,14 +194,14 @@ msgid ""
 "previously defined."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:56
+#: ../../setup_application/cm_settings.rst:64
 msgid ""
 "**Assume it is using the working color space**: In this case, the image is "
 "not targeted for a specific usage, and **Working Color Space** is used for "
 "the conversion."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:58
+#: ../../setup_application/cm_settings.rst:66
 msgid ""
 "**Convert it from default input color space to working space**: in this "
 "case, the conversion to the **Working Color Space** will be done to include "
@@ -174,35 +209,35 @@ msgid ""
 "section)."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:60
+#: ../../setup_application/cm_settings.rst:68
 msgid ""
 "**When loading a RAW file with uncalibrated colors**: digiKam provides three "
 "options:"
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:62
+#: ../../setup_application/cm_settings.rst:70
 msgid ""
 "**Ask for the input profile**: digiKam prompts the user to select the "
 "correct **Input color profile** to use."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:64
+#: ../../setup_application/cm_settings.rst:72
 msgid ""
 "**Automatic color correction**: digiKam will perform an automatic color auto-"
 "correction based on an analysis of the image histogram."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:66
+#: ../../setup_application/cm_settings.rst:74
 msgid ""
 "**Convert it from the default input profile**: digiKam will use the "
 "**Default input color profile** defined in the Profiles view."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:69
+#: ../../setup_application/cm_settings.rst:77
 msgid "Profiles Settings"
 msgstr "Preferencias de los perfiles"
 
-#: ../../setup_application/cm_settings.rst:71
+#: ../../setup_application/cm_settings.rst:79
 msgid ""
 "The **Profiles** tab includes options for setting the ICC Color Profiles for "
 "your monitor, input device (camera or scanner), and output devices (printer "
@@ -211,33 +246,54 @@ msgid ""
 "loaded."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:77
+#: ../../setup_application/cm_settings.rst:85
 msgid "The Color Management Profiles Configuration Page"
 msgstr "La página de configuración de los perfiles de la gestión del color"
 
-#: ../../setup_application/cm_settings.rst:79
+#: ../../setup_application/cm_settings.rst:87
 msgid ""
-"The **Monitor profile** option allows you to select the color profile for "
-"your screen."
+"The **Monitor profile** option selects the fallback color profile for your "
+"screen when your desktop environment does not supply one automatically. When "
+"digiKam receives a profile from desktop color settings (under X11, "
+"``colord``, Windows, or macOS), the selector displays ``Monitor Profile From "
+"System Settings``. On Wayland desktops advertising native compositor color "
+"management (``wp_color_manager_v1``), the selector is disabled and shows "
+"``Managed by your desktop (Wayland color management)`` alongside an "
+"explanatory note, and the adjacent information button reports the color "
+"target negotiated with the compositor for the current screen; any previously "
+"saved manual monitor profile remains preserved in your configuration. See :"
+"ref:`Automatic Monitor Profile Detection "
+"<automatic_monitor_profile_detection>` for full details."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:81
+#: ../../setup_application/cm_settings.rst:93
 msgid ""
-"The **Use color managed view** is an alternative to using desktop color "
-"management. Your image in the editor will be color managed, not your image "
-"on the monitor will not be color managed. You can change this option at any "
-"time. This can slow down rendering of the image, depending on the speed of "
-"your computer."
+"The Monitor Profile Settings Disabled When Wayland Compositor Color "
+"Management Is Active"
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:83
+#: ../../setup_application/cm_settings.rst:95
+msgid ""
+"Enable **Use color managed view in editor** to apply display color "
+"management when viewing images in the Image Editor (rendering from your "
+"working color space to your active monitor profile, or to the Wayland "
+"compositor target on compositor-managed desktops), rather than leaving on-"
+"screen colors unmanaged. You can toggle this option at any time (for example "
+"with :kbd:`F12`). Enabling it can slow down image rendering slightly, "
+"depending on the speed of your computer. Under Wayland with the compositor-"
+"managed mode, disabling this option reverts the image canvases to the "
+"standard sRGB + gamma 2.2 baseline used by the application interface, so the "
+"displayed colors stay consistent with the desktop in all cases."
+msgstr ""
+
+#: ../../setup_application/cm_settings.rst:97
 msgid ""
 "**Use color managed view for previews and thumbnails**: Enable this option "
 "to also use color management to render previews and thumbnails in Icon-View, "
 "Light-Table, and the Import Tool."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:85
+#: ../../setup_application/cm_settings.rst:99
 msgid ""
 "The **Default Input color profile** should match the camera make and model "
 "you are using. *Not all profiles are created equal*, there are some that "
@@ -246,7 +302,7 @@ msgid ""
 "conversion, which means that you'll have to do the tone mapping yourself."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:87
+#: ../../setup_application/cm_settings.rst:101
 msgid ""
 "The **Output device profile** should match the profile for your output "
 "device, usually your printer. This profile is also used to do a :ref:`soft "
@@ -259,36 +315,37 @@ msgid ""
 "wasting your ink."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:89
+#: ../../setup_application/cm_settings.rst:103
 msgid ""
 "The **Color Profiles Repository**: digiKam looks for ICC profiles in a "
-"number of default locations e.g. :file:`/usr/share/color/icc`. Set this to "
-"the folder where you store extra profiles e.g. :file:`/home/user/.color/"
-"icc`, and digiKam will scan these folders when starting up."
+"number of default locations such as :file:`/usr/share/color/icc/` and :file:"
+"`~/.local/share/color/icc/`. Set this to an extra folder where you store "
+"personal profiles (for example :file:`~/.color/icc/` or a custom directory), "
+"and digiKam will scan it at startup."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:92
+#: ../../setup_application/cm_settings.rst:106
 msgid "Advanced Settings"
 msgstr "Preferencias avanzadas"
 
-#: ../../setup_application/cm_settings.rst:94
+#: ../../setup_application/cm_settings.rst:108
 msgid ""
 "The Advanced Settings tab includes options for black point compensation and "
 "rendering intents."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:96
+#: ../../setup_application/cm_settings.rst:110
 msgid ""
 "**Use black point compensation**: This setting is a way to make adjustments "
 "between the maximum black levels of digital files and the capabilities of "
 "various digital devices to render black."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:98
+#: ../../setup_application/cm_settings.rst:112
 msgid "**Rendering Intents**: This setting provides four options:"
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:100
+#: ../../setup_application/cm_settings.rst:114
 msgid ""
 "**Perceptual**: causes the full gamut of the image to be compressed or "
 "expanded to fill the gamut of the destination device, so that gray balance "
@@ -301,7 +358,7 @@ msgid ""
 "photographs and images, and is the default intent."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:102
+#: ../../setup_application/cm_settings.rst:116
 msgid ""
 "**Relative Colorimetric**: is defined such that any colors that fall outside "
 "the range that the output device can render are adjusted to the closest "
@@ -309,7 +366,7 @@ msgid ""
 "intent does not preserve the white point."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:104
+#: ../../setup_application/cm_settings.rst:118
 msgid ""
 "**Absolute Colorimetric**: causes any colors that fall outside the range "
 "that the output device can render to be adjusted to the closest color that "
@@ -318,7 +375,7 @@ msgid ""
 "TruMatch, logo colors, etc.)."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:106
+#: ../../setup_application/cm_settings.rst:120
 msgid ""
 "**Saturation**: preserves the saturation of colors in the image at the "
 "possible expense of hue and lightness. Implementation of this intent remains "
@@ -329,123 +386,123 @@ msgid ""
 "specific colors."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:112
+#: ../../setup_application/cm_settings.rst:126
 msgid "The Color Management Advanced Configuration Page"
 msgstr "La página de configuración avanzada de la gestión del color"
 
-#: ../../setup_application/cm_settings.rst:116
+#: ../../setup_application/cm_settings.rst:130
 msgid ""
 "In general, it is pretty obvious what color profile the manufacturer "
 "proposes for a given camera, but not so for Canon. Here is a non-"
 "authoritative table of camera/profiles matches:"
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:119
+#: ../../setup_application/cm_settings.rst:133
 msgid "Camera"
 msgstr "Cámara"
 
-#: ../../setup_application/cm_settings.rst:119
+#: ../../setup_application/cm_settings.rst:133
 msgid "Profile series"
 msgstr "Series de perfiles"
 
-#: ../../setup_application/cm_settings.rst:121
-#: ../../setup_application/cm_settings.rst:122
+#: ../../setup_application/cm_settings.rst:135
+#: ../../setup_application/cm_settings.rst:136
 msgid "Canon 1D mark II"
 msgstr "Canon 1D mark II"
 
-#: ../../setup_application/cm_settings.rst:121
+#: ../../setup_application/cm_settings.rst:135
 msgid "6051"
 msgstr "6051"
 
-#: ../../setup_application/cm_settings.rst:122
+#: ../../setup_application/cm_settings.rst:136
 msgid "6111"
 msgstr "6111"
 
-#: ../../setup_application/cm_settings.rst:123
+#: ../../setup_application/cm_settings.rst:137
 msgid "Canon 1Ds"
 msgstr "Canon 1Ds"
 
-#: ../../setup_application/cm_settings.rst:123
+#: ../../setup_application/cm_settings.rst:137
 msgid "6021"
 msgstr "6021"
 
-#: ../../setup_application/cm_settings.rst:124
+#: ../../setup_application/cm_settings.rst:138
 msgid "Canon 1Ds mark II"
 msgstr "Canon 1Ds mark II"
 
-#: ../../setup_application/cm_settings.rst:124
+#: ../../setup_application/cm_settings.rst:138
 msgid "6081"
 msgstr "6081"
 
-#: ../../setup_application/cm_settings.rst:125
+#: ../../setup_application/cm_settings.rst:139
 msgid "Canon 5D"
 msgstr "Canon 5D"
 
-#: ../../setup_application/cm_settings.rst:125
+#: ../../setup_application/cm_settings.rst:139
 msgid "6091"
 msgstr "6091"
 
-#: ../../setup_application/cm_settings.rst:126
+#: ../../setup_application/cm_settings.rst:140
 msgid "Canon 10D"
 msgstr "Canon 10D"
 
-#: ../../setup_application/cm_settings.rst:126
-#: ../../setup_application/cm_settings.rst:130
+#: ../../setup_application/cm_settings.rst:140
+#: ../../setup_application/cm_settings.rst:144
 msgid "6031"
 msgstr "6031"
 
-#: ../../setup_application/cm_settings.rst:127
+#: ../../setup_application/cm_settings.rst:141
 msgid "Canon 20D"
 msgstr "Canon 20D"
 
-#: ../../setup_application/cm_settings.rst:127
+#: ../../setup_application/cm_settings.rst:141
 msgid "6061"
 msgstr "6061"
 
-#: ../../setup_application/cm_settings.rst:128
+#: ../../setup_application/cm_settings.rst:142
 msgid "Canon 30D"
 msgstr "Canon 30D"
 
-#: ../../setup_application/cm_settings.rst:128
+#: ../../setup_application/cm_settings.rst:142
 msgid "6112"
 msgstr "6112"
 
-#: ../../setup_application/cm_settings.rst:129
+#: ../../setup_application/cm_settings.rst:143
 msgid "Canon 40D"
 msgstr "Canon 40D"
 
-#: ../../setup_application/cm_settings.rst:129
+#: ../../setup_application/cm_settings.rst:143
 msgid "6101"
 msgstr "6101"
 
-#: ../../setup_application/cm_settings.rst:130
+#: ../../setup_application/cm_settings.rst:144
 msgid "Canon 300D"
 msgstr "Canon 300D"
 
-#: ../../setup_application/cm_settings.rst:131
+#: ../../setup_application/cm_settings.rst:145
 msgid "Canon 350D"
 msgstr "Canon 350D"
 
-#: ../../setup_application/cm_settings.rst:131
+#: ../../setup_application/cm_settings.rst:145
 msgid "6111 or 6071"
 msgstr "6111 o 6071"
 
-#: ../../setup_application/cm_settings.rst:132
+#: ../../setup_application/cm_settings.rst:146
 msgid "Canon 400D"
 msgstr "Canon 400D"
 
-#: ../../setup_application/cm_settings.rst:132
+#: ../../setup_application/cm_settings.rst:146
 msgid "6131"
 msgstr "6131"
 
-#: ../../setup_application/cm_settings.rst:135
+#: ../../setup_application/cm_settings.rst:149
 msgid ""
 "The Canon profile extension betrays the target style: F for Faithful Style, "
 "L for Landscape Style, N for Neutral Style, P for Portrait Style, S for "
 "Standard Style."
 msgstr ""
 
-#: ../../setup_application/cm_settings.rst:137
+#: ../../setup_application/cm_settings.rst:151
 msgid ""
 "The linked section provide a typical :ref:`RAW workflow "
 "<rawprocessing_workflow>` scenario with Image Editor."

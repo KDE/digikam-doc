@@ -1,22 +1,22 @@
 # Copyright (C) licensed under the  <a href="https://creativecommons.org/licenses/by-sa/4.0/">Creative Commons License SA 4.0</a> unless stated otherwise
 # This file is distributed under the same license as the Digikam Manual package.
 #
-# Yuri Chornoivan <yurchor@ukr.net>, 2022, 2023, 2024.
+# SPDX-FileCopyrightText: 2022, 2023, 2024, 2026 Yuri Chornoivan <yurchor@ukr.net>
 msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
-"PO-Revision-Date: 2024-12-31 17:09+0200\n"
+"POT-Creation-Date: 2026-12-17 02:24+0000\n"
+"PO-Revision-Date: 2026-12-17 09:14+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
-"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
-"X-Generator: Lokalize 23.04.3\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>="
+"2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #: ../../setup_application/cm_settings.rst:-1
 msgid "digiKam Color Management Settings"
@@ -140,7 +140,64 @@ msgstr ""
 "зображення у блозі. Зауваження: не використовуйте нелінійні профілі, "
 "оскільки вони змінюють баланс кольорів ваших знімків."
 
-#: ../../setup_application/cm_settings.rst:42
+#: ../../setup_application/cm_settings.rst:44
+msgid ""
+"**System Monitor Profile Detection vs. Working Color Space and Manual "
+"Selection:** Selecting a **Working Color Space** defines how digiKam stores "
+"and edits pixel colors internally and operates independently of your monitor "
+"profile. For display on your screen, automatic desktop detection always "
+"takes priority over the manual **Monitor profile** selector in the "
+"**Profiles** tab:"
+msgstr ""
+"**Визначення профілю монітора системою, робочий простір кольорів і вибір вруч"
+"ну:** Вибір **робочого простору кольорів** визначає, як digiKam зберігає та р"
+"едагує кольори пікселів усередині програми; цей параметр діє незалежно від пр"
+"офілю вашого монітора. Під час виведення зображення на екран автоматичне визн"
+"ачення налаштувань системи завжди має пріоритет над вибором **профілю монітор"
+"а** вручну на вкладці **Профілі**:"
+
+#: ../../setup_application/cm_settings.rst:46
+msgid ""
+"Under **Wayland compositors with native color management** (such as KDE "
+"Plasma 6 / KWin), the desktop compositor converts window contents to your "
+"monitor's profile, so digiKam tags its content explicitly instead (interface "
+"as sRGB + gamma 2.2, image canvases with a negotiated wide-gamut target) and "
+"disables manual monitor selection to prevent double color conversions."
+msgstr ""
+"У середовищах **Wayland із вбудованою системою керування кольорами** (наприкл"
+"ад, Плазма 6 KDE / KWin) засіб композиції стільничного середовища перетворює "
+"вміст вікон відповідно до профілю вашого монітора. Тому digiKam натомість явн"
+"о позначає свій вміст (інтерфейс — як sRGB із гаммою 2.2, а полотна зображень"
+" — відповідно до узгодженого цільового простору з широким охопленням) і вимик"
+"ає можливість вибору монітора вручну, щоб уникнути подвійного перетворення ко"
+"льорів."
+
+#: ../../setup_application/cm_settings.rst:47
+msgid ""
+"Under **X11**, **Windows**, **macOS**, and **Wayland compositors using "
+"``colord``**, any monitor profile configured in your desktop settings "
+"overrides the manual selector."
+msgstr ""
+"У середовищах **X11**, **Windows**, **macOS**, а також у засобу композиції **"
+"Wayland**, у яких використано ``colord``, будь-який профіль монітора, налашто"
+"ваний у параметрах робочого столу, має пріоритет над вибором вручну."
+
+#: ../../setup_application/cm_settings.rst:48
+msgid ""
+"The manually selected **Monitor profile** in the **Profiles** tab is used "
+"only as a fallback when no compositor-managed pipeline or desktop display "
+"profile is provided (and your saved manual selection stays preserved in "
+"configuration even when system management overrides it). If neither provides "
+"a profile, digiKam defaults to sRGB."
+msgstr ""
+"**Профіль монітора**, вибраний вручну на вкладці **Профілі**, використовуєтьс"
+"я лише як резервний варіант, якщо не надано профілю, керованого засобом компо"
+"зиції, або профілю дисплея стільниці (при цьому ваш вибір, зроблений вручну, "
+"зберігається у налаштуваннях, навіть якщо система керування застосовує власні"
+" налаштування). Якщо жоден із цих варіантів не надає профілю, digiKam типово "
+"використовує sRGB."
+
+#: ../../setup_application/cm_settings.rst:50
 msgid ""
 "The three next sections of this view set digiKam's color management "
 "behaviors for when an image is loaded:"
@@ -148,7 +205,7 @@ msgstr ""
 "Три наступних розділи цієї панелі встановлюють правила обробки при "
 "завантаженні зображення:"
 
-#: ../../setup_application/cm_settings.rst:44
+#: ../../setup_application/cm_settings.rst:52
 msgid ""
 "**When the profile of an image does not match the working color space**: "
 "digiKam provides two options:"
@@ -156,7 +213,7 @@ msgstr ""
 "**Якщо профіль зображення не збігається з профілем кольорів робочого "
 "простору**: у digiKam передбачено два пункти:"
 
-#: ../../setup_application/cm_settings.rst:46
+#: ../../setup_application/cm_settings.rst:54
 msgid ""
 "**Ask when opening the image**: If an image has an embedded color profile "
 "that does not match the working space profile, digiKam will ask if you want "
@@ -169,7 +226,7 @@ msgstr ""
 "простір, зберегти вбудований профіль чи відкинути його і призначити інший "
 "профіль кольорів."
 
-#: ../../setup_application/cm_settings.rst:48
+#: ../../setup_application/cm_settings.rst:56
 msgid ""
 "**Convert the image to the working color space**: If an image has an "
 "embedded color profile that does not match the working space profile, "
@@ -184,7 +241,7 @@ msgstr ""
 "для встановлення відповідності до робочого простору кольорів, але не вигляд "
 "зображення."
 
-#: ../../setup_application/cm_settings.rst:50
+#: ../../setup_application/cm_settings.rst:58
 msgid ""
 "**When an image has no color profile information**: digiKam provides four "
 "options:"
@@ -192,7 +249,7 @@ msgstr ""
 "**Якщо файл зображення не містить даних щодо профілю кольорів**: у digiKam "
 "передбачено чотири варіанти:"
 
-#: ../../setup_application/cm_settings.rst:52
+#: ../../setup_application/cm_settings.rst:60
 msgid ""
 "**Ask when opening the image**: If an image has no embedded color profile, "
 "digiKam will ask which color space should be used to interpret the image and "
@@ -203,7 +260,7 @@ msgstr ""
 "кольорів слід використовувати для показу зображення і у який простір "
 "кольорів слід перетворити кольори зображення для редагування."
 
-#: ../../setup_application/cm_settings.rst:54
+#: ../../setup_application/cm_settings.rst:62
 msgid ""
 "**Assume it is using the sRGB color space**: This is the best option if the "
 "image is targeted for Internet usage. The **and convert it to the working "
@@ -216,7 +273,7 @@ msgstr ""
 "наказати перетворити зображення до попередньо визначеного **робочого "
 "простору кольорів**."
 
-#: ../../setup_application/cm_settings.rst:56
+#: ../../setup_application/cm_settings.rst:64
 msgid ""
 "**Assume it is using the working color space**: In this case, the image is "
 "not targeted for a specific usage, and **Working Color Space** is used for "
@@ -226,7 +283,7 @@ msgstr ""
 "зображення не призначено для специфічного використання, а для перетворення "
 "буде використано **робочий простір кольорів**."
 
-#: ../../setup_application/cm_settings.rst:58
+#: ../../setup_application/cm_settings.rst:66
 msgid ""
 "**Convert it from default input color space to working space**: in this "
 "case, the conversion to the **Working Color Space** will be done to include "
@@ -238,7 +295,7 @@ msgstr ""
 "простору кольорів** з метою включення **Типового вхідного профілю "
 "кольорів**, який визначено на наступній панелі параметрів."
 
-#: ../../setup_application/cm_settings.rst:60
+#: ../../setup_application/cm_settings.rst:68
 msgid ""
 "**When loading a RAW file with uncalibrated colors**: digiKam provides three "
 "options:"
@@ -246,7 +303,7 @@ msgstr ""
 "**Під час завантаження файла цифрового негатива без калібрування кольорів**: "
 "digiKam дає змогу вибрати один з трьох пунктів:"
 
-#: ../../setup_application/cm_settings.rst:62
+#: ../../setup_application/cm_settings.rst:70
 msgid ""
 "**Ask for the input profile**: digiKam prompts the user to select the "
 "correct **Input color profile** to use."
@@ -254,7 +311,7 @@ msgstr ""
 "**Питати про профіль вхідних даних**: digiKam попросить користувача вибрати "
 "належний **Вхідний профіль кольорів**."
 
-#: ../../setup_application/cm_settings.rst:64
+#: ../../setup_application/cm_settings.rst:72
 msgid ""
 "**Automatic color correction**: digiKam will perform an automatic color auto-"
 "correction based on an analysis of the image histogram."
@@ -262,7 +319,7 @@ msgstr ""
 "**Автоматичне виправлення кольорів**: digiKam виконуватиме автоматичне "
 "виправлення на основі аналізу гістограми зображення."
 
-#: ../../setup_application/cm_settings.rst:66
+#: ../../setup_application/cm_settings.rst:74
 msgid ""
 "**Convert it from the default input profile**: digiKam will use the "
 "**Default input color profile** defined in the Profiles view."
@@ -270,11 +327,11 @@ msgstr ""
 "**Перетворити його з типового вхідного профілю**: digiKam використовуватиме "
 "**Типовий вхідний профіль кольорів**, який визначено на панелі профілів."
 
-#: ../../setup_application/cm_settings.rst:69
+#: ../../setup_application/cm_settings.rst:77
 msgid "Profiles Settings"
 msgstr "Параметри профілів"
 
-#: ../../setup_application/cm_settings.rst:71
+#: ../../setup_application/cm_settings.rst:79
 msgid ""
 "The **Profiles** tab includes options for setting the ICC Color Profiles for "
 "your monitor, input device (camera or scanner), and output devices (printer "
@@ -288,34 +345,74 @@ msgstr ""
 "*типові* параметри для ваших профілів. Пізніше все можна змінити, включно із "
 "процедурою завантаження файлів цифрових негативів."
 
-#: ../../setup_application/cm_settings.rst:77
+#: ../../setup_application/cm_settings.rst:85
 msgid "The Color Management Profiles Configuration Page"
 msgstr "Сторінка налаштовування профілів засобу керування кольорами"
 
-#: ../../setup_application/cm_settings.rst:79
+#: ../../setup_application/cm_settings.rst:87
 msgid ""
-"The **Monitor profile** option allows you to select the color profile for "
-"your screen."
+"The **Monitor profile** option selects the fallback color profile for your "
+"screen when your desktop environment does not supply one automatically. When "
+"digiKam receives a profile from desktop color settings (under X11, "
+"``colord``, Windows, or macOS), the selector displays ``Monitor Profile From "
+"System Settings``. On Wayland desktops advertising native compositor color "
+"management (``wp_color_manager_v1``), the selector is disabled and shows "
+"``Managed by your desktop (Wayland color management)`` alongside an "
+"explanatory note, and the adjacent information button reports the color "
+"target negotiated with the compositor for the current screen; any previously "
+"saved manual monitor profile remains preserved in your configuration. See :"
+"ref:`Automatic Monitor Profile Detection "
+"<automatic_monitor_profile_detection>` for full details."
 msgstr ""
-"За допомогою пункту **Профіль монітора** можна вибрати профіль кольорів для "
-"вашого екрана."
+"Параметр **Профіль монітора** надає змогу вибрати резервний профіль кольорів "
+"для екрана на випадок, якщо середовище робочого столу не надає його автоматич"
+"но. Коли digiKam отримує профіль із налаштувань кольору стільничного середови"
+"ща (через X11, `colord`, у Windows або macOS), у спадному списку буде показан"
+"о пункт «Профіль монітора із системних параметрів». У середовищах Wayland, як"
+"і підтримують власне керування кольором на рівні засобу композиції (`wp_color"
+"_manager_v1`), цей вибір стає недоступним, а в інтерфейсі з’являється напис «"
+"Керується вашим стільничним середовищем (засобом керування кольорами Wayland)"
+"» разом із поясненням. Поруч розташована кнопка з відомостей, де показано пар"
+"аметри кольорів призначення, узгоджені із засобом композиції для поточного ек"
+"рана; при цьому будь-який раніше збережений вручну профіль монітора залишаєть"
+"ся у ваших налаштуваннях. Докладнішу інформацію див. у розділі :ref:`Автомати"
+"чне визначення профілю монітора <automatic_monitor_profile_detection>`."
 
-#: ../../setup_application/cm_settings.rst:81
+#: ../../setup_application/cm_settings.rst:93
 msgid ""
-"The **Use color managed view** is an alternative to using desktop color "
-"management. Your image in the editor will be color managed, not your image "
-"on the monitor will not be color managed. You can change this option at any "
-"time. This can slow down rendering of the image, depending on the speed of "
-"your computer."
+"The Monitor Profile Settings Disabled When Wayland Compositor Color "
+"Management Is Active"
 msgstr ""
-"Пункт **Перегляд з керуванням кольорами** є альтернативою до використання "
-"керування кольорами стільничного середовища. Керування кольорами буде "
-"використано лише для вашого зображення у редакторі, не до усього екрана. Ви "
-"будь-коли можете увімкнути або вимкнути цей режим у digiKam. Вмикання "
-"керування кольорами може помітно уповільнити обробку зображення, залежно від "
-"потужності вашого комп'ютера."
+"Налаштування профілю монітора вимкнено, якщо увімкнено керування кольорами у "
+"засобі композиції Wayland"
 
-#: ../../setup_application/cm_settings.rst:83
+#: ../../setup_application/cm_settings.rst:95
+msgid ""
+"Enable **Use color managed view in editor** to apply display color "
+"management when viewing images in the Image Editor (rendering from your "
+"working color space to your active monitor profile, or to the Wayland "
+"compositor target on compositor-managed desktops), rather than leaving on-"
+"screen colors unmanaged. You can toggle this option at any time (for example "
+"with :kbd:`F12`). Enabling it can slow down image rendering slightly, "
+"depending on the speed of your computer. Under Wayland with the compositor-"
+"managed mode, disabling this option reverts the image canvases to the "
+"standard sRGB + gamma 2.2 baseline used by the application interface, so the "
+"displayed colors stay consistent with the desktop in all cases."
+msgstr ""
+"Позначте пункт **Керування кольорами у попередньому перегляді і мініатюрах**,"
+" щоб застосовувати керування кольорами дисплея під час перегляду зображень у "
+"редакторі зображень (обробка з вашого робочого простору кольору до активного "
+"профілю монітора або до цільового середовища композиції Wayland у стільничних"
+" середовищах, керованих засобом композиції), замість того, щоб залишати кольо"
+"ри на екрані некерованими. Ви можете будь-коли перемикати/вимикати цей параме"
+"тр (наприклад, за допомогою :kbd:`F12`). Увімкнення цієї можливості може дещо"
+" уповільнити обробку зображення, залежно від швидкості вашого комп’ютера. У W"
+"ayland з режимом керування засобом композиції вимкнення цієї можливості повер"
+"тає полотна зображень до стандартної базової лінії sRGB + гамма 2.2, яка вико"
+"ристовується інтерфейсом програми, тому показані кольори залишаються однакови"
+"ми зі стільничним середовищем за будь-яких умов."
+
+#: ../../setup_application/cm_settings.rst:97
 msgid ""
 "**Use color managed view for previews and thumbnails**: Enable this option "
 "to also use color management to render previews and thumbnails in Icon-View, "
@@ -326,7 +423,7 @@ msgstr ""
 "попереднього перегляду та мініатюр у режимах перегляду піктограм, стола з "
 "підсвічуванням та засобу імпортування."
 
-#: ../../setup_application/cm_settings.rst:85
+#: ../../setup_application/cm_settings.rst:99
 msgid ""
 "The **Default Input color profile** should match the camera make and model "
 "you are using. *Not all profiles are created equal*, there are some that "
@@ -341,7 +438,7 @@ msgstr ""
 "глибиною кольорів, а це означає, що вам доведеться виконувати відображення "
 "тонів власноруч."
 
-#: ../../setup_application/cm_settings.rst:87
+#: ../../setup_application/cm_settings.rst:101
 msgid ""
 "The **Output device profile** should match the profile for your output "
 "device, usually your printer. This profile is also used to do a :ref:`soft "
@@ -364,24 +461,30 @@ msgstr ""
 "деяких з кольорів. Ви можете виправити подібний дефект вручну, не "
 "покладаючись на «сліпий» алгоритм, вбудований до вашого принтера."
 
-#: ../../setup_application/cm_settings.rst:89
+#: ../../setup_application/cm_settings.rst:103
+#| msgid ""
+#| "The **Color Profiles Repository**: digiKam looks for ICC profiles in a "
+#| "number of default locations e.g. :file:`/usr/share/color/icc`. Set this "
+#| "to the folder where you store extra profiles e.g. :file:`/home/user/."
+#| "color/icc`, and digiKam will scan these folders when starting up."
 msgid ""
 "The **Color Profiles Repository**: digiKam looks for ICC profiles in a "
-"number of default locations e.g. :file:`/usr/share/color/icc`. Set this to "
-"the folder where you store extra profiles e.g. :file:`/home/user/.color/"
-"icc`, and digiKam will scan these folders when starting up."
+"number of default locations such as :file:`/usr/share/color/icc/` and :file:"
+"`~/.local/share/color/icc/`. Set this to an extra folder where you store "
+"personal profiles (for example :file:`~/.color/icc/` or a custom directory), "
+"and digiKam will scan it at startup."
 msgstr ""
-"**Сховище профілів кольорів**: digiKam шукає профілі ICC у декількох типових "
-"місцях, наприклад :file:`/usr/share/color/icc`. Встановіть для цього "
-"параметра значення теки, де ви зберігаєте додаткові профілі, наприклад :file:"
-"`/home/user/.color/icc`. digiKam виконуватиме сканування цих тек під час "
-"запуску програми."
+"**Сховище профілів кольорів**: digiKam шукає профілі ICC у низці стандартних "
+"місць, таких як :file:`/usr/share/color/icc/` та :file:`~/.local/share/color/"
+"icc/`. Вкажіть тут додаткову теку, у якій ви зберігаєте нетипові профілі (нап"
+"риклад, :file:`~/.color/icc/` або будь-який інший каталог на ваш вибір), — і "
+"digiKam скануватиме її під час запуску."
 
-#: ../../setup_application/cm_settings.rst:92
+#: ../../setup_application/cm_settings.rst:106
 msgid "Advanced Settings"
 msgstr "Додаткові параметри"
 
-#: ../../setup_application/cm_settings.rst:94
+#: ../../setup_application/cm_settings.rst:108
 msgid ""
 "The Advanced Settings tab includes options for black point compensation and "
 "rendering intents."
@@ -389,7 +492,7 @@ msgstr ""
 "На вкладці додаткових параметрів розміщено пункти для компенсації чорної "
 "точки та відтворення кольорів."
 
-#: ../../setup_application/cm_settings.rst:96
+#: ../../setup_application/cm_settings.rst:110
 msgid ""
 "**Use black point compensation**: This setting is a way to make adjustments "
 "between the maximum black levels of digital files and the capabilities of "
@@ -399,12 +502,12 @@ msgstr ""
 "налаштовування між максимальними рівнями чорного цифрових файлів і "
 "можливостями у відтворенні кольорів різноманітних цифрових пристроїв."
 
-#: ../../setup_application/cm_settings.rst:98
+#: ../../setup_application/cm_settings.rst:112
 msgid "**Rendering Intents**: This setting provides four options:"
 msgstr ""
 "**Відтворення кольорів**: цей параметр надає доступ до чотирьох пунктів:"
 
-#: ../../setup_application/cm_settings.rst:100
+#: ../../setup_application/cm_settings.rst:114
 msgid ""
 "**Perceptual**: causes the full gamut of the image to be compressed or "
 "expanded to fill the gamut of the destination device, so that gray balance "
@@ -427,7 +530,7 @@ msgstr ""
 "якомога точніше. Це відтворення найкраще пасує показу фотографій та "
 "зображень, отже є типовим для digiKam."
 
-#: ../../setup_application/cm_settings.rst:102
+#: ../../setup_application/cm_settings.rst:116
 msgid ""
 "**Relative Colorimetric**: is defined such that any colors that fall outside "
 "the range that the output device can render are adjusted to the closest "
@@ -439,7 +542,7 @@ msgstr ""
 "буде скориговано до найближчого кольору, який може бути показано, а усі інші "
 "кольори лишаться незмінними. Це відтворення не зберігає точку білого кольору."
 
-#: ../../setup_application/cm_settings.rst:104
+#: ../../setup_application/cm_settings.rst:118
 msgid ""
 "**Absolute Colorimetric**: causes any colors that fall outside the range "
 "that the output device can render to be adjusted to the closest color that "
@@ -453,7 +556,7 @@ msgstr ""
 "відтворення зберігає точку білого і найкраще пасує до кольорових плям "
 "(Pantone, TruMatch, кольори логотипів тощо)."
 
-#: ../../setup_application/cm_settings.rst:106
+#: ../../setup_application/cm_settings.rst:120
 msgid ""
 "**Saturation**: preserves the saturation of colors in the image at the "
 "possible expense of hue and lightness. Implementation of this intent remains "
@@ -470,12 +573,12 @@ msgstr ""
 "діаграм, де важлива яскравість і контрастність кольорів у співвідношенні між "
 "собою, а не точні спеціалізовані кольори."
 
-#: ../../setup_application/cm_settings.rst:112
+#: ../../setup_application/cm_settings.rst:126
 msgid "The Color Management Advanced Configuration Page"
 msgstr ""
 "Сторінка налаштовування додаткових параметрів засобу керування кольорами"
 
-#: ../../setup_application/cm_settings.rst:116
+#: ../../setup_application/cm_settings.rst:130
 msgid ""
 "In general, it is pretty obvious what color profile the manufacturer "
 "proposes for a given camera, but not so for Canon. Here is a non-"
@@ -485,105 +588,105 @@ msgstr ""
 "допомогою, наприклад, типу фотоапарата, але для фотоапаратів Canon це не "
 "так. Нижче наведено таблицю відповідності фотоапаратів та профілів:"
 
-#: ../../setup_application/cm_settings.rst:119
+#: ../../setup_application/cm_settings.rst:133
 msgid "Camera"
 msgstr "Фотоапарат"
 
-#: ../../setup_application/cm_settings.rst:119
+#: ../../setup_application/cm_settings.rst:133
 msgid "Profile series"
 msgstr "Набір профілів"
 
-#: ../../setup_application/cm_settings.rst:121
-#: ../../setup_application/cm_settings.rst:122
+#: ../../setup_application/cm_settings.rst:135
+#: ../../setup_application/cm_settings.rst:136
 msgid "Canon 1D mark II"
 msgstr "Canon 1D mark II"
 
-#: ../../setup_application/cm_settings.rst:121
+#: ../../setup_application/cm_settings.rst:135
 msgid "6051"
 msgstr "6051"
 
-#: ../../setup_application/cm_settings.rst:122
+#: ../../setup_application/cm_settings.rst:136
 msgid "6111"
 msgstr "6111"
 
-#: ../../setup_application/cm_settings.rst:123
+#: ../../setup_application/cm_settings.rst:137
 msgid "Canon 1Ds"
 msgstr "Canon 1Ds"
 
-#: ../../setup_application/cm_settings.rst:123
+#: ../../setup_application/cm_settings.rst:137
 msgid "6021"
 msgstr "6021"
 
-#: ../../setup_application/cm_settings.rst:124
+#: ../../setup_application/cm_settings.rst:138
 msgid "Canon 1Ds mark II"
 msgstr "Canon 1Ds mark II"
 
-#: ../../setup_application/cm_settings.rst:124
+#: ../../setup_application/cm_settings.rst:138
 msgid "6081"
 msgstr "6081"
 
-#: ../../setup_application/cm_settings.rst:125
+#: ../../setup_application/cm_settings.rst:139
 msgid "Canon 5D"
 msgstr "Canon 5D"
 
-#: ../../setup_application/cm_settings.rst:125
+#: ../../setup_application/cm_settings.rst:139
 msgid "6091"
 msgstr "6091"
 
-#: ../../setup_application/cm_settings.rst:126
+#: ../../setup_application/cm_settings.rst:140
 msgid "Canon 10D"
 msgstr "Canon 10D"
 
-#: ../../setup_application/cm_settings.rst:126
-#: ../../setup_application/cm_settings.rst:130
+#: ../../setup_application/cm_settings.rst:140
+#: ../../setup_application/cm_settings.rst:144
 msgid "6031"
 msgstr "6031"
 
-#: ../../setup_application/cm_settings.rst:127
+#: ../../setup_application/cm_settings.rst:141
 msgid "Canon 20D"
 msgstr "Canon 20D"
 
-#: ../../setup_application/cm_settings.rst:127
+#: ../../setup_application/cm_settings.rst:141
 msgid "6061"
 msgstr "6061"
 
-#: ../../setup_application/cm_settings.rst:128
+#: ../../setup_application/cm_settings.rst:142
 msgid "Canon 30D"
 msgstr "Canon 30D"
 
-#: ../../setup_application/cm_settings.rst:128
+#: ../../setup_application/cm_settings.rst:142
 msgid "6112"
 msgstr "6112"
 
-#: ../../setup_application/cm_settings.rst:129
+#: ../../setup_application/cm_settings.rst:143
 msgid "Canon 40D"
 msgstr "Canon 40D"
 
-#: ../../setup_application/cm_settings.rst:129
+#: ../../setup_application/cm_settings.rst:143
 msgid "6101"
 msgstr "6101"
 
-#: ../../setup_application/cm_settings.rst:130
+#: ../../setup_application/cm_settings.rst:144
 msgid "Canon 300D"
 msgstr "Canon 300D"
 
-#: ../../setup_application/cm_settings.rst:131
+#: ../../setup_application/cm_settings.rst:145
 msgid "Canon 350D"
 msgstr "Canon 350D"
 
-#: ../../setup_application/cm_settings.rst:131
+#: ../../setup_application/cm_settings.rst:145
 msgid "6111 or 6071"
 msgstr "6111 або 6071"
 
-#: ../../setup_application/cm_settings.rst:132
+#: ../../setup_application/cm_settings.rst:146
 msgid "Canon 400D"
 msgstr "Canon 400D"
 
-#: ../../setup_application/cm_settings.rst:132
+#: ../../setup_application/cm_settings.rst:146
 msgid "6131"
 msgstr "6131"
 
-#: ../../setup_application/cm_settings.rst:135
+#: ../../setup_application/cm_settings.rst:149
 msgid ""
 "The Canon profile extension betrays the target style: F for Faithful Style, "
 "L for Landscape Style, N for Neutral Style, P for Portrait Style, S for "
@@ -593,13 +696,34 @@ msgstr ""
 "стиль, L — пейзажний (Landscape) стиль, N — нейтральний (Neutral) стиль, P — "
 "портретний (Portrait) стиль, S — стандартний (Standard) стиль."
 
-#: ../../setup_application/cm_settings.rst:137
+#: ../../setup_application/cm_settings.rst:151
 msgid ""
 "The linked section provide a typical :ref:`RAW workflow "
 "<rawprocessing_workflow>` scenario with Image Editor."
 msgstr ""
 "У пов'язаному розділі наведено типовий :ref:`сценарій обробки цифрового "
 "негатива <rawprocessing_workflow>` за допомогою редактора зображень."
+
+#~ msgid ""
+#~ "The **Monitor profile** option allows you to select the color profile for "
+#~ "your screen."
+#~ msgstr ""
+#~ "За допомогою пункту **Профіль монітора** можна вибрати профіль кольорів "
+#~ "для вашого екрана."
+
+#~ msgid ""
+#~ "The **Use color managed view** is an alternative to using desktop color "
+#~ "management. Your image in the editor will be color managed, not your "
+#~ "image on the monitor will not be color managed. You can change this "
+#~ "option at any time. This can slow down rendering of the image, depending "
+#~ "on the speed of your computer."
+#~ msgstr ""
+#~ "Пункт **Перегляд з керуванням кольорами** є альтернативою до використання "
+#~ "керування кольорами стільничного середовища. Керування кольорами буде "
+#~ "використано лише для вашого зображення у редакторі, не до усього екрана. "
+#~ "Ви будь-коли можете увімкнути або вимкнути цей режим у digiKam. Вмикання "
+#~ "керування кольорами може помітно уповільнити обробку зображення, залежно "
+#~ "від потужності вашого комп'ютера."
 
 #~ msgid ""
 #~ "The **Behavior** view ask when opening an image in Image Editor or when "

@@ -3,7 +3,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-11-27 02:32+0000\n"
+"POT-Creation-Date: 2026-12-17 02:24+0000\n"
 "PO-Revision-Date: 2023-01-14 18:31+0100\n"
 "Last-Translator: KDE Francophone <kde-francophone@kde.org>\n"
 "Language-Team: French <kde-francophone@kde.org>\n"
@@ -259,13 +259,15 @@ msgid ""
 "Calibrating your monitor technically is not really part of color management. "
 "But obviously a properly profiled monitor is a prerequisite for a color-"
 "managed workflow. This manual does not cover the important topics of how to "
-"calibrate and profile a monitor. The documents available at `Argyll <http://"
+"calibrate and profile a monitor. The documents available at `Argyll <https://"
 "www.argyllcms.com/>`_ are very good and highly recommended reading. To use "
 "this software to calibrate and/or profile your monitor, you will need a "
-"spectrophotometer. A spectrophotometer (sometimes called a *spider*) is a "
-"device for measuring the RGB values of color patches projected onto the "
-"monitor screen by calibration/profiling software such as Argyll. The Argyll "
-"website maintains an up-to-date list of supported spectrophotometers."
+"measurement instrument — either a **colorimeter** (such as a Datacolor "
+"*Spyder* or Calibrite/X-Rite device) or a **spectrophotometer**. These "
+"devices measure the RGB values of color patches projected onto the monitor "
+"screen by calibration/profiling software such as ArgyllCMS (often used with "
+"a graphical front-end like DisplayCAL). The Argyll website maintains an up-"
+"to-date list of supported colorimeters and spectrophotometers."
 msgstr ""
 
 #: ../../color_management/monitor_profiles.rst:75
@@ -275,26 +277,28 @@ msgstr ""
 #: ../../color_management/monitor_profiles.rst:77
 msgid ""
 "There are various methods given on the Internet for calibrating a monitor "
-"without using a spectrophotometer. These *eye-ball* methods are better than "
-"not calibrating your monitor at all, and depending your eyeball and your "
-"monitor, can produce quite usable results. But the eye-ball methods are not "
-"a true substitute for a properly calibrated and profiled monitor. For the "
-"record, calibrating and profiling a monitor with a spectrophotometer, though "
-"intimidating at first, is not difficult. Spectrophotometers can be obtained "
-"for well under 100€. (If you opt for a more expensive model, make sure you "
-"are paying for a better piece of hardware, rather than just a more fully-"
+"without using a colorimeter or spectrophotometer. These *eye-ball* methods "
+"are better than not calibrating your monitor at all, and depending your "
+"eyeball and your monitor, can produce quite usable results. But the eye-ball "
+"methods are not a true substitute for a properly calibrated and profiled "
+"monitor. For the record, calibrating and profiling a monitor with a "
+"measurement instrument, though intimidating at first, is not difficult. "
+"Entry-level colorimeters can be obtained for well under 100€, while "
+"spectrophotometers offer broader spectral measurement capabilities at a "
+"higher cost. (If you opt for a more expensive model, make sure you are "
+"paying for a better piece of hardware, rather than just a more fully-"
 "featured accompanying bit of manufacturer's software that won't run under "
 "Linux)."
 msgstr ""
 
 #: ../../color_management/monitor_profiles.rst:79
 msgid ""
-"`Argyll <http://www.argyllcms.com/>`_ documentation will guide you through "
+"`Argyll <https://www.argyllcms.com/>`_ documentation will guide you through "
 "the process of calibrating and profiling your monitor, without your having "
 "to learn very much color management theory. And if/when you learn enough "
 "about color management to realize that you want or need a more detailed "
 "monitor profile of a particular type, for a particular purpose, the Argyll "
-"software have all the advanced capabilities you could possibly hope for."
+"software has all the advanced capabilities you could possibly hope for."
 msgstr ""
 
 #: ../../color_management/monitor_profiles.rst:81
@@ -318,109 +322,229 @@ msgid ""
 "But if you want to take the first steps toward a color-managed workflow, "
 "then navigate to :menuselection:`Settings --> Configure digiKam... --> Color "
 "Management page` to enable color management in the Behavior tab, and then "
-"switch to the Profile tab to select sRGB as your **monitor profile**, your "
-"**camera profile**, your **working space** profile, and your **printer "
-"profile**. If you've also used `Argyll <http://www.argyllcms.com/>`_ to "
-"produce a monitor profile (preferably after you calibrated your monitor) "
-"named :file:`mymonitorprofile.icc`, then tell digiKam to use it instead of "
-"sRGB as your monitor profile."
+"switch to the Profile tab to select sRGB as your **monitor profile** (when "
+"not already supplied by your desktop environment), your **camera profile**, "
+"your **working space** profile, and your **printer profile**. If you've also "
+"used `Argyll <https://www.argyllcms.com/>`_ to produce a monitor profile "
+"(preferably after you calibrated your monitor) named :file:`mymonitorprofile."
+"icc`, assign it in your desktop display color settings or — if your session "
+"does not provide desktop profile detection — select it in digiKam as your "
+"monitor profile instead of sRGB."
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:93
-msgid "Monitor Profiles Storage"
+#: ../../color_management/monitor_profiles.rst:95
+msgid "Automatic Monitor Profile Detection"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:94
+#: ../../color_management/monitor_profiles.rst:97
 msgid ""
-"Windows, MacOS and Linux store their monitor profiles in different places."
-msgstr ""
-
-#: ../../color_management/monitor_profiles.rst:96
-msgid "On **Windows**, the default search paths include:"
-msgstr ""
-
-#: ../../color_management/monitor_profiles.rst:98
-msgid ":file:`C:\\\\Windows\\\\System32\\\\spool\\\\drivers\\\\color\\\\`"
+"Modern versions of digiKam automatically detect your display color "
+"management configuration from the desktop environment on **Wayland**, "
+"**X11**, **Windows**, and **macOS**. Instead of configuring the same monitor "
+"ICC profile twice, your monitor profile is expected to be configured in your "
+"desktop or operating system display settings; digiKam queries the desktop "
+"configuration automatically and applies it when rendering previews, "
+"thumbnails, and the Image Editor. On multi-monitor setups, digiKam tracks "
+"which screen displays the active window and resolves the profile for that "
+"specific monitor."
 msgstr ""
 
 #: ../../color_management/monitor_profiles.rst:99
-msgid ":file:`C:\\\\Windows\\\\Spool\\\\Drivers\\\\Color\\\\`"
+msgid ""
+"On **Linux**, digiKam resolves display color management in the following "
+"order:"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:100
-msgid ":file:`C:\\\\Windows\\\\Color\\\\`"
-msgstr ""
-
-#: ../../color_management/monitor_profiles.rst:102
-msgid "On **macOS**, the default search paths include:"
-msgstr ""
-
-#: ../../color_management/monitor_profiles.rst:104
-msgid ":file:`/System/Library/ColorSync/Profiles/`"
-msgstr ""
-
-#: ../../color_management/monitor_profiles.rst:105
-msgid ":file:`/Library/ColorSync/Profiles/`"
-msgstr ""
-
-#: ../../color_management/monitor_profiles.rst:106
-msgid ":file:`~/Library/ColorSync/Profiles/`"
+#: ../../color_management/monitor_profiles.rst:101
+msgid ""
+"**Compositor-managed Wayland sessions** (desktops advertising the "
+"``wp_color_manager_v1`` protocol, such as **KDE Plasma 6 / KWin**): When the "
+"Wayland compositor manages surface colors natively, the compositor itself "
+"performs the final color conversion into each display's configured color "
+"space (either the screen's EDID-derived built-in profile or a custom ICC "
+"profile selected in Plasma's **Display Configuration** settings). Because "
+"the desktop already converts surfaces for your monitor, digiKam does not "
+"apply a second monitor-ICC transform on top, which would cause double color "
+"conversion on wide-gamut screens. Instead, digiKam tags its content "
+"explicitly through the color management protocol: the application interface "
+"(widgets, icons, and thumbnails) is delivered as **sRGB with a pure gamma "
+"2.2 curve**, the canonical color description compositors expect for "
+"interface content (both KWin and Mutter default to gamma 2.2 for it), and "
+"the image canvases (image editor, light table, preview, slideshow, and "
+"presentation) negotiate a dedicated color target with the compositor: on a "
+"wide-color-gamut screen, the images are rendered using the gamut of the "
+"screen while the interface stays on the sRGB baseline. With multiple screens "
+"connected, the widest gamut is used as the working target for the canvases, "
+"so dragging a window from one screen to another does not change the rendered "
+"colors: the compositor adapts the conversion for each display. digiKam also "
+"follows the desktop profile changes live: assigning a different ICC profile "
+"to a screen in the desktop settings re-renders the image canvases "
+"immediately."
 msgstr ""
 
 #: ../../color_management/monitor_profiles.rst:107
+msgid ""
+"Assigning a Per-Display ICC Color Profile in KDE Plasma 6 Display Settings"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:109
+msgid ""
+"When compositor color management is active, the **Monitor profile** selector "
+"in :menuselection:`Settings --> Configure digiKam... --> Color Management --"
+"> Profiles` is disabled and shows ``Managed by your desktop (Wayland color "
+"management)`` with an explanatory note underneath, while any previously "
+"selected manual profile remains preserved in your configuration."
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:111
+msgid ""
+"Disabling the color-managed view in the Image Editor (:kbd:`F12`) reverts "
+"the image canvases to the same sRGB + gamma 2.2 baseline used by the "
+"application interface, so the displayed colors stay consistent with the rest "
+"of the desktop in all cases."
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:117
+msgid ""
+"The digiKam Monitor Profile Selector Disabled Under Wayland Compositor Color "
+"Management"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:119
+msgid ""
+"**Wayland compositors without native color management** (compositors that do "
+"not expose ``wp_color_manager_v1`` yet): digiKam falls back to querying the "
+"system ``colord`` daemon over D-Bus to retrieve the ICC profile assigned to "
+"the screen showing the window."
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:120
+msgid ""
+"**X11 sessions:** digiKam reads the per-screen ``_ICC_PROFILE`` X11 property "
+"populated by your desktop color management service (such as ``colord``)."
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:122
+msgid ""
+"On **Windows** and **macOS**, digiKam queries **Windows Color System (WCS)** "
+"and **ColorSync** respectively for the profile associated with the window's "
+"screen. Across all platforms, if neither compositor-managed color management "
+"nor a system-provided monitor profile is available, digiKam falls back to "
+"the manual **Monitor profile** configured in the **Profiles** tab of "
+"digiKam's Color Management settings, or defaults to **sRGB** when no manual "
+"profile is selected."
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:125
+msgid "Monitor Profiles Storage"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:126
+msgid ""
+"Windows, macOS, and Linux store their monitor profiles in different places."
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:128
+msgid "On **Windows**, the default search paths include:"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:130
+msgid ":file:`C:\\\\Windows\\\\System32\\\\spool\\\\drivers\\\\color\\\\`"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:131
+msgid ":file:`C:\\\\Windows\\\\Spool\\\\Drivers\\\\Color\\\\`"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:132
+msgid ":file:`C:\\\\Windows\\\\Color\\\\`"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:134
+msgid "On **macOS**, the default search paths include:"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:136
+msgid ":file:`/System/Library/ColorSync/Profiles/`"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:137
+msgid ":file:`/Library/ColorSync/Profiles/`"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:138
+msgid ":file:`~/Library/ColorSync/Profiles/`"
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:139
 msgid ":file:`/opt/local/share/color/icc/`"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:108
+#: ../../color_management/monitor_profiles.rst:140
 msgid ""
 ":file:`/Applications/digiKam.org/digikam.app/Contents/Resources/digikam/"
 "profiles/`"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:109
-#: ../../color_management/monitor_profiles.rst:117
+#: ../../color_management/monitor_profiles.rst:141
+#: ../../color_management/monitor_profiles.rst:149
 msgid ":file:`~/.local/share/color/icc/`"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:110
-#: ../../color_management/monitor_profiles.rst:118
+#: ../../color_management/monitor_profiles.rst:142
 msgid ":file:`~/.local/share/icc/`"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:111
-#: ../../color_management/monitor_profiles.rst:119
+#: ../../color_management/monitor_profiles.rst:143
+#: ../../color_management/monitor_profiles.rst:151
 msgid ":file:`~/.color/icc/`"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:113
-msgid "On **Linux**, the default search paths include:"
+#: ../../color_management/monitor_profiles.rst:145
+msgid ""
+"On **Linux**, digiKam searches standard XDG data directories (:envvar:"
+"`XDG_DATA_DIRS` and :envvar:`XDG_DATA_HOME`), including:"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:115
-msgid ":file:`/usr/share/color/icc/`"
+#: ../../color_management/monitor_profiles.rst:147
+msgid ""
+":file:`/usr/share/color/icc/` (including shared system profiles under :file:"
+"`/usr/share/color/icc/colord/`)"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:116
+#: ../../color_management/monitor_profiles.rst:148
 msgid ":file:`/usr/local/share/color/icc/`"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:121
+#: ../../color_management/monitor_profiles.rst:150
 msgid ""
-"Under Linux and macOS, your personal ICC profiles are generally located in "
-"the :file:`~/local/share/color/icc` folder from your home directory."
+":file:`~/.local/share/icc/` (used by modern desktop sessions and ``colord`` "
+"for per-user profiles)"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:127
+#: ../../color_management/monitor_profiles.rst:153
+msgid ""
+"On modern Linux desktops, user-installed and calibrated personal ICC "
+"profiles are typically stored in :file:`~/.local/share/color/icc/` or :file:"
+"`~/.local/share/icc/`, whereas system-wide profiles imported for all users "
+"via desktop color settings or ``colormgr`` are managed by ``colord`` under :"
+"file:`/var/lib/colord/icc/` and :file:`/usr/share/color/icc/colord/`. "
+"Desktop-assigned display profiles resolved through ``colord`` or KDE "
+"Plasma's display settings are picked up automatically regardless of folder "
+"location."
+msgstr ""
+
+#: ../../color_management/monitor_profiles.rst:159
 msgid ""
 "digiKam Allows You to Setup Customized Places Where you can Store your "
 "Personal Color Profile"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:130
+#: ../../color_management/monitor_profiles.rst:162
 msgid "Ambient Lighting and Monitors"
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:132
+#: ../../color_management/monitor_profiles.rst:164
 msgid ""
 "Does the lighting and wall/ceiling/drape/furniture colors near my monitor "
 "matter? Yes. Good lighting is a prerequisite for proper image editing and "
@@ -435,7 +559,7 @@ msgid ""
 "really exist."
 msgstr ""
 
-#: ../../color_management/monitor_profiles.rst:134
+#: ../../color_management/monitor_profiles.rst:166
 msgid ""
 "Although maintaining harmony in the family is important, our best advice is "
 "to paint your walls and ceiling a neutral grey, cover the windows, wear "
