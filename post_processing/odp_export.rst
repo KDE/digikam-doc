@@ -15,6 +15,12 @@
 
 The **ODP Presentation Export** tool allows to generate a slideshow presentation from a selection of images and videos, in the `OpenDocument Presentation <https://en.wikipedia.org/wiki/OpenDocument>`_ format (ODP). This file format is standardized by the ISO/IEC 26300 specification and can be opened, played, and edited with `LibreOffice Impress <https://en.wikipedia.org/wiki/LibreOffice>`_ or any ODF-compliant office application.
 
+.. figure:: images/export_odp_dialog.webp
+    :alt:
+    :align: center
+
+    The digiKam LibreOffice Impress Export Dialog
+
 The presentation file is generated directly by the tool: no office application needs to be installed on your computer. Each item is placed on its own slide, fitted to the slide size while preserving the aspect ratio, and an optional caption can be rendered below the item. A title page can be prepended to the presentation.
 
 To start the tool, go to :menuselection:`Tools --> Create ODP Presentation`, or use the **Create ODP Presentation** icon from the **Tools** tab on the right side-bar. The dialog is pre-filled with the items currently selected in your collections. The top of the dialog hosts the list of items to export:
