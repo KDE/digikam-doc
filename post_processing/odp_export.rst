@@ -33,10 +33,6 @@ To start the tool, go to :menuselection:`Tools --> Create ODP Presentation`, or 
 
     - Use the **Save** and **Load** buttons to store the list of items to a file and re-use it later.
 
-.. note::
-
-    RAW files are not supported by this tool and cannot be added to the list.
-
 The **Settings** tab below the list hosts the presentation settings:
 
     - **Presentation Title**: The title of the presentation, displayed on the title page if this one is enabled.
