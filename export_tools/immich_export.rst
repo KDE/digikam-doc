@@ -13,7 +13,7 @@
 :ref:`Export To Immich <export_tools>`
 ======================================
 
-This tool allows the user to upload photos to an Immich server.
+This tool allows the user to upload photos to an Immich server. The server must run Immich 3.2 or later.
 
 `Immich <https://immich.app/>`_ is an open source, self-hosted photo and video backup platform. You run the Immich server yourself, on your own hardware, and this tool connects digiKam to that server so the photos you manage and edit in digiKam can be published to it.
 
