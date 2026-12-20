@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_import_tools___google_import\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 02:37+0000\n"
-"PO-Revision-Date: 2026-12-02 07:56+0200\n"
+"POT-Creation-Date: 2026-12-20 02:35+0000\n"
+"PO-Revision-Date: 2026-12-20 07:46+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -78,25 +78,124 @@ msgstr ""
 "панели."
 
 #: ../../import_tools/google_import.rst:28
-msgid "Login to your Account"
-msgstr "Вход в учётную запись"
+msgid "Setup your Own Google Credentials"
+msgstr "Настройка собственных учётных данных Google"
 
 #: ../../import_tools/google_import.rst:30
 msgid ""
-"When accessing the tool for the first time you are taken through the process "
-"of obtaining a token which is used for authentication purposes. The "
-"following dialog will popup and a browser window will be launched to help "
-"you log in to Google:"
+"Since digiKam 9.3.0, the Google tools no longer use the shared digiKam API "
+"key, which has been blocked by Google for a long time without any way to fix "
+"this on our side (see the `bug report <https://bugs.kde.org/show_bug.cgi?"
+"id=490397>`_). You must provide your own **OAuth Client credentials** "
+"instead. These credentials are created online for free with any Google "
+"account, and are used only by you: as your tools authenticate against your "
+"own Google project, there is nothing left for Google to block."
 msgstr ""
-"При первом обращении к инструменту запускается процесс получения маркера, "
-"используемого для аутентификации. Появится следующий диалог, и откроется "
-"окно браузера, с помощью которого можно войти в Google:"
+"Начиная с digiKam 9.3.0 инструменты Google больше не используют общий ключ "
+"API digiKam: компания Google давно его заблокировала, и исправить это со "
+"стороны digiKam невозможно (см. `отчёт об ошибке <https://bugs.kde.org/"
+"show_bug.cgi?id=490397>`_). Вместо него необходимо указать собственные "
+"**учётные данные клиента OAuth**. Их можно бесплатно создать в Интернете с "
+"любой учётной записью Google, и использоваться они будут только вами: "
+"поскольку инструменты проходят аутентификацию в вашем собственном проекте "
+"Google, блокировать Google больше нечего."
 
-#: ../../import_tools/google_import.rst:36
+#: ../../import_tools/google_import.rst:37
+msgid ""
+"Open the tool settings and fill the **Google Services** section with the "
+"**OAuth Client ID** and the **OAuth Client Secret** obtained as follows:"
+msgstr ""
+"Откройте параметры инструмента и заполните раздел **Службы Google**, указав "
+"**Идентификатор клиента OAuth** и **Секрет клиента OAuth**, полученные "
+"следующим образом:"
+
+#: ../../import_tools/google_import.rst:40
+msgid ""
+"Create a project at the `Google Cloud Console <https://console.cloud.google."
+"com/>`_."
+msgstr ""
+"Создайте проект в `Google Cloud Console <https://console.cloud.google.com/"
+">`_."
+
+#: ../../import_tools/google_import.rst:41
+msgid ""
+"In **APIs & Services -> Library**, enable the **Google Photos Library API**, "
+"and/or the **Google Drive API**."
+msgstr ""
+"В разделе **APIs & Services -> Library** включите **Google Photos Library "
+"API** и (или) **Google Drive API**."
+
+#: ../../import_tools/google_import.rst:43
+msgid ""
+"In **APIs & Services -> OAuth consent screen**, select the **External** type "
+"and the **Testing** mode, and add your own Google account as a **Test user**."
+msgstr ""
+"В разделе **APIs & Services -> OAuth consent screen** выберите тип "
+"**External** и режим **Testing** и добавьте свою учётную запись Google как "
+"тестового пользователя (**Test user**)."
+
+#: ../../import_tools/google_import.rst:45
+msgid ""
+"In **APIs & Services -> Credentials**, create an OAuth Client ID with the "
+"**Desktop application** type. No redirect URI registration is required: "
+"digiKam uses the local loopback address automatically."
+msgstr ""
+"В разделе **APIs & Services -> Credentials** создайте идентификатор клиента "
+"OAuth с типом **Desktop application**. Регистрировать URI перенаправления не "
+"требуется: digiKam автоматически использует локальный петлевой адрес."
+
+#: ../../import_tools/google_import.rst:48
+msgid ""
+"Copy the **Client ID** and the **Client Secret** into the **Google "
+"Services** section of the tool settings, and log-in again with the **Change "
+"Account** button."
+msgstr ""
+"Скопируйте **идентификатор клиента** и **секрет клиента** в раздел **Службы "
+"Google** параметров инструмента и войдите снова с помощью кнопки **Сменить "
+"учётную запись**."
+
+#: ../../import_tools/google_import.rst:53
+msgid ""
+"At login, Google displays an **app not verified** warning. This is expected "
+"while your project stays in the free **Testing** mode: use **Advanced -> "
+"Continue**. It does not affect the tool features."
+msgstr ""
+"При входе Google показывает предупреждение о том, что **приложение не "
+"проверено**. Пока проект остаётся в бесплатном режиме **Testing**, это "
+"ожидаемо: выберите **Advanced -> Continue**. На работу инструмента это не "
+"влияет."
+
+#: ../../import_tools/google_import.rst:59
+msgid ""
+"The credentials are stored locally on your computer, and are shared by the "
+"Google Photos and the Google Drive tools."
+msgstr ""
+"Учётные данные хранятся локально на компьютере и используются совместно "
+"инструментами Google Фото и Google Диск."
+
+#: ../../import_tools/google_import.rst:63
+msgid "Login to your Account"
+msgstr "Вход в учётную запись"
+
+#: ../../import_tools/google_import.rst:65
+msgid ""
+"Before the first login, you must set your own Google credentials as "
+"described in the previous section. Then, when accessing the tool for the "
+"first time you are taken through the process of obtaining a token which is "
+"used for authentication purposes. The following dialog will popup and a "
+"browser window will be launched to help you log in to Google:"
+msgstr ""
+"Перед первым входом необходимо задать собственные учётные данные Google, как "
+"описано в предыдущем разделе. Затем при первом обращении к инструменту "
+"запускается процесс получения маркера, который используется для "
+"аутентификации. Появится следующий диалог, и откроется окно браузера, с "
+"помощью которого можно войти в Google:"
+
+#: ../../import_tools/google_import.rst:71
 msgid "The Google Dialog to Select Account"
 msgstr "Диалог Google для выбора учётной записи"
 
-#: ../../import_tools/google_import.rst:38
+#: ../../import_tools/google_import.rst:73
 msgid ""
 "After successful signup, digiKam will be allowed to send photos to the "
 "Google website. You will be presented with the following page on successful "
@@ -105,11 +204,11 @@ msgstr ""
 "После успешной регистрации digiKam сможет отправлять фотографии на веб-сайт "
 "Google. При этом откроется следующая страница:"
 
-#: ../../import_tools/google_import.rst:44
+#: ../../import_tools/google_import.rst:79
 msgid "The Google Dialog to Authorize Application"
 msgstr "Диалог Google для авторизации приложения"
 
-#: ../../import_tools/google_import.rst:46
+#: ../../import_tools/google_import.rst:81
 msgid ""
 "Then, simply authorize the application and close the web browser. Returning "
 "to the host application dialog, you will see the interface used to upload "
@@ -119,7 +218,7 @@ msgstr ""
 "возврата в диалог основного приложения показывается интерфейс для загрузки "
 "фотографий в Google."
 
-#: ../../import_tools/google_import.rst:50
+#: ../../import_tools/google_import.rst:85
 msgid ""
 "When the tool is invoked for a second time, it will automatically remember "
 "the previous account."
@@ -127,20 +226,20 @@ msgstr ""
 "При повторном вызове инструмент автоматически запоминает предыдущую учётную "
 "запись."
 
-#: ../../import_tools/google_import.rst:53
+#: ../../import_tools/google_import.rst:88
 msgid "Download from your Account"
 msgstr "Загрузка из учётной записи"
 
-#: ../../import_tools/google_import.rst:55
+#: ../../import_tools/google_import.rst:90
 msgid ""
 "The download dialog for **Google Photo** web-service is presented below:"
 msgstr "Ниже показан диалог загрузки из веб-службы **Google Фото**:"
 
-#: ../../import_tools/google_import.rst:61
+#: ../../import_tools/google_import.rst:96
 msgid "The Google Photo Import Dialog"
 msgstr "Диалог импорта из Google Фото"
 
-#: ../../import_tools/google_import.rst:63
+#: ../../import_tools/google_import.rst:98
 msgid ""
 "With the **Album** options, you can select the online folder to get files to "
 "download. You can **Reload** the list in the combo-box if the online "
@@ -150,7 +249,7 @@ msgstr ""
 "загружены файлы. Если содержимое изменилось в веб-интерфейсе Google, "
 "обновите раскрывающийся список кнопкой **Обновить**."
 
-#: ../../import_tools/google_import.rst:65
+#: ../../import_tools/google_import.rst:100
 msgid ""
 "The hierarchy of physical **Albums** in your collection are shown at the "
 "bottom of the main dialog. Specify the target Album where the files should "
@@ -162,7 +261,7 @@ msgstr ""
 "файлы, или нажмите кнопку **Создать альбом**, чтобы создать новый альбом для "
 "загруженных файлов."
 
-#: ../../import_tools/google_import.rst:67
+#: ../../import_tools/google_import.rst:102
 msgid ""
 "Press the **Start Download** button to transfer the photos. You can click on "
 "the **Close** button to abort the transfer."

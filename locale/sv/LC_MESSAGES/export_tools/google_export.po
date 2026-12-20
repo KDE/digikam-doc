@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 02:37+0000\n"
+"POT-Creation-Date: 2026-12-20 02:35+0000\n"
 "PO-Revision-Date: 2025-08-17 11:23+0200\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -133,25 +133,98 @@ msgstr ""
 "bort bildernas metadata, till exempel GPS."
 
 #: ../../export_tools/google_export.rst:40
-msgid "Login to your Account"
-msgstr "Logga in på ditt konto"
+msgid "Setup your Own Google Credentials"
+msgstr ""
 
 #: ../../export_tools/google_export.rst:42
 msgid ""
-"When accessing the tool for the first time you are taken through the process "
-"of obtaining a token which is used for authentication purposes. The "
-"following dialog will popup and a browser window will be launched so you can "
-"log into Google:"
+"Since digiKam 9.3.0, the Google tools no longer use the shared digiKam API "
+"key, which has been blocked by Google for a long time without any way to fix "
+"this on our side (see the `bug report <https://bugs.kde.org/show_bug.cgi?"
+"id=490397>`_). You must provide your own **OAuth Client credentials** "
+"instead. These credentials are created online for free with any Google "
+"account, and are used only by you: as your tools authenticate against your "
+"own Google project, there is nothing left for Google to block."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:49
+msgid ""
+"Open the tool settings and fill the **Google Services** section with the "
+"**OAuth Client ID** and the **OAuth Client Secret** obtained as follows:"
+msgstr ""
+
+#: ../../export_tools/google_export.rst:52
+msgid ""
+"Create a project at the `Google Cloud Console <https://console.cloud.google."
+"com/>`_."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:53
+msgid ""
+"In **APIs & Services -> Library**, enable the **Google Photos Library API**, "
+"and/or the **Google Drive API**."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:55
+msgid ""
+"In **APIs & Services -> OAuth consent screen**, select the **External** type "
+"and the **Testing** mode, and add your own Google account as a **Test user**."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:57
+msgid ""
+"In **APIs & Services -> Credentials**, create an OAuth Client ID with the "
+"**Desktop application** type. No redirect URI registration is required: "
+"digiKam uses the local loopback address automatically."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:60
+msgid ""
+"Copy the **Client ID** and the **Client Secret** into the **Google "
+"Services** section of the tool settings, and log-in again with the **Change "
+"Account** button."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:65
+msgid ""
+"At login, Google displays an **app not verified** warning. This is expected "
+"while your project stays in the free **Testing** mode: use **Advanced -> "
+"Continue**. It does not affect the tool features."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:71
+msgid ""
+"The credentials are stored locally on your computer, and are shared by the "
+"Google Photos and the Google Drive tools."
+msgstr ""
+
+#: ../../export_tools/google_export.rst:75
+msgid "Login to your Account"
+msgstr "Logga in på ditt konto"
+
+#: ../../export_tools/google_export.rst:77
+#, fuzzy
+#| msgid ""
+#| "When accessing the tool for the first time you are taken through the "
+#| "process of obtaining a token which is used for authentication purposes. "
+#| "The following dialog will popup and a browser window will be launched so "
+#| "you can log into Google:"
+msgid ""
+"Before the first login, you must set your own Google credentials as "
+"described in the previous section. Then, when accessing the tool for the "
+"first time you are taken through the process of obtaining a token which is "
+"used for authentication purposes. The following dialog will popup and a "
+"browser window will be launched so you can log into Google:"
 msgstr ""
 "När verktyget används för första gången leds man genom processen att skaffa "
 "en symbol som används för behörighetskontrolländamål. Följande dialogruta "
 "dyker upp och ett webbläsarfönster öppnas så du kan logga in på Google:"
 
-#: ../../export_tools/google_export.rst:48
+#: ../../export_tools/google_export.rst:83
 msgid "The Google Dialog to Select Account"
 msgstr "Googles dialogruta för att välja konto"
 
-#: ../../export_tools/google_export.rst:50
+#: ../../export_tools/google_export.rst:85
 msgid ""
 "After successful signup, digiKam will be allowed to send photos to the "
 "Google website. You will be presented with the following page on successful "
@@ -160,11 +233,11 @@ msgstr ""
 "Efter en lyckad registrering tillåts digiKam att skicka foton till Googles "
 "webbplats. Följande sida visas vid lyckad registrering:"
 
-#: ../../export_tools/google_export.rst:56
+#: ../../export_tools/google_export.rst:91
 msgid "The Google Dialog to Authorize Application"
 msgstr "Googles dialogruta för att ge programmet behörighet"
 
-#: ../../export_tools/google_export.rst:58
+#: ../../export_tools/google_export.rst:93
 msgid ""
 "Then, simply authorize the application and close the web browser. Returning "
 "to the host application dialog, you will see the interface used to upload "
@@ -174,7 +247,7 @@ msgstr ""
 "till dialogrutan i värdprogrammet, för att se gränssnittet som används för "
 "att ladda upp bilder till Google."
 
-#: ../../export_tools/google_export.rst:62
+#: ../../export_tools/google_export.rst:97
 msgid ""
 "When the tool is invoked for second time, it will automatically remember the "
 "previous account."
@@ -182,11 +255,11 @@ msgstr ""
 "När verktyget anropas för andra gången kommer det automatiskt ihåg det "
 "föregående kontot."
 
-#: ../../export_tools/google_export.rst:65
+#: ../../export_tools/google_export.rst:100
 msgid "Upload to your Account"
 msgstr "Ladda upp till ditt konto"
 
-#: ../../export_tools/google_export.rst:67
+#: ../../export_tools/google_export.rst:102
 msgid ""
 "The upload dialogs for **Google Photo** and **Google Drive** uses nearly the "
 "same interface:"
@@ -194,15 +267,15 @@ msgstr ""
 "Uppladdningsdialogrutorna för **Google Foto** och **Google Drive** använder "
 "nästan samma gränssnitt:"
 
-#: ../../export_tools/google_export.rst:73
+#: ../../export_tools/google_export.rst:108
 msgid "The Google Photo Export Dialog"
 msgstr "Google Foto exportdialogruta"
 
-#: ../../export_tools/google_export.rst:79
+#: ../../export_tools/google_export.rst:114
 msgid "The Google Drive Export Dialog"
 msgstr "Google-drive exportdialogruta"
 
-#: ../../export_tools/google_export.rst:81
+#: ../../export_tools/google_export.rst:116
 msgid ""
 "By default, the tool proposes to export the currently selected items from "
 "the icon-view. The **+** Photos button can be used to append more items onto "
@@ -212,7 +285,7 @@ msgstr ""
 "från ikonvyn. Knappen **+** för foton kan användas för att lägga till fler "
 "objekt i listan."
 
-#: ../../export_tools/google_export.rst:83
+#: ../../export_tools/google_export.rst:118
 msgid ""
 "With the **Album** options, you can select the online folder to store files "
 "to upload. You can create a **New Album** or **Reload** the list in the "
@@ -222,7 +295,7 @@ msgstr ""
 "ladda upp. Man kan skapa ett **Nytt album** eller **Uppdatera** listan i "
 "kombinationsrutan om nätinnehållet har ändrats i Googles webbgränssnitt."
 
-#: ../../export_tools/google_export.rst:85
+#: ../../export_tools/google_export.rst:120
 msgid ""
 "If the **Resize photos before uploading** option is selected, the photos "
 "will be resized before transferring to Google. The values will be read from "
@@ -236,7 +309,7 @@ msgstr ""
 "för att justera den maximala höjden. Beräkningen av bredden görs så att "
 "proportionen bevaras."
 
-#: ../../export_tools/google_export.rst:87
+#: ../../export_tools/google_export.rst:122
 msgid ""
 "With **Google Photo** uploader, a special option is available to **Write the "
 "photo ID to the source image**. The identification number used to upload to "
@@ -248,11 +321,11 @@ msgstr ""
 "Identifikationsnumret som används för att ladda upp till Google-kontot "
 "registreras i XMP-metadata för filen i samlingen."
 
-#: ../../export_tools/google_export.rst:93
+#: ../../export_tools/google_export.rst:128
 msgid "The Google Export Uploading in Progress"
 msgstr "Pågående Google export uppladdning"
 
-#: ../../export_tools/google_export.rst:95
+#: ../../export_tools/google_export.rst:130
 msgid ""
 "Press **Start Upload** button to transfer items. You can click on the "
 "**Close** button to abort the uploading of photos."
@@ -260,18 +333,18 @@ msgstr ""
 "Tryck på knappen **Starta uppladdning** för att överföra objekt. Man kan "
 "klicka på knappen **Stäng** för att avbryta uppladdningen av foton."
 
-#: ../../export_tools/google_export.rst:97
+#: ../../export_tools/google_export.rst:132
 msgid ""
 "Finally, you can view the uploaded photos by visiting the Google websites."
 msgstr ""
 "Slutligen kan man se de uppladdade bilderna genom att besöka Googles "
 "webbplats."
 
-#: ../../export_tools/google_export.rst:103
+#: ../../export_tools/google_export.rst:138
 msgid "The Google Photo Online Account Displaying the Uploaded Contents"
 msgstr "Google Foto nätkontot som visar det uppladdade innehållet"
 
-#: ../../export_tools/google_export.rst:109
+#: ../../export_tools/google_export.rst:144
 msgid "The Google Drive Online Account Displaying the Uploaded Contents"
 msgstr "Google Drive nätkontot som visar det uppladdade innehållet"
 
