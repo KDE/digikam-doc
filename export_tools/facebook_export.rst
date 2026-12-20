@@ -28,6 +28,12 @@ The tool can be used to upload a selection of images from your collections to a 
 
     Facebook recompresses the uploaded images and changes or removes image metadata, such as GPS. The tool is only suitable for showing images on the web, not as a backup solution.
 
+.. figure:: images/export_facebook_dialog.webp
+    :alt:
+    :align: center
+
+    The Facebook Export Tool Dialog
+
 Setup your Own Facebook Application Credentials
 ------------------------------------------------
 

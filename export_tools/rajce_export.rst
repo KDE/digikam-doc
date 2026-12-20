@@ -24,6 +24,12 @@ Rajce.net is a Czech photo sharing service where users can store their images in
 
 The tool can be used to upload a selection of images from your collections to a Rajce.net photo album using the Internet. Use the :menuselection:`Export --> Export to Rajce.net` :kbd:`Ctrl+Alt+Shift+J` (Linux), :kbd:`Ctrl+Alt+Shift+J` (Windows), :kbd:`⌘⌥⇧J` (macOS) menu entry to access this tool.
 
+.. figure:: images/export_rajce_dialog.webp
+    :alt:
+    :align: center
+
+    The Rajce Export Tool Dialog
+
 Login to your Account
 ---------------------
 
