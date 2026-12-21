@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Digikam Manual 8.5.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-05 02:28+0000\n"
-"PO-Revision-Date: 2026-08-15 11:19+0200\n"
+"PO-Revision-Date: 2026-12-09 23:22+0100\n"
 "Last-Translator: Valter Mura <valtermura@gmail.com>\n"
 "Language-Team: Italian <kde-i18n-it@kde.org>\n"
 "Language: it\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
-"X-Generator: Lokalize 26.04.3\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: ../../left_sidebar/people_view.rst:-1
 msgid "digiKam Main Window People View"
@@ -578,17 +578,14 @@ msgid "The digiKam Manual Face Tagging Editor"
 msgstr "L'editor per l'attribuzione manuale di tag di digiKam"
 
 #: ../../left_sidebar/people_view.rst:226
-#, fuzzy
-#| msgid ""
-#| "Instead of clicking on **Add A Face Tag** icon, you can draw a face "
-#| "region while holding :kbd:`Ctrl` key."
 msgid ""
 "Instead of clicking on **Add A Face Tag** icon, you can draw a face region "
 "while holding :kbd:`Ctrl` (Linux), :kbd:`Ctrl` (Windows), :kbd:`⌘` (macOS) "
 "key."
 msgstr ""
 "Invece di fare clic sull'icona **Aggiungi un tag volto**, puoi disegnare una "
-"regione del volto premendo contemporaneamente il tasto :kbd:`Ctrl`."
+"regione del volto premendo contemporaneamente il tasto :kbd:`Ctrl` (Linux), "
+":kbd:`Ctrl` (Windows), :kbd:`⌘` (macOS)."
 
 #: ../../left_sidebar/people_view.rst:228
 msgid ""
@@ -634,7 +631,7 @@ msgstr ""
 
 #: ../../left_sidebar/people_view.rst:239
 msgid "Unusable Face Regions"
-msgstr ""
+msgstr "Regioni dei volti non utilizzabili"
 
 #: ../../left_sidebar/people_view.rst:241
 msgid ""
@@ -644,6 +641,11 @@ msgid ""
 "Starting with **digiKam 9.3.0**, an unusable region does not create a face "
 "tag:"
 msgstr ""
+"Le tue foto potrebbero già contenere regioni dei volti nei loro metadati, "
+"che digiKam legge durante la scansione dei file. Una regione risulta "
+"inutilizzabile se è più piccola di un pixel o esageratamente grande, oppure "
+"se digiKam non è in grado di leggere l'immagine. Da **digiKam 9.3.0** una "
+"regione non utilizzabile non crea un tag volto:"
 
 #: ../../left_sidebar/people_view.rst:243
 msgid ""
@@ -651,10 +653,14 @@ msgid ""
 "tag. You will find the person in the **Tags** tab of the left sidebar, but "
 "there is no face tag for them on this image in the **People** view."
 msgstr ""
+"se la regione ha un nome, digiKam lo assegna soltanto all'immagine come un "
+"tag regolare. Troverai la persona nella scheda **Tag** della barra laterale "
+"sinistra, ma non sarà presente un tag volto per loro su questa immagine "
+"nella vista **Persone**;"
 
 #: ../../left_sidebar/people_view.rst:245
 msgid "If the region has no name, it is skipped."
-msgstr ""
+msgstr "se la regione non ha nome viene saltata."
 
 #: ../../left_sidebar/people_view.rst:247
 msgid ""
@@ -666,6 +672,14 @@ msgid ""
 "several of these on one image, or given them the same name, they may be "
 "removed together."
 msgstr ""
+"Le versioni più vecchie potrebbero salvare queste regioni come tag volto, "
+"che potrebbero, per esempio, mostrare l'intera immagine come miniatura sotto "
+"il tag **Sconosciuto**. Esse non vengono rimosse automaticamente. Per "
+"rimuoverne una, passare sopra la sua miniatura col mouse nella vista "
+"**Persone** e fare clic sul pulsante Elimina nell'angolo superiore destro. "
+"Gli altri tag volto nell'immagine vengono preservati. Tuttavia, se hai "
+"ignorato svariati tag di questo genere su un'immagine, o attribuito loro lo "
+"stesso nome, essi potrebbero essere rimossi assieme."
 
 #: ../../left_sidebar/people_view.rst:252
 msgid "Face Recognition"
@@ -701,12 +715,6 @@ msgstr ""
 "riconosciuti col tag suggerito **Adam**."
 
 #: ../../left_sidebar/people_view.rst:263
-#, fuzzy
-#| msgid ""
-#| "Face Recognition is faster than Face Detection but it still makes sense "
-#| "to use the **Search-in** tab to restrict the scan to certain albums or "
-#| "tags in the Albums tab, such as the **Unknown** tag. See the :ref:`Seach-"
-#| "in <search_in_tab>` tab."
 msgid ""
 "Face Recognition is faster than Face Detection but it still makes sense to "
 "use the **Search-in** tab to restrict the scan to certain albums or tags in "
@@ -716,7 +724,8 @@ msgstr ""
 "Il Riconoscimento facciale è più veloce del Rilevamento facciale ma ha "
 "ancora senso per utilizzare la scheda **Ricerca in** per restringere "
 "l'analisi a determinati album o tag nella scheda Album, per esempio al tag "
-"**Sconosciuto**. Vedi la scheda :ref:`Ricerca in <search_in_tab>`."
+"**Sconosciuto**. oppure a tipi specifici di file utilizzando il filtro per i "
+"tipi di file. Vedi la scheda :ref:`Ricerca in <search_in_tab>`."
 
 #: ../../left_sidebar/people_view.rst:270
 msgid ""
@@ -796,8 +805,6 @@ msgstr ""
 "di **ignorarlo**."
 
 #: ../../left_sidebar/people_view.rst:288
-#, fuzzy
-#| msgid "How recognition works"
 msgid "How Recognition Works"
 msgstr "Come funziona il riconoscimento"
 
@@ -929,6 +936,11 @@ msgid ""
 "normal use. Uncheck this option to restrict the scan to specific file "
 "formats."
 msgstr ""
+"La scheda **Ricerca in** fornisce anche un filtro per i tipi di file. Per "
+"impostazione predefinita, è abilitata l'opzione **Tutti i tipi di file** e "
+"l'analisi elabora ogni elemento trovato negli album e nei tag selezionati, "
+"il quale è il comportamento consigliato per un uso normale. Deseleziona "
+"questa opzione per limitare l'analisi formati di file specifici."
 
 #: ../../left_sidebar/people_view.rst:328
 msgid ""
@@ -938,6 +950,12 @@ msgid ""
 "If you uncheck the last checked file type, the **All file types** option is "
 "automatically selected again, so a scan is never silently reduced to nothing."
 msgstr ""
+"Quando l'opzione è deselezionata, viene visualizzato un elenco dei tipi di "
+"file immagine registrati nella banca dati, ciascuno col numero di elementi "
+"di quel formato. Vengono analizzati alla ricerca di volti soltanto quei tipi "
+"di file che sono spuntati nell'elenco. Se deselezioni l'ultimo tipo di file "
+"selezionato, viene ripristinata l'opzione **Tutti i tipi di file**, dunque "
+"un'analisi non mai ridotta silenziosamente a nulla."
 
 #: ../../left_sidebar/people_view.rst:334
 msgid ""
@@ -947,6 +965,11 @@ msgid ""
 "results. Restricting the scan to a single file type, typically JPEG, "
 "processes each shot only once."
 msgstr ""
+"Questo filtro è particolarmente utile quando la raccolta contiene coppie "
+"raggruppate dello stesso scatto, per esempio file RAW e JPEG. L'analisi di "
+"entrambi i file di ciascuna coppia raddoppia il tempo dell'analisi e produce "
+"due volte lo stesso volto nei risultati. Limitare l'analisi a un singolo "
+"tipo di file, in genere JPEG, elabora ciascuno scatto soltanto una volta."
 
 #: ../../left_sidebar/people_view.rst:341
 msgid ""
@@ -955,6 +978,11 @@ msgid ""
 "whatever its file type. The file type filter only applies to the items "
 "collected from the albums and tags selected in the **Search-in** tab."
 msgstr ""
+"Gli elementi passati esplicitamente a un'analisi, per esempio una selezione "
+"inviata dalla vista a icone, non vengono mai filtrati: una selezione "
+"esplicita viene sempre analizzata, qualsiasi sia il suo tipo di file. Il "
+"filtro per i tipi di file si applica solo agli elementi raccolti dagli album "
+"e dai tag selezionati nella scheda **Ricerca in**."
 
 #: ../../left_sidebar/people_view.rst:350
 msgid "Settings Tab"

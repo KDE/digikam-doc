@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 02:39+0000\n"
-"PO-Revision-Date: 2026-12-16 16:54+0200\n"
+"POT-Creation-Date: 2026-12-22 02:24+0000\n"
+"PO-Revision-Date: 2026-12-22 09:48+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
-"Language-Team: Ukrainian <kde-i18n-uk@kde.org>\n"
+"Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
-"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>="
+"2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 25.12.1\n"
 
 #: ../../setup_application/database_settings.rst:-1
@@ -424,28 +424,62 @@ msgstr ""
 "install-and-start-using-mariadb-on-ubuntu-20-04>`_."
 
 #: ../../setup_application/database_settings.rst:138
+#| msgid ""
+#| "Follow the instructions below, if you don’t have a dedicated user account "
+#| "and a digiKam database already set up. Run the commands in MariaDB "
+#| "server, after replacing *password* with the correct one."
 msgid ""
 "Follow the instructions below, if you don’t have a dedicated user account "
-"and a digiKam database already set up. Run the commands in MariaDB server, "
-"after replacing *password* with the correct one."
+"and a digiKam database already set up. Run the commands in the MariaDB "
+"server prompt, after replacing *password* with a strong one of your choice. "
+"The account only needs full privileges inside the digiKam databases, where "
+"digiKam creates and updates its tables, indexes, and triggers. No privileges "
+"on other databases and no global server privileges are required."
 msgstr ""
 "Наведеними нижче настановами можна скористатися, якщо у вас немає окремого "
 "облікового запису користувача для доступу до баз даних і базу даних digiKam "
-"вже налаштовано. Віддайте такі команди на сервері MariaDB (замінивши "
-"*пароль* на відповідний):"
+"вже налаштовано. Віддайте такі команди у рядку запиту сервера MariaDB, заміни"
+"вши *пароль* на надійний пароль на ваш вибір. Для цього облікового запису пот"
+"рібні повні права лише в межах баз даних digiKam, де digiKam створює та оновл"
+"ює свої таблиці, покажчики і перемикачі. Жодних прав доступу до інших баз дан"
+"их або загальних прав на рівні сервера не потрібно."
 
 #: ../../setup_application/database_settings.rst:142
+#| msgid ""
+#| "You can select any database name. (Here it is, *digikam*). Just remember "
+#| "to fill in the database name correctly in Core, Thumbs, Similarity, and "
+#| "Face database names from the dialog box shown below."
 msgid ""
 "You can select any database name. (Here it is, *digikam*). Just remember to "
 "fill in the database name correctly in Core, Thumbs, Similarity, and Face "
-"database names from the dialog box shown below."
+"database names from the dialog box shown below. If you use separate database "
+"names for the thumbnails, face recognition, or similarity data, repeat the "
+"``CREATE DATABASE`` and ``GRANT`` lines for each name."
 msgstr ""
 "Ви можете вибрати будь-яку назву бази даних. (У нашому прикладі «digikam».) "
 "Просто не забудьте правильно заповнити назви баз даних у полях основної бази "
 "даних та баз даних мініатюр, подібності і облич у діалоговому вікні, зразок "
-"якого наведено нижче."
+"якого наведено нижче. Якщо ви використовуєте окремі назви баз даних для мініа"
+"тюр, розпізнавання облич або даних про подібність, повторіть рядки ``CREATE D"
+"ATABASE`` та ``GRANT`` для кожної назви."
 
-#: ../../setup_application/database_settings.rst:154
+#: ../../setup_application/database_settings.rst:153
+msgid ""
+"The host part of the account (here ``localhost``) must match the computer "
+"where digiKam runs, as seen by the server. If digiKam connects from another "
+"computer on your local network, replace it with that computer's host name or "
+"IP address, or with a restricted network pattern such as ``'192.168.1.%'``. "
+"Do not use ``'%'``, which would allow connections from anywhere."
+msgstr ""
+"Частина облікового запису, що відповідає за вузол з'єднання (у даному випадку"
+" «localhost»), має збігатися з комп'ютером, на якому запущено digiKam — так, "
+"як його бачить сервер. Якщо digiKam встановлює з'єднання з іншого комп'ютера "
+"у вашій локальній мережі, замініть це значення на назву вузла або IP-адресу ц"
+"ього комп'ютера, або ж на обмежений мережевий шаблон, наприклад «192.168.1.%»"
+". Не використовуйте «%», оскільки це дозволить встановлення з'єдннаня з будь-"
+"якого місця."
+
+#: ../../setup_application/database_settings.rst:157
 msgid ""
 "If you have an enormous collection, it's recommended to start the MariaDB "
 "server with `mariadb --max_allowed_packet = 128M`"
@@ -453,7 +487,7 @@ msgstr ""
 "Якщо у вас величезна збірка зображень, рекомендуємо вам запускати сервер "
 "MariaDB за допомогою такої команди: `mariadb --max_allowed_packet = 128M`"
 
-#: ../../setup_application/database_settings.rst:158
+#: ../../setup_application/database_settings.rst:161
 msgid ""
 "If you have problems with a MariaDB server on a Ubuntu based Linux system, "
 "execute this additional command in the MariaDB prompt to enable the creation "
@@ -463,7 +497,7 @@ msgstr ""
 "системах Linux, скористайтеся додатковою командою у запиті MariaDB, щоб мати "
 "змогу створювати перемикачі MariaDB."
 
-#: ../../setup_application/database_settings.rst:166
+#: ../../setup_application/database_settings.rst:169
 msgid ""
 "If you want to run MariaDB server in a `docker <https://en.wikipedia.org/"
 "wiki/Docker_(software)>`_ image, you can set the necessary environment "
@@ -473,18 +507,18 @@ msgstr ""
 "wikipedia.org/wiki/Docker_(software)>`_, ви можете встановити потрібні "
 "змінні середовища відкриттям командної оболонки у контейнері за допомогою"
 
-#: ../../setup_application/database_settings.rst:172
+#: ../../setup_application/database_settings.rst:175
 msgid "and then set the variables required as needed, eg:"
 msgstr "а потім встановити потрібні значення змінних. Приклад:"
 
-#: ../../setup_application/database_settings.rst:183
+#: ../../setup_application/database_settings.rst:186
 msgid ""
 "Restart the container and check to see if the variables have been set using"
 msgstr ""
 "Перезапустіть контейнер і перевірте, чи встановлено потрібні значення, за "
 "допомогою"
 
-#: ../../setup_application/database_settings.rst:189
+#: ../../setup_application/database_settings.rst:192
 msgid ""
 "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
 "and then under the **Database** section, select MariaDB Server from the drop "
@@ -494,11 +528,11 @@ msgstr ""
 "Налаштувати digiKam...` і у розділі «База даних» виберіть сервер MariaDB у "
 "спадному списку."
 
-#: ../../setup_application/database_settings.rst:195
+#: ../../setup_application/database_settings.rst:198
 msgid "The digiKam Remote MariaDB Configuration Page"
 msgstr "Сторінка налаштувань віддаленого сервера MariaDB у digiKam"
 
-#: ../../setup_application/database_settings.rst:197
+#: ../../setup_application/database_settings.rst:200
 msgid ""
 "Enter the IP address of your MariaDB server in the **Host Name** field and "
 "specify the correct port in the **Host Port** field (the default port is "
@@ -507,7 +541,7 @@ msgstr ""
 "Введіть IP-адресу вашого сервера MariaDB до поля **Назва вузла** і вкажіть "
 "правильний номер порту у полі **Порт вузла** (типовим номером порту є 3306)."
 
-#: ../../setup_application/database_settings.rst:199
+#: ../../setup_application/database_settings.rst:202
 msgid ""
 "Set the **Core Db Name** field to the name of the first database that is "
 "used to store photo metadata."
@@ -515,7 +549,7 @@ msgstr ""
 "У полі **Назва основної бази даних** вкажіть назву першої бази даних, де "
 "зберігатимуться метадані фотографій."
 
-#: ../../setup_application/database_settings.rst:201
+#: ../../setup_application/database_settings.rst:204
 msgid ""
 "Set the **Thumbs Db Name** field to the name of the second database that is "
 "used to store the wavelet-compressed thumbnails. The path to store the "
@@ -535,7 +569,7 @@ msgstr ""
 "диска на віддалених, і навпаки) призведе до повного повторного сканування "
 "збірки."
 
-#: ../../setup_application/database_settings.rst:203
+#: ../../setup_application/database_settings.rst:206
 msgid ""
 "Set the **Similarity Db Name** field to the name of the third database that "
 "is used to store the similarity finger-prints produced by the fuzzy search "
@@ -545,7 +579,7 @@ msgstr ""
 "яка використовуватиметься для зберігання відбитків подібності, створених "
 "рушієм нечіткого пошуку."
 
-#: ../../setup_application/database_settings.rst:205
+#: ../../setup_application/database_settings.rst:208
 msgid ""
 "Set the **Face Db Name** field to the name of the last database that is used "
 "to store the face histograms for facial recognition."
@@ -553,7 +587,7 @@ msgstr ""
 "У полі **Назва бази даних облич** вкажіть назву останньої бази даних, де "
 "зберігатимуться гістограми облич для розпізнавання облич."
 
-#: ../../setup_application/database_settings.rst:207
+#: ../../setup_application/database_settings.rst:210
 msgid ""
 "To safely connect to the remote server, enter your MariaDB identification "
 "using the **User** and **Password** fields."
@@ -562,7 +596,7 @@ msgstr ""
 "параметри розпізнавання MariaDB за допомогою полів **Користувач** і "
 "**Пароль**."
 
-#: ../../setup_application/database_settings.rst:209
+#: ../../setup_application/database_settings.rst:212
 msgid ""
 "To check whether the database connection works properly, press the **Check "
 "Connection** button. If everything works as it’s supposed to, switch to the "
@@ -577,7 +611,7 @@ msgstr ""
 "**Гаразд** і зачекайте, доки digiKam заповнить бази даних даними фотографій. "
 "Заповнення може бути доволі тривалим, якщо у вас багато фотографій."
 
-#: ../../setup_application/database_settings.rst:211
+#: ../../setup_application/database_settings.rst:214
 msgid ""
 "There are some tips and recommendation to obtain the best results with a "
 "remote MariaDB database server."
@@ -585,7 +619,7 @@ msgstr ""
 "Забезпечити найкращі результати у використанні віддаленого сервера баз даних "
 "MariaDB допоможуть наші підказки і рекомендації."
 
-#: ../../setup_application/database_settings.rst:213
+#: ../../setup_application/database_settings.rst:216
 msgid ""
 "With a slow network, digiKam hangs a lot of the time, especially when the "
 "album contains many items **(>1,000)**. This issue depends on network "
@@ -598,7 +632,7 @@ msgstr ""
 "користуватися Wifi, можуть виникнути проблеми. Перехід на Ethernet усуває ці "
 "проблеми."
 
-#: ../../setup_application/database_settings.rst:215
+#: ../../setup_application/database_settings.rst:218
 msgid ""
 "Storing the thumbnail database on your local drive increases speed "
 "significantly, especially with large collections."
@@ -606,7 +640,7 @@ msgstr ""
 "Зберігання бази даних мініатюр на вашому локальному диску значно збільшує "
 "швидкість обробки, особливо у великих збірках."
 
-#: ../../setup_application/database_settings.rst:217
+#: ../../setup_application/database_settings.rst:220
 msgid ""
 "Also, if you have an enormous collection, you should start the MariaDB "
 "server with `mariadb --max_allowed_packet = 128M`. If you’re well acquainted "
@@ -619,7 +653,7 @@ msgstr ""
 "параметри роботи сервера за допомогою файла :file:`my.ini` або :file:`~/.my."
 "cnf`.)"
 
-#: ../../setup_application/database_settings.rst:221
+#: ../../setup_application/database_settings.rst:224
 msgid ""
 "The locale used in the MariaDB server must be the same as the locale from "
 "the computer used to run digiKam to prevent problems with the common values "
@@ -629,7 +663,7 @@ msgstr ""
 "де запущено digiKam, щоб запобігти проблемі зі збереженням подвійних значень "
 "у таблицях бази даних."
 
-#: ../../setup_application/database_settings.rst:225
+#: ../../setup_application/database_settings.rst:228
 msgid ""
 "When you run a connection test with the **Check Connection** button, if you "
 "receive a TLS/SSL relevant error message as **SSL is required, but the "
@@ -647,7 +681,7 @@ msgstr ""
 "MariaDB намагається встановити SSL-з'єднання, а цей параметр вимикає таку "
 "спробу."
 
-#: ../../setup_application/database_settings.rst:231
+#: ../../setup_application/database_settings.rst:234
 msgid ""
 "Alternatively, on the server side, you can set the `use_ssl=false` option in "
 "the :file:`my.ini` or :file:`~/.my.cnf` configuration files."
@@ -655,11 +689,11 @@ msgstr ""
 "Крім того, на боці сервера ви можете встановити параметр `use_ssl=false` у "
 "файлі налаштувань :file:`my.ini` або :file:`~/.my.cnf`."
 
-#: ../../setup_application/database_settings.rst:237
+#: ../../setup_application/database_settings.rst:240
 msgid "The PostgreSQL Database"
 msgstr "База даних PostgreSQL"
 
-#: ../../setup_application/database_settings.rst:241
+#: ../../setup_application/database_settings.rst:244
 msgid ""
 "Starting with **digiKam 9.3.0**, digiKam also supports `PostgreSQL <https://"
 "en.wikipedia.org/wiki/PostgreSQL>`_ (version **13 or newer**) as a client-"
@@ -674,7 +708,7 @@ msgstr ""
 "а також для випадків, коли кілька екземплярів digiKam використовують один "
 "спільний сервер баз даних."
 
-#: ../../setup_application/database_settings.rst:243
+#: ../../setup_application/database_settings.rst:246
 msgid ""
 "Unlike MariaDB, digiKam supports PostgreSQL as an external server only: "
 "there is no \"internal\" bundled PostgreSQL server mode. The server must be "
@@ -687,7 +721,7 @@ msgstr ""
 "можливе з'єднання за допомогою локального сокета Unix або з'єднання TCP з "
 "localhost)."
 
-#: ../../setup_application/database_settings.rst:245
+#: ../../setup_application/database_settings.rst:248
 msgid ""
 "digiKam stores its four logical databases (Core, Thumbs, Similarity, Face) "
 "on the server. They can be four separate physical databases, or one shared "
@@ -698,9 +732,9 @@ msgstr ""
 "Face) на сервері. Це можуть бути або чотири окремі фізичні бази даних, або "
 "одна спільна база даних, у якій для кожної логічної бази даних передбачено "
 "окрему схему PostgreSQL. digiKam автоматично створює пропущені схеми під час "
-"встановлення з'єднання, тому їх попереднє створення не є обов’язковим."
+"встановлення з'єднання, тому їх попереднє створення не є обов'язковим."
 
-#: ../../setup_application/database_settings.rst:247
+#: ../../setup_application/database_settings.rst:250
 msgid ""
 "The PostgreSQL role used by digiKam needs the **CREATE** privilege on the "
 "database, plus normal read/write rights: digiKam uses this privilege to "
@@ -711,12 +745,12 @@ msgstr ""
 "Роль PostgreSQL, яку використовує digiKam, повинна мати права доступу "
 "**CREATE** до бази даних, а також стандартні права на читання та запис: "
 "digiKam використовує ці права доступу для створення схем і розширення "
-"``citext`` під час встановлення з’єднання. На серверах із версією "
+"``citext`` під час встановлення з'єднання. На серверах із версією "
 "PostgreSQL, старішою за 13-ту, ``citext`` не вважається довіреним "
 "розширенням, тому адміністратор бази даних має одноразово виконати команду "
 "``CREATE EXTENSION citext;``."
 
-#: ../../setup_application/database_settings.rst:249
+#: ../../setup_application/database_settings.rst:252
 msgid ""
 "Follow the instructions below if you do not have a dedicated role and "
 "database set up yet. Run the commands on the PostgreSQL server as an "
@@ -726,7 +760,7 @@ msgstr ""
 "наведених нижче настанов. Виконайте ці команди на сервері PostgreSQL від "
 "імені адміністратора, попередньо замінивши значення у кутових дужках:"
 
-#: ../../setup_application/database_settings.rst:256
+#: ../../setup_application/database_settings.rst:259
 msgid ""
 "If you prefer one physical database per logical storage, repeat the ``CREATE "
 "DATABASE`` step for the thumbnails, similarity, and face databases. "
@@ -738,7 +772,7 @@ msgstr ""
 "мініатюр, подібності та облич. В іншому разі достатньо однієї бази даних: "
 "digiKam зберігає кожну логічну базу даних у власній схемі."
 
-#: ../../setup_application/database_settings.rst:258
+#: ../../setup_application/database_settings.rst:261
 msgid ""
 "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
 "and then under the **Database** section, select PostgreSQL Server from the "
@@ -748,7 +782,7 @@ msgstr ""
 "Налаштувати digiKam...` і у розділі «База даних» виберіть сервер PostgreSQL "
 "у спадному списку."
 
-#: ../../setup_application/database_settings.rst:260
+#: ../../setup_application/database_settings.rst:263
 msgid ""
 "Enter the host name of your PostgreSQL server in the **Host Name** field and "
 "specify the correct port in the **Host Port** field (the default port is "
@@ -758,7 +792,7 @@ msgstr ""
 "вкажіть правильний номер порту у полі **Порт вузла** (типовим номером порту "
 "є 5432)."
 
-#: ../../setup_application/database_settings.rst:262
+#: ../../setup_application/database_settings.rst:265
 msgid ""
 "Set the database and schema names for the four logical databases in the "
 "expert settings. By default all four share one database named *digikam*, "
@@ -770,7 +804,7 @@ msgstr ""
 "під назвою *digikam* зі схемами *digikam_core*, *digikam_thumbs*, "
 "*digikam_face* та *digikam_similarity*."
 
-#: ../../setup_application/database_settings.rst:264
+#: ../../setup_application/database_settings.rst:267
 msgid ""
 "To check whether the database connection works properly, press the **Check "
 "Connection** button."
@@ -778,7 +812,7 @@ msgstr ""
 "Щоб перевірити, чи належним чином працює з'єднання з базою даних, натисніть "
 "кнопку **Перевірити з'єднання**."
 
-#: ../../setup_application/database_settings.rst:266
+#: ../../setup_application/database_settings.rst:269
 msgid ""
 "To migrate an existing collection from SQLite or MariaDB to PostgreSQL, use "
 "the :ref:`Database Migration <database_migration>` tool: it copies the core, "
@@ -791,11 +825,11 @@ msgstr ""
 "та схожість на сервер PostgreSQL, зокрема і дані, які було використано для "
 "навчання розпізнаванню облич."
 
-#: ../../setup_application/database_settings.rst:269
+#: ../../setup_application/database_settings.rst:272
 msgid "Database Type Criteria"
 msgstr "Параметри бази даних"
 
-#: ../../setup_application/database_settings.rst:271
+#: ../../setup_application/database_settings.rst:274
 msgid ""
 "See the summary below to choose the right database type depending on your "
 "use case."
@@ -803,167 +837,167 @@ msgstr ""
 "Нижче наведено короткі рекомендації щодо правильного типу бази даних, "
 "залежно від умов користування."
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Storage"
 msgstr "Сховище даних"
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Type"
 msgstr "Тип"
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Items"
 msgstr "Записи"
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Remarks"
 msgstr "Помітки"
 
-#: ../../setup_application/database_settings.rst:276
-#: ../../setup_application/database_settings.rst:277
-#: ../../setup_application/database_settings.rst:291
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:294
 msgid "HDD"
 msgstr "HDD"
 
-#: ../../setup_application/database_settings.rst:276
-#: ../../setup_application/database_settings.rst:278
-#: ../../setup_application/database_settings.rst:280
-#: ../../setup_application/database_settings.rst:282
-#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:287
 msgid "SQLite"
 msgstr "SQLite"
 
-#: ../../setup_application/database_settings.rst:276
-#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:285
 msgid "< 500K"
 msgstr "< 500 тисяч"
 
-#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:279
 msgid "**Warning: WAL is mandatory.**"
 msgstr "**Попередження: WAL є обов'язковим.**"
 
-#: ../../setup_application/database_settings.rst:277
-#: ../../setup_application/database_settings.rst:279
-#: ../../setup_application/database_settings.rst:281
-#: ../../setup_application/database_settings.rst:283
-#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:288
 msgid "MariaDB-Internal"
 msgstr "Вбудований MariaDB"
 
-#: ../../setup_application/database_settings.rst:277
-#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:286
 msgid "> 500K"
 msgstr "> 500 тисяч"
 
-#: ../../setup_application/database_settings.rst:278
-#: ../../setup_application/database_settings.rst:279
-#: ../../setup_application/database_settings.rst:294
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:297
 msgid "SSD"
 msgstr "SSD"
 
-#: ../../setup_application/database_settings.rst:278
-#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
 msgid "WAL is optional."
 msgstr "WAL є необов'язковим."
 
-#: ../../setup_application/database_settings.rst:280
-#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:284
 msgid "NVME"
 msgstr "NVME"
 
-#: ../../setup_application/database_settings.rst:282
-#: ../../setup_application/database_settings.rst:283
-#: ../../setup_application/database_settings.rst:300
+#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:303
 msgid "Removable"
 msgstr "Портативне"
 
-#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:285
 msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
 msgstr "**Попередження: обов'язково WAL. Мінімум USB 3.1 з диском NVMe.**"
 
-#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:286
 msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
 msgstr "**Попередження: мінімум USB 3.1 з диском NVMe.**"
 
-#: ../../setup_application/database_settings.rst:284
-#: ../../setup_application/database_settings.rst:285
-#: ../../setup_application/database_settings.rst:303
+#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:288
+#: ../../setup_application/database_settings.rst:306
 msgid "Network FS"
 msgstr "Мережева ФС"
 
-#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:287
 msgid "**Prohibited: SQLite databases must be stored on local file system.**"
 msgstr ""
 "**Заборонено: бази даних SQLite мають зберігатися у локальній файловій "
 "системі.**"
 
-#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:288
 msgid "**Prohibited: MariaDB databases must be stored on local file system.**"
 msgstr ""
 "**Заборонено: бази даних MariaDB мають зберігатися у локальній файловій "
 "системі.**"
 
-#: ../../setup_application/database_settings.rst:286
-#: ../../setup_application/database_settings.rst:287
-#: ../../setup_application/database_settings.rst:306
+#: ../../setup_application/database_settings.rst:289
+#: ../../setup_application/database_settings.rst:290
+#: ../../setup_application/database_settings.rst:309
 msgid "Remote"
 msgstr "Віддалене"
 
-#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:289
 msgid "MariaDB-Server"
 msgstr "Сервер MariaDB"
 
-#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:289
 msgid "Gigabit Ethernet or higher is recommended."
 msgstr "Рекомендовано користуватися гігабітним Ethernet або ширшим каналом."
 
-#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:290
 msgid "PostgreSQL-Server"
 msgstr "PostgreSQL-Server"
 
-#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:290
 msgid "Gigabit Ethernet or higher is recommended. PostgreSQL 13+ required."
 msgstr ""
 "Рекомендовано користуватися гігабітним Ethernet або ширшим каналом. Потрібен "
 "пакунок PostgreSQL 13+."
 
-#: ../../setup_application/database_settings.rst:293
+#: ../../setup_application/database_settings.rst:296
 msgid "Hard Disk Drive."
 msgstr "Жорсткий диск."
 
-#: ../../setup_application/database_settings.rst:296
+#: ../../setup_application/database_settings.rst:299
 msgid "Solid State Drive."
 msgstr "Твердотільний накопичувач для зберігання даних."
 
-#: ../../setup_application/database_settings.rst:297
+#: ../../setup_application/database_settings.rst:300
 msgid "NVMe"
 msgstr "NVMe"
 
-#: ../../setup_application/database_settings.rst:299
+#: ../../setup_application/database_settings.rst:302
 msgid "Non-Volatile Memory."
 msgstr "Енергонезалежна пам'ять."
 
-#: ../../setup_application/database_settings.rst:302
+#: ../../setup_application/database_settings.rst:305
 msgid "External USB HDD/SSD/NVMe drive."
 msgstr "Зовнішній HDD/SSD/NVMe з інтерфейсом USB."
 
-#: ../../setup_application/database_settings.rst:305
+#: ../../setup_application/database_settings.rst:308
 msgid "Network File System mounted locally."
 msgstr "Мережева файлова система, яку змонтовано локально."
 
-#: ../../setup_application/database_settings.rst:308
+#: ../../setup_application/database_settings.rst:311
 msgid "Network server as NAS (Network Attached Storage)."
 msgstr "Сервер мережі, як NAS (Network Attached Storage)."
 
-#: ../../setup_application/database_settings.rst:309
+#: ../../setup_application/database_settings.rst:312
 msgid "WAL"
 msgstr "WAL"
 
-#: ../../setup_application/database_settings.rst:311
+#: ../../setup_application/database_settings.rst:314
 msgid "Write-Ahead Lock (SQLite database only)."
 msgstr "Write-Ahead Lock («блокування до запису», лише база даних SQLite)."
 
-#: ../../setup_application/database_settings.rst:315
+#: ../../setup_application/database_settings.rst:318
 msgid ""
 "Refer the :ref:`Digital Asset Management <storage_deterioration>` chapter "
 "for more details about media and data protection."
@@ -971,7 +1005,7 @@ msgstr ""
 "Докладніші відомості щодо носіїв даних та захисту даних можна знайти у :ref:"
 "`розділі щодо керування цифровою власністю <storage_deterioration>`."
 
-#: ../../setup_application/database_settings.rst:317
+#: ../../setup_application/database_settings.rst:320
 msgid ""
 "Also refer to the :ref:`Collection Settings <collections_settings>` chapter "
 "for more details about how to configure your collections depending on your "
@@ -981,7 +1015,7 @@ msgstr ""
 "дізнатися більше про спосіб налаштовування ваших збірок, залежно від правил "
 "зберігання даних."
 
-#: ../../setup_application/database_settings.rst:321
+#: ../../setup_application/database_settings.rst:324
 msgid ""
 "If you share the same **Removable** media for host databases and/or "
 "collections between different computers, you must have the same kind of "
@@ -996,7 +1030,7 @@ msgstr ""
 "тією самою версією digiKam усюди, щоб запобігти конфліктам у схемах баз "
 "даних."
 
-#: ../../setup_application/database_settings.rst:323
+#: ../../setup_application/database_settings.rst:326
 msgid ""
 "If you use a common **Remote** server to host *databases and collections*, "
 "you must use the same digiKam version everywhere to prevent conflicts with "
@@ -1008,7 +1042,7 @@ msgstr ""
 "запобігти конфліктам у схемах баз даних. Не можна використовувати одночасно "
 "різні комп'ютери з digiKam для роботи із базою даних та зі збірками."
 
-#: ../../setup_application/database_settings.rst:325
+#: ../../setup_application/database_settings.rst:328
 msgid ""
 "If you use a common **Remote** server to host collections, with the "
 "databases stored on individual computers, then different versions of digiKam "
@@ -1024,11 +1058,11 @@ msgstr ""
 "налаштувань метаданих**, слід подбати про усування можливих конфліктів, "
 "пов'язаних із одночасним доступом до одного файла з різних комп'ютерів."
 
-#: ../../setup_application/database_settings.rst:330
+#: ../../setup_application/database_settings.rst:333
 msgid "Database Migration"
 msgstr "Перенесення бази даних"
 
-#: ../../setup_application/database_settings.rst:332
+#: ../../setup_application/database_settings.rst:335
 msgid ""
 "digiKam comes up with an exclusive tool named **Database Migration**, that "
 "allows users to migrate their data. For example, the migration tool can help "
@@ -1042,7 +1076,7 @@ msgstr ""
 "MariaDB, і навпаки. Починаючи з digiKam 9.3.0, інструмент може також "
 "переносити дані до PostgreSQL і з неї."
 
-#: ../../setup_application/database_settings.rst:334
+#: ../../setup_application/database_settings.rst:337
 msgid ""
 "To migrate to another database, go to :menuselection:`Settings --> Database "
 "Migration...`. A dialog box appears:"
@@ -1051,11 +1085,11 @@ msgstr ""
 "меню :menuselection:`Параметри --> Перенесення бази даних`. У відповідь буде "
 "відкрито таке діалогове вікно:"
 
-#: ../../setup_application/database_settings.rst:340
+#: ../../setup_application/database_settings.rst:343
 msgid "The digiKam Database Migration Tool"
 msgstr "Засіб перенесення бази даних у digiKam"
 
-#: ../../setup_application/database_settings.rst:342
+#: ../../setup_application/database_settings.rst:345
 msgid ""
 "Now choose the appropriate database types you want to convert to. Finally, "
 "click on **Migrate** button to convert the database from SQLite to MariaDB "
@@ -1067,7 +1101,7 @@ msgstr ""
 "формату SQLite на формат MariaDB (або навпаки). Тривалість дії залежить від "
 "розміру бази даних."
 
-#: ../../setup_application/database_settings.rst:346
+#: ../../setup_application/database_settings.rst:349
 msgid ""
 "Only the digiKam **Core** database will be migrated by this conversion "
 "process. All of the other databases needs to be rebuilt using post-"
@@ -1083,11 +1117,11 @@ msgstr ""
 "даних **облич** слід позначити пункт **Вилучити і повторно створити всі "
 "тренувальні дані**."
 
-#: ../../setup_application/database_settings.rst:351
+#: ../../setup_application/database_settings.rst:354
 msgid "Database Backup Recommendation"
 msgstr "Рекомендації щодо резервного копіювання баз даних"
 
-#: ../../setup_application/database_settings.rst:353
+#: ../../setup_application/database_settings.rst:356
 msgid ""
 "For security reasons, planning a database backup using crontab over the "
 "network can help against device failures. A NAS or an external drive can "
@@ -1098,7 +1132,7 @@ msgstr ""
 "пристрою. Для резервного копіювання можна також скористатися NAS або "
 "зовнішніми диском."
 
-#: ../../setup_application/database_settings.rst:355
+#: ../../setup_application/database_settings.rst:358
 msgid ""
 "Each database can be renamed with a different, unique name. This allows "
 "users to backup only what is needed. For instance, renaming **Core** "
@@ -1114,7 +1148,7 @@ msgstr ""
 "можна створити на основі початкових зображень, тому їхня втрата не є "
 "критичною."
 
-#: ../../setup_application/database_settings.rst:357
+#: ../../setup_application/database_settings.rst:360
 msgid ""
 "The chapter about digiKam :ref:`Maintenance Tools <maintenance_tools>` will "
 "explain how to maintain the database contents and how to synchronize the "
@@ -1124,11 +1158,11 @@ msgstr ""
 "пояснення щодо обслуговування вмісту баз даних і синхронізування даних "
 "збірок із базами даних і навпаки."
 
-#: ../../setup_application/database_settings.rst:362
+#: ../../setup_application/database_settings.rst:365
 msgid "Database Statistics"
 msgstr "Статистика бази даних"
 
-#: ../../setup_application/database_settings.rst:364
+#: ../../setup_application/database_settings.rst:367
 msgid ""
 "digiKam provides a unique tool to show the statistics from your collections. "
 "It includes count of images, videos (including individual count by image "
@@ -1143,7 +1177,7 @@ msgstr ""
 "та **розташування файла бази даних** (місця, де зберігаються дані вашої "
 "збірки)."
 
-#: ../../setup_application/database_settings.rst:366
+#: ../../setup_application/database_settings.rst:369
 msgid ""
 "You can view your statistics by going to :menuselection:`Help --> Database "
 "Statistics...`. A dialog box like this will appear:"
@@ -1152,7 +1186,7 @@ msgstr ""
 "пункту меню :menuselection:`Довідка --> Статистика бази даних...`. У "
 "відповідь буде показано приблизно таке діалогове вікно:"
 
-#: ../../setup_application/database_settings.rst:373
+#: ../../setup_application/database_settings.rst:376
 msgid "The digiKam Database Statistics Dialog"
 msgstr "Вікно статистики щодо бази даних у digiKam"
 
