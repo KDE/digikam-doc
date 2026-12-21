@@ -135,19 +135,22 @@ The MariaDB Remote Server
 
 Obviously, access to a MariaDB server is required to use digiKam with a remote MariaDB. You can install MariaDB easily using `this link <https://www.cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-ubuntu-20-04>`_.
 
-Follow the instructions below, if you don’t have a dedicated user account and a digiKam database already set up. Run the commands in MariaDB server, after replacing *password* with the correct one.
+Follow the instructions below, if you don’t have a dedicated user account and a digiKam database already set up. Run the commands in the MariaDB server prompt, after replacing *password* with a strong one of your choice. The account only needs full privileges inside the digiKam databases, where digiKam creates and updates its tables, indexes, and triggers. No privileges on other databases and no global server privileges are required.
 
 .. note::
 
-    You can select any database name. (Here it is, *digikam*). Just remember to fill in the database name correctly in Core, Thumbs, Similarity, and Face database names from the dialog box shown below.
+    You can select any database name. (Here it is, *digikam*). Just remember to fill in the database name correctly in Core, Thumbs, Similarity, and Face database names from the dialog box shown below. If you use separate database names for the thumbnails, face recognition, or similarity data, repeat the ``CREATE DATABASE`` and ``GRANT`` lines for each name.
 
 .. code:: sql
 
-    CREATE USER ''@'%' IDENTIFIED BY 'password';
-    GRANT ALL ON *.* TO ''@'%' IDENTIFIED BY 'password';
+    CREATE USER 'digikam'@'localhost' IDENTIFIED BY 'password';
     CREATE DATABASE digikam;
-    GRANT ALL PRIVILEGES ON digikam.* TO ''@'%';
+    GRANT ALL PRIVILEGES ON digikam.* TO 'digikam'@'localhost';
     FLUSH PRIVILEGES;
+
+.. note::
+
+    The host part of the account (here ``localhost``) must match the computer where digiKam runs, as seen by the server. If digiKam connects from another computer on your local network, replace it with that computer's host name or IP address, or with a restricted network pattern such as ``'192.168.1.%'``. Do not use ``'%'``, which would allow connections from anywhere.
 
 .. note::
 
