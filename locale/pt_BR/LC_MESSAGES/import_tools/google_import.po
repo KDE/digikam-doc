@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Digikam Manual 8.7.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-20 02:35+0000\n"
-"PO-Revision-Date: 2026-12-02 07:49-0300\n"
+"PO-Revision-Date: 2026-12-20 07:37-0300\n"
 "Last-Translator: Marcus Gama <marcus.gama@kde.org>\n"
 "Language-Team: Brazilian Portuguese <kde-i18n-pt_BR@kde.org>\n"
 "Language: pt_BR\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.3\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #: ../../import_tools/google_import.rst:-1
 msgid "digiKam Import from Google Web-Service"
@@ -78,7 +78,7 @@ msgstr ""
 
 #: ../../import_tools/google_import.rst:28
 msgid "Setup your Own Google Credentials"
-msgstr ""
+msgstr "Configurar suas próprias credenciais do Google"
 
 #: ../../import_tools/google_import.rst:30
 msgid ""
@@ -90,30 +90,49 @@ msgid ""
 "account, and are used only by you: as your tools authenticate against your "
 "own Google project, there is nothing left for Google to block."
 msgstr ""
+"A partir do digiKam 9.3.0, as ferramentas do Google não utilizam mais a "
+"chave de API compartilhada do digiKam — a qual foi bloqueada pelo Google "
+"há muito tempo, sem possibilidade de correção da nossa parte (veja o "
+"`relatório de erro <https://bugs.kde.org/show_bug.cgi?id=490397>`_). Em vez "
+"disso, você deve fornecer suas próprias **credenciais de cliente OAuth**. "
+"Essas credenciais podem ser criadas gratuitamente online, usando qualquer "
+"conta do Google, e são de uso exclusivo seu: como as ferramentas realizam "
+"a autenticação por meio do seu próprio projeto no Google, não há mais "
+"nada que o Google possa bloquear."
 
 #: ../../import_tools/google_import.rst:37
 msgid ""
 "Open the tool settings and fill the **Google Services** section with the "
 "**OAuth Client ID** and the **OAuth Client Secret** obtained as follows:"
 msgstr ""
+"Abra as configurações da ferramenta e preencha a seção **Serviços do "
+"Google** com o **ID do cliente OAuth** e o **Segredo do cliente OAuth** "
+"obtidos da seguinte forma:"
 
 #: ../../import_tools/google_import.rst:40
 msgid ""
 "Create a project at the `Google Cloud Console <https://console.cloud.google."
 "com/>`_."
 msgstr ""
+"Crie um projeto no `Google Cloud Console <https://console.cloud.google."
+"com/>`_."
 
 #: ../../import_tools/google_import.rst:41
 msgid ""
 "In **APIs & Services -> Library**, enable the **Google Photos Library API**, "
 "and/or the **Google Drive API**."
 msgstr ""
+"Em **APIs e serviços -> Biblioteca**, ative a **Google Photos Library API** "
+"e/ou a **Google Drive API**."
 
 #: ../../import_tools/google_import.rst:43
 msgid ""
 "In **APIs & Services -> OAuth consent screen**, select the **External** type "
 "and the **Testing** mode, and add your own Google account as a **Test user**."
 msgstr ""
+"Em **APIs e serviços -> Tela de consentimento OAuth**, selecione o tipo "
+"**Externo** e o modo **Teste**, e adicione sua própria conta do Google como "
+"**Usuário de teste**."
 
 #: ../../import_tools/google_import.rst:45
 msgid ""
@@ -121,6 +140,10 @@ msgid ""
 "**Desktop application** type. No redirect URI registration is required: "
 "digiKam uses the local loopback address automatically."
 msgstr ""
+"Em **APIs e serviços -> Credenciais**, crie um ID de cliente OAuth do tipo "
+"**Aplicativo para desktop**. Não é necessário registrar um URI de "
+"redirecionamento: o digiKam utiliza automaticamente o endereço de loopback "
+"local."
 
 #: ../../import_tools/google_import.rst:48
 msgid ""
@@ -128,6 +151,9 @@ msgid ""
 "Services** section of the tool settings, and log-in again with the **Change "
 "Account** button."
 msgstr ""
+"Copie o **ID do cliente** e o **Segredo do cliente** para a seção **Serviços "
+"do Google** nas configurações da ferramenta e faça login novamente usando o "
+"botão **Alterar conta**."
 
 #: ../../import_tools/google_import.rst:53
 msgid ""
@@ -135,19 +161,24 @@ msgid ""
 "while your project stays in the free **Testing** mode: use **Advanced -> "
 "Continue**. It does not affect the tool features."
 msgstr ""
+"Ao fazer login, o Google exibe um aviso de **\"app não verificado\"**. Isso "
+"é esperado enquanto o seu projeto permanecer no modo gratuito de "
+"**Teste**; utilize a opção **Avançado -> Continuar**. Isso não afeta as "
+"funcionalidades da ferramenta."
 
 #: ../../import_tools/google_import.rst:59
 msgid ""
 "The credentials are stored locally on your computer, and are shared by the "
 "Google Photos and the Google Drive tools."
 msgstr ""
+"As credenciais são armazenadas localmente no seu computador e são "
+"compartilhadas pelas ferramentas Google Fotos e Google Drive."
 
 #: ../../import_tools/google_import.rst:63
 msgid "Login to your Account"
 msgstr "Login na sua conta"
 
 #: ../../import_tools/google_import.rst:65
-#, fuzzy
 #| msgid ""
 #| "When accessing the tool for the first time you are taken through the "
 #| "process of obtaining a token which is used for authentication purposes. "
@@ -160,10 +191,12 @@ msgid ""
 "used for authentication purposes. The following dialog will popup and a "
 "browser window will be launched to help you log in to Google:"
 msgstr ""
-"Ao acessar a ferramenta pela primeira vez, você será conduzido pelo processo "
-"de obtenção de um token, que será usado para fins de autenticação. A "
-"seguinte janela será exibida e uma janela do navegador será aberta para "
-"ajudar você a fazer login no Google:"
+"Antes do primeiro acesso, você deve definir suas próprias credenciais do "
+"Google, conforme descrito na seção anterior. Então, ao acessar a ferramenta "
+"pela primeira vez, você será conduzido pelo processo de obtenção de um "
+"token, que será usado para fins de autenticação. A seguinte janela será "
+"exibida e uma janela do navegador será aberta para ajudar você a fazer "
+"login no Google:"
 
 #: ../../import_tools/google_import.rst:71
 msgid "The Google Dialog to Select Account"
