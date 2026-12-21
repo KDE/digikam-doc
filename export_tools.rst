@@ -1,6 +1,6 @@
 .. meta::
    :description: Export Items From Your Collections To External Media
-   :keywords: digiKam, documentation, user manual, photo management, open source, free, help, learn, export, facebook, flickr, google, mediawiki, inaturalist, twitter, pinterest, dropbox, box, onedrive, immich, computer, remote, local, rajce
+   :keywords: digiKam, documentation, user manual, photo management, open source, free, help, learn, export, facebook, flickr, google, mediawiki, inaturalist, twitter, pinterest, dropbox, box, onedrive, immich, computer, remote, local, rajce, vkontakte
 
 .. metadata-placeholder
 
@@ -29,6 +29,7 @@ This section explains how to use the digiKam export tools.
    export_tools/media_wiki.rst
    export_tools/inaturalist_export.rst
    export_tools/twitter_export.rst
+   export_tools/vkontakte_export.rst
    export_tools/imgur_export.rst
    export_tools/pinterest_export.rst
    export_tools/dropbox_export.rst
