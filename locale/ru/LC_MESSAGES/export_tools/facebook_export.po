@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_export_tools___facebook_export\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-21 02:29+0000\n"
-"PO-Revision-Date: 2026-12-21 07:54+0200\n"
+"POT-Creation-Date: 2026-12-23 02:53+0000\n"
+"PO-Revision-Date: 2026-12-23 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -80,11 +80,15 @@ msgstr ""
 "метаданные, например координаты GPS. Инструмент подходит только для показа "
 "изображений в Интернете, но не для резервного копирования."
 
-#: ../../export_tools/facebook_export.rst:32
+#: ../../export_tools/facebook_export.rst:35
+msgid "The Facebook Export Tool Dialog"
+msgstr "Диалоговое окно инструмента экспорта в Facebook"
+
+#: ../../export_tools/facebook_export.rst:38
 msgid "Setup your Own Facebook Application Credentials"
 msgstr "Настройка учётных данных собственного приложения Facebook"
 
-#: ../../export_tools/facebook_export.rst:34
+#: ../../export_tools/facebook_export.rst:40
 msgid ""
 "Since digiKam 9.3.0, the Facebook tool no longer uses the shared digiKam "
 "application, which has been blocked by Facebook for a long time without any "
@@ -103,7 +107,7 @@ msgstr ""
 "инструмент проходит аутентификацию через ваше собственное приложение, "
 "поэтому Facebook нечего блокировать."
 
-#: ../../export_tools/facebook_export.rst:36
+#: ../../export_tools/facebook_export.rst:42
 msgid ""
 "Open the tool settings and fill the **Facebook** section with the **App ID** "
 "and the **App Secret** obtained as follows:"
@@ -112,7 +116,7 @@ msgstr ""
 "**Идентификатор приложения** и **Секрет приложения**, получив их следующим "
 "образом:"
 
-#: ../../export_tools/facebook_export.rst:38
+#: ../../export_tools/facebook_export.rst:44
 msgid ""
 "Create an application at the `Facebook developers portal <https://developers."
 "facebook.com/apps>`_ (use the **None** or the **Business** application type, "
@@ -122,7 +126,7 @@ msgstr ""
 "facebook.com/apps>`_ (тип приложения **None** или **Business**, "
 "дополнительные продукты не требуются)."
 
-#: ../../export_tools/facebook_export.rst:40
+#: ../../export_tools/facebook_export.rst:46
 msgid ""
 "Add the **Facebook Login** product to this application. In its **Settings** "
 "section, add ``http://localhost:8000/`` to the **Valid OAuth Redirect URIs**."
@@ -131,7 +135,7 @@ msgstr ""
 "**Settings** добавьте ``http://localhost:8000/`` в список **Valid OAuth "
 "Redirect URIs**."
 
-#: ../../export_tools/facebook_export.rst:42
+#: ../../export_tools/facebook_export.rst:48
 msgid ""
 "In **Settings -> Basic**, copy the **App ID** and the **App Secret** into "
 "the **Facebook** section of the tool settings, and log-in again."
@@ -139,7 +143,7 @@ msgstr ""
 "В разделе **Settings -> Basic** скопируйте значения **App ID** и **App "
 "Secret** в раздел **Facebook** параметров инструмента и войдите снова."
 
-#: ../../export_tools/facebook_export.rst:47
+#: ../../export_tools/facebook_export.rst:53
 msgid ""
 "While your application stays in the **Development** mode, the login only "
 "works with the Facebook accounts registered as application roles "
@@ -152,7 +156,7 @@ msgstr ""
 "экспорта фотографий в собственную учётную запись: проверка приложения в "
 "Facebook (App Review) не требуется."
 
-#: ../../export_tools/facebook_export.rst:51
+#: ../../export_tools/facebook_export.rst:57
 msgid ""
 "The credentials are stored locally on your computer, and are shared with all "
 "your digiKam installations using the same configuration."
@@ -160,11 +164,11 @@ msgstr ""
 "Учётные данные хранятся локально на компьютере и доступны всем установленным "
 "копиям digiKam, использующим ту же конфигурацию."
 
-#: ../../export_tools/facebook_export.rst:54
+#: ../../export_tools/facebook_export.rst:60
 msgid "Login to your Account"
 msgstr "Вход в учётную запись"
 
-#: ../../export_tools/facebook_export.rst:56
+#: ../../export_tools/facebook_export.rst:62
 msgid ""
 "Before the first login, you must set your own Facebook application "
 "credentials as described in the previous section. When you access the tool "
@@ -179,7 +183,7 @@ msgstr ""
 "Инструмент ожидает результат входа на локальном петлевом сетевом адресе "
 "компьютера; после завершения входа страницу браузера можно закрыть."
 
-#: ../../export_tools/facebook_export.rst:58
+#: ../../export_tools/facebook_export.rst:64
 msgid ""
 "After a successful login, the tool displays your Facebook account name at "
 "the top of the dialog and the list of your online albums. The **Change "
@@ -190,7 +194,7 @@ msgstr ""
 "записи Facebook и список альбомов на сайте. Кнопка **Сменить учётную "
 "запись** позволяет отключиться и войти с другой учётной записью Facebook."
 
-#: ../../export_tools/facebook_export.rst:62
+#: ../../export_tools/facebook_export.rst:68
 msgid ""
 "Facebook does not provide renewable tokens for this kind of application: the "
 "login is valid for about 60 days. After this delay, the tool asks you to log "
@@ -200,11 +204,11 @@ msgstr ""
 "действителен около 60 дней. По истечении этого срока инструмент снова "
 "попросит войти в Facebook."
 
-#: ../../export_tools/facebook_export.rst:65
+#: ../../export_tools/facebook_export.rst:71
 msgid "Using the Export Tool"
 msgstr "Использование инструмента экспорта"
 
-#: ../../export_tools/facebook_export.rst:67
+#: ../../export_tools/facebook_export.rst:73
 msgid ""
 "The tool proposes to export the currently selected items from the icon-view. "
 "The **+** Photos button can be used to append more items to the list."
@@ -213,7 +217,7 @@ msgstr ""
 "области значков. Кнопка **+** Фотографии позволяет добавить в список другие "
 "элементы."
 
-#: ../../export_tools/facebook_export.rst:69
+#: ../../export_tools/facebook_export.rst:75
 msgid ""
 "With the **Album** options, you can select the online album to store the "
 "files to upload. You can create a **New Album** with a **Title**, a "
@@ -227,7 +231,7 @@ msgstr ""
 "**Обновить**, чтобы обновить раскрывающийся список, если содержимое "
 "изменилось в веб-интерфейсе Facebook."
 
-#: ../../export_tools/facebook_export.rst:71
+#: ../../export_tools/facebook_export.rst:77
 msgid ""
 "The photo caption sent to Facebook is built from the image **Title** and "
 "**Comment** properties of your collection items."
@@ -235,7 +239,7 @@ msgstr ""
 "Подпись к фотографии, отправляемая в Facebook, составляется из свойств "
 "**Название** и **Описание** элементов коллекции."
 
-#: ../../export_tools/facebook_export.rst:73
+#: ../../export_tools/facebook_export.rst:79
 msgid ""
 "If the **Resize photos before uploading** option is selected, the photos "
 "will be resized before transferring to Facebook. The values will be read "
@@ -249,7 +253,7 @@ msgstr ""
 "настроить максимальную высоту и степень сжатия. Ширина будет рассчитана с "
 "сохранением соотношения сторон."
 
-#: ../../export_tools/facebook_export.rst:75
+#: ../../export_tools/facebook_export.rst:81
 msgid ""
 "Press the **Start Upload** button to transfer the items. You can click on "
 "the **Close** button to abort the uploading of the photos."
@@ -257,7 +261,7 @@ msgstr ""
 "Чтобы передать элементы, нажмите кнопку **Начать передачу**. Чтобы прервать "
 "загрузку фотографий, нажмите кнопку **Закрыть**."
 
-#: ../../export_tools/facebook_export.rst:77
+#: ../../export_tools/facebook_export.rst:83
 msgid ""
 "Finally, you can view the uploaded photos by visiting the Facebook website."
 msgstr ""

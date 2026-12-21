@@ -7,8 +7,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_geolocation_editor___geoeditor_map\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 02:37+0000\n"
-"PO-Revision-Date: 2026-12-19 10:02+0200\n"
+"POT-Creation-Date: 2026-12-23 02:53+0000\n"
+"PO-Revision-Date: 2026-12-23 07:49+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -214,28 +214,78 @@ msgstr "Непосредственно под картой расположен 
 
 #: ../../geolocation_editor/geoeditor_map.rst:89
 msgid ""
-"The **Map Settings** button |map_settings| opens a small menu which allows "
-"you to choose between OpenStreeMap and Off-line Maps, and depending on that "
-"choice to choose the kind of map you want to use. Furthermore, you can "
-"select the projection (**Spherical**, **Mercator**, **Equi-Rectangular**) "
-"and you can display a few additional tools like compass and scale on the map."
+"The **Map Settings** button |map_settings|, the first button at the left of "
+"the row, opens the map configuration menu. The menu is organized in the "
+"following sections: the **map backend**, the **map style** and the "
+"**projection** used to render the globe on the screen (**Spherical**, "
+"**Mercator**, **Equi-Rectangular**), plus a few display options like the "
+"compass and the scale on the map. The selected backend, map style and "
+"projection are remembered for the next sessions."
 msgstr ""
-"Кнопка **Параметры карты** |map_settings| открывает небольшое меню, в "
-"котором можно выбрать между OpenStreetMap и автономными картами, а в "
-"зависимости от этого выбора — тип используемой карты. Кроме того, можно "
-"выбрать проекцию (**Сферическая**, **Меркатора**, **Равнопромежуточная**) и "
-"показать на карте несколько дополнительных элементов, таких как компас и "
-"масштабная линейка."
+"Кнопка **Параметры карты** |map_settings|, первая слева в ряду, открывает "
+"меню настройки карты. Меню состоит из следующих разделов: **модуль карты**, "
+"**стиль карты** и **проекция**, в которой земной шар показывается на экране "
+"(**Сферическая**, **Меркатор**, **Равнопромежуточная**), а также несколько "
+"параметров показа, например компас и масштабная линейка на карте. Выбранные "
+"модуль карты, стиль карты и проекция сохраняются для следующих сеансов."
 
 #: ../../geolocation_editor/geoeditor_map.rst:91
+msgid ""
+"The **map backend** is the engine that renders the map. **Marble Virtual "
+"Globe** is the default: the map is rendered locally on your computer by the "
+"Marble library and works without an internet connection. **Google Maps** "
+"uses the online Google Maps service and requires an internet connection."
+msgstr ""
+"**Модуль карты** отвечает за отрисовку карты. По умолчанию используется "
+"**Виртуальный глобус Marble**: карта отрисовывается на вашем компьютере "
+"библиотекой Marble и работает без подключения к Интернету. **Google Maps** "
+"использует веб-службу Google Maps и требует подключения к Интернету."
+
+#: ../../geolocation_editor/geoeditor_map.rst:93
+msgid ""
+"The **map style**, available with the Marble Virtual Globe backend, is the "
+"kind of map that is drawn: **Atlas map** is a topographic relief map of the "
+"Earth, **Satellite map** is a satellite imagery map, and **OpenStreetMap** "
+"and **OpenStreetMap (Vector)** are street-level maps rendered from the "
+"OpenStreetMap data. Additional themes provided by Marble are listed in the "
+"**Other Marble Themes** sub-menu."
+msgstr ""
+"**Стиль карты**, доступный для модуля «Виртуальный глобус Marble», "
+"определяет вид карты: **Атлас** — топографическая карта рельефа Земли, "
+"**Спутниковая карта** — карта на основе спутниковых снимков, а "
+"**OpenStreetMap** и **OpenStreetMap (Вектор)** — карты с детализацией до "
+"улиц, построенные по данным OpenStreetMap. Дополнительные оформления, "
+"предоставляемые Marble, перечислены в подменю **Другие оформления Marble**."
+
+#: ../../geolocation_editor/geoeditor_map.rst:97
+msgid ""
+"Each map style covers the Earth with its own level of detail and has its own "
+"maximum zoom level. The Atlas map and the Satellite map are global maps "
+"which stop at a regional scale: they cannot be zoomed in to city or street "
+"level. The OpenStreetMap styles provide the highest level of detail and can "
+"be zoomed in until individual streets and buildings are visible. If zooming "
+"in does not show any more detail, the current map style has reached its "
+"maximum level of detail: switch to another style, for example OpenStreetMap, "
+"with the **Map Settings** button |map_settings|."
+msgstr ""
+"Каждый стиль карты охватывает Землю со своей степенью детализации и имеет "
+"собственный максимальный масштаб. «Атлас» и «Спутниковая карта» — глобальные "
+"карты, которые ограничены региональным масштабом: приблизить их до уровня "
+"города или улицы нельзя. Стили OpenStreetMap наиболее подробны: их можно "
+"приближать, пока не станут видны отдельные улицы и здания. Если при "
+"приближении новые подробности не появляются, значит, достигнута максимальная "
+"детализация текущего стиля карты: переключитесь на другой стиль, например "
+"OpenStreetMap, с помощью кнопки **Параметры карты** |map_settings|."
+
+#: ../../geolocation_editor/geoeditor_map.rst:99
 msgid "The **Zoom In** button |zoom_in|."
 msgstr "Кнопка **Увеличить масштаб** |zoom_in|."
 
-#: ../../geolocation_editor/geoeditor_map.rst:93
+#: ../../geolocation_editor/geoeditor_map.rst:101
 msgid "The **Zoom Out** button |zoom_out|."
 msgstr "Кнопка **Уменьшить масштаб** |zoom_out|."
 
-#: ../../geolocation_editor/geoeditor_map.rst:95
+#: ../../geolocation_editor/geoeditor_map.rst:103
 msgid ""
 "The **Switch Between Markers And Thumbnails** button, will display as |"
 "markers| or |thumbnails| to let you choose whether you want the positions of "
@@ -247,7 +297,7 @@ msgstr ""
 "изображений на карте символом маркера или миниатюрой. Если выбрать "
 "миниатюры, особый интерес представляют две следующие кнопки."
 
-#: ../../geolocation_editor/geoeditor_map.rst:99
+#: ../../geolocation_editor/geoeditor_map.rst:107
 msgid ""
 "The Markers color over the map depends of the number of items grouped at a "
 "location, and it depends on the zoom level. The meanings of the colors are "
@@ -257,55 +307,55 @@ msgstr ""
 "одной точке, а также от уровня масштабирования. Значения цветов перечислены "
 "ниже:"
 
-#: ../../geolocation_editor/geoeditor_map.rst:102
+#: ../../geolocation_editor/geoeditor_map.rst:110
 msgid "Color"
 msgstr "Цвет"
 
-#: ../../geolocation_editor/geoeditor_map.rst:102
+#: ../../geolocation_editor/geoeditor_map.rst:110
 msgid "Number of Grouped Items"
 msgstr "Число сгруппированных элементов"
 
-#: ../../geolocation_editor/geoeditor_map.rst:104
+#: ../../geolocation_editor/geoeditor_map.rst:112
 msgid "Cyan"
 msgstr "Голубой"
 
-#: ../../geolocation_editor/geoeditor_map.rst:104
+#: ../../geolocation_editor/geoeditor_map.rst:112
 msgid "1"
 msgstr "1"
 
-#: ../../geolocation_editor/geoeditor_map.rst:105
+#: ../../geolocation_editor/geoeditor_map.rst:113
 msgid "Green"
 msgstr "Зелёный"
 
-#: ../../geolocation_editor/geoeditor_map.rst:105
+#: ../../geolocation_editor/geoeditor_map.rst:113
 msgid "2"
 msgstr "2"
 
-#: ../../geolocation_editor/geoeditor_map.rst:106
+#: ../../geolocation_editor/geoeditor_map.rst:114
 msgid "Yellow"
 msgstr "Жёлтый"
 
-#: ../../geolocation_editor/geoeditor_map.rst:106
+#: ../../geolocation_editor/geoeditor_map.rst:114
 msgid "10"
 msgstr "10"
 
-#: ../../geolocation_editor/geoeditor_map.rst:107
+#: ../../geolocation_editor/geoeditor_map.rst:115
 msgid "Orange"
 msgstr "Оранжевый"
 
-#: ../../geolocation_editor/geoeditor_map.rst:107
+#: ../../geolocation_editor/geoeditor_map.rst:115
 msgid "50"
 msgstr "50"
 
-#: ../../geolocation_editor/geoeditor_map.rst:108
+#: ../../geolocation_editor/geoeditor_map.rst:116
 msgid "Red"
 msgstr "Красный"
 
-#: ../../geolocation_editor/geoeditor_map.rst:108
+#: ../../geolocation_editor/geoeditor_map.rst:116
 msgid "100"
 msgstr "100"
 
-#: ../../geolocation_editor/geoeditor_map.rst:111
+#: ../../geolocation_editor/geoeditor_map.rst:119
 msgid ""
 "The **Increase The Thumbnail Size On The Map** button |increase_thumbnail| "
 "and the **Decrease The Thumbnail Size On The Map button** |"
@@ -315,7 +365,7 @@ msgstr ""
 "кнопка **Уменьшение размера миниатюр на карте** |decrease_thumbnail| "
 "изменяют размер миниатюр."
 
-#: ../../geolocation_editor/geoeditor_map.rst:113
+#: ../../geolocation_editor/geoeditor_map.rst:121
 msgid ""
 "The **Pan Mode** button |pan_mode| lets you move the map by clicking and "
 "dragging. The cursor symbol will change to a hand."
@@ -323,7 +373,7 @@ msgstr ""
 "Кнопка **Режим перемещения** |pan_mode| позволяет перемещать карту "
 "перетаскиванием мышью. Указатель примет вид руки."
 
-#: ../../geolocation_editor/geoeditor_map.rst:115
+#: ../../geolocation_editor/geoeditor_map.rst:123
 msgid ""
 "The **Zoom Into A Group** button |zoom_into_group| is useful if you have "
 "images so close to each other on the map that all but the topmost are "
@@ -340,7 +390,7 @@ msgstr ""
 "значит, они имеют одинаковое географическое положение и (или) коэффициент "
 "масштабирования уже максимален."
 
-#: ../../geolocation_editor/geoeditor_map.rst:119
+#: ../../geolocation_editor/geoeditor_map.rst:127
 msgid ""
 "**Group** in this context *has nothing to do* with grouped images as "
 "described in :ref:`this section <grouping_photograph>` of the manual. Here "
@@ -353,7 +403,7 @@ msgstr ""
 "очень близко друг к другу на карте (в зависимости от уровня масштабирования) "
 "или имеют в точности одинаковое географическое положение."
 
-#: ../../geolocation_editor/geoeditor_map.rst:121
+#: ../../geolocation_editor/geoeditor_map.rst:129
 msgid ""
 "The **Select Images** button |select_images| toggles the selection of an "
 "image, or a group of images, in the list of images right below the buttons "
@@ -377,7 +427,7 @@ msgstr ""
 "снимаются с выделения. Только щелчок по изображению в списке приводит к "
 "появлению его предварительного просмотра справа от списка."
 
-#: ../../geolocation_editor/geoeditor_map.rst:123
+#: ../../geolocation_editor/geoeditor_map.rst:131
 msgid ""
 "The **Display Bookmarked Positions On The Map** button |display_bookmarks| "
 "can be used to display places on the map that are already registered in the :"
@@ -387,7 +437,7 @@ msgstr ""
 "на карте места, уже зарегистрированные в :ref:`диспетчере закладок "
 "<geoeditor_bookmarks>`."
 
-#: ../../geolocation_editor/geoeditor_map.rst:126
+#: ../../geolocation_editor/geoeditor_map.rst:134
 msgid ""
 "**Copy Coordinates** copies the geographic coordinates at the cursor "
 "position to the clipboard, e.g. 4° 29' 11.1\"W,48° 22' 48.5\"N"
@@ -395,7 +445,7 @@ msgstr ""
 "**Копировать координаты** копирует географические координаты в позиции "
 "курсора в буфер обмена, например 4° 29' 11.1\"W,48° 22' 48.5\"N"
 
-#: ../../geolocation_editor/geoeditor_map.rst:127
+#: ../../geolocation_editor/geoeditor_map.rst:135
 msgid ""
 "**Copy geo: URL** copies the geographic coordinates at the cursor position "
 "to the clipboard in decimal degrees, e.g. geo:48.3800450672,-4.4865371254"
@@ -404,7 +454,7 @@ msgstr ""
 "позиции курсора в десятичных градусах, например "
 "geo:48.3800450672,-4.4865371254"
 
-#: ../../geolocation_editor/geoeditor_map.rst:128
+#: ../../geolocation_editor/geoeditor_map.rst:136
 msgid ""
 "**Address Details** performs a reverse location lookup to display the "
 "address of the selected location in a dialog."
@@ -412,7 +462,7 @@ msgstr ""
 "**Подробные сведения об адресе** выполняет обратный поиск местоположения и "
 "показывает адрес выбранного местоположения в диалоговом окне."
 
-#: ../../geolocation_editor/geoeditor_map.rst:129
+#: ../../geolocation_editor/geoeditor_map.rst:137
 msgid ""
 "**Info Boxes** allows you to select which widgets to display on the map, "
 "including compass, scale bar, navigation widget, overview map, and a "
@@ -422,7 +472,7 @@ msgstr ""
 "включая компас, масштабную линейку, элемент навигации, обзорную карту и "
 "индикатор выполнения."
 
-#: ../../geolocation_editor/geoeditor_map.rst:130
+#: ../../geolocation_editor/geoeditor_map.rst:138
 msgid ""
 "**Add Measure Point** add a measure point at the clicked location. Add a "
 "second point to measure distance between the two points. Add a third point "
@@ -432,14 +482,14 @@ msgstr ""
 "Добавьте вторую точку, чтобы измерить расстояние между двумя точками. "
 "Добавьте третью точку, чтобы измерить общее расстояние и углы между точками."
 
-#: ../../geolocation_editor/geoeditor_map.rst:131
+#: ../../geolocation_editor/geoeditor_map.rst:139
 msgid ""
 "**Remove Last Measure Point** remove the last measure point to be added."
 msgstr ""
 "**Удалить последнюю точку измерения** удаляет последнюю добавленную точку "
 "измерения."
 
-#: ../../geolocation_editor/geoeditor_map.rst:132
+#: ../../geolocation_editor/geoeditor_map.rst:140
 msgid ""
 "The map's context menu, selected by right clicking on the map, contains "
 "other items of interest:"
@@ -447,11 +497,11 @@ msgstr ""
 "Контекстное меню карты, вызываемое щелчком правой кнопкой мыши по карте, "
 "содержит и другие полезные пункты:"
 
-#: ../../geolocation_editor/geoeditor_map.rst:132
+#: ../../geolocation_editor/geoeditor_map.rst:140
 msgid "**Remove Measure Points** removes all measure points."
 msgstr "**Удалить точки измерения** удаляет все точки измерения."
 
-#: ../../geolocation_editor/geoeditor_map.rst:134
+#: ../../geolocation_editor/geoeditor_map.rst:142
 msgid ""
 "Additional information on the map view is available from the `Marble "
 "handbook <https://docs.kde.org/trunk_kf6/en/marble/marble/index.html>`_."
@@ -459,7 +509,7 @@ msgstr ""
 "Дополнительные сведения о виде карты приведены в `руководстве Marble "
 "<https://docs.kde.org/trunk_kf6/en/marble/marble/index.html>`_."
 
-#: ../../geolocation_editor/geoeditor_map.rst:136
+#: ../../geolocation_editor/geoeditor_map.rst:144
 msgid ""
 "Note that you can change the layout from one map to two maps, beside or "
 "above each other via the little drop-down menu at the bottom of the "
@@ -469,11 +519,11 @@ msgstr ""
 "рядом или друг над другом — с помощью небольшого раскрывающегося меню в "
 "нижней части редактора местоположения."
 
-#: ../../geolocation_editor/geoeditor_map.rst:143
+#: ../../geolocation_editor/geoeditor_map.rst:151
 msgid "The Bookmarks Manager"
 msgstr "Диспетчер закладок"
 
-#: ../../geolocation_editor/geoeditor_map.rst:145
+#: ../../geolocation_editor/geoeditor_map.rst:153
 msgid ""
 "The digiKam geolocation **Bookmarks Manager** is a tool to register a nested "
 "list of favorite places which can be reused later to geolocalize items taken "
@@ -483,7 +533,7 @@ msgstr ""
 "регистрации вложенного списка избранных мест, который в дальнейшем можно "
 "использовать для задания местоположения элементов, снятых в тех же местах."
 
-#: ../../geolocation_editor/geoeditor_map.rst:147
+#: ../../geolocation_editor/geoeditor_map.rst:155
 msgid ""
 "The digiKam Bookmarks Manager is available from the items list context menu "
 "as you can see in the screenshot below."
@@ -491,7 +541,7 @@ msgstr ""
 "Диспетчер закладок digiKam доступен из контекстного меню списка элементов, "
 "как показано на снимке экрана ниже."
 
-#: ../../geolocation_editor/geoeditor_map.rst:153
+#: ../../geolocation_editor/geoeditor_map.rst:161
 msgid ""
 "The digiKam Geolocation Bookmarks Manager Available from the Items List "
 "Context Menu"
@@ -499,11 +549,11 @@ msgstr ""
 "Диспетчер закладок местоположения digiKam, доступный из контекстного меню "
 "списка элементов"
 
-#: ../../geolocation_editor/geoeditor_map.rst:155
+#: ../../geolocation_editor/geoeditor_map.rst:163
 msgid "From this menu you can:"
 msgstr "В этом меню доступны следующие действия:"
 
-#: ../../geolocation_editor/geoeditor_map.rst:157
+#: ../../geolocation_editor/geoeditor_map.rst:165
 msgid ""
 "**Add Bookmark**: if the current selected item from the list has GPS "
 "information, this location can be bookmarked with this option. A dialog to "
@@ -513,14 +563,14 @@ msgstr ""
 "GPS, это местоположение можно добавить в закладки с помощью этого пункта. "
 "После этого открывается диалоговое окно для заполнения свойств закладки."
 
-#: ../../geolocation_editor/geoeditor_map.rst:163
+#: ../../geolocation_editor/geoeditor_map.rst:171
 msgid ""
 "The digiKam Geolocation Bookmarks Manager Dialog To Register A New Entry"
 msgstr ""
 "Диалоговое окно диспетчера закладок местоположения digiKam для добавления "
 "новой записи"
 
-#: ../../geolocation_editor/geoeditor_map.rst:165
+#: ../../geolocation_editor/geoeditor_map.rst:173
 msgid ""
 "You can customize the name, add a comment to describe the location, and "
 "specify the place in the bookmark hierarchy."
@@ -528,7 +578,7 @@ msgstr ""
 "Предусмотрена возможность изменить название, добавить комментарий с "
 "описанием местоположения и указать место в иерархии закладок."
 
-#: ../../geolocation_editor/geoeditor_map.rst:167
+#: ../../geolocation_editor/geoeditor_map.rst:175
 msgid ""
 "**Edit Bookmarks**: displays a dialog with the complete hierarchy of managed "
 "bookmarks. You can change item properties, the place in the hierarchy using "
@@ -543,14 +593,29 @@ msgstr ""
 "на карте справа. В иерархии можно добавлять новые ветви с помощью кнопки "
 "**Добавить папку**. Кнопка **Удалить** позволяет удалить элемент в иерархии."
 
-#: ../../geolocation_editor/geoeditor_map.rst:173
+#: ../../geolocation_editor/geoeditor_map.rst:181
 msgid "The digiKam Geolocation Bookmarks Editor Dialog"
 msgstr "Диалоговое окно редактора закладок местоположения digiKam"
 
-#: ../../geolocation_editor/geoeditor_map.rst:175
+#: ../../geolocation_editor/geoeditor_map.rst:183
 msgid ""
 "Quickly access the bookmarks hierarchy to assign a location to the current "
 "selected item."
 msgstr ""
 "Быстрый доступ к иерархии закладок для назначения местоположения текущему "
 "выбранному элементу."
+
+#~ msgid ""
+#~ "The **Map Settings** button |map_settings| opens a small menu which "
+#~ "allows you to choose between OpenStreeMap and Off-line Maps, and "
+#~ "depending on that choice to choose the kind of map you want to use. "
+#~ "Furthermore, you can select the projection (**Spherical**, **Mercator**, "
+#~ "**Equi-Rectangular**) and you can display a few additional tools like "
+#~ "compass and scale on the map."
+#~ msgstr ""
+#~ "Кнопка **Параметры карты** |map_settings| открывает небольшое меню, в "
+#~ "котором можно выбрать между OpenStreetMap и автономными картами, а в "
+#~ "зависимости от этого выбора — тип используемой карты. Кроме того, можно "
+#~ "выбрать проекцию (**Сферическая**, **Меркатора**, **Равнопромежуточная**) "
+#~ "и показать на карте несколько дополнительных элементов, таких как компас "
+#~ "и масштабная линейка."

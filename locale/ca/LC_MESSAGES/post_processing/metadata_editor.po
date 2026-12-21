@@ -9,8 +9,8 @@ msgid ""
 msgstr ""
 "Project-Id-Version: digikam-doc\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 02:31+0000\n"
-"PO-Revision-Date: 2026-12-03 17:16+0100\n"
+"POT-Creation-Date: 2026-12-23 02:53+0000\n"
+"PO-Revision-Date: 2026-12-23 19:31+0100\n"
 "Last-Translator: Josep M. Ferrer <txemaq@gmail.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca\n"
@@ -117,18 +117,47 @@ msgstr ""
 
 #: ../../post_processing/metadata_editor.rst:35
 msgid ""
-"digiKam allows you to synchronize some specific metadata entries from one "
-"chunk to another. For example, comments are available in Exif, IPTC, and XMP "
-"as separate entries. Mark the **Sync...** check boxes corresponding to the "
-"entries you wish to copy from one format to another."
+"digiKam allows you to copy some specific metadata entries from one chunk to "
+"another. For example, the creation date is available in Exif, IPTC, and XMP "
+"as separate entries. The **Sync...** check boxes copy the entry edited in "
+"the current tab to the corresponding entries of another format. The copy is "
+"always performed from the tab you edit to the target format, at the time you "
+"apply the dialog: for example, with the Exif tab, the **Sync XMP creation "
+"date** check box copies the Exif creation date to the XMP creation date "
+"entries, while with the XMP tab, the **Sync Exif creation date** check box "
+"copies the XMP creation date to the Exif creation date. Nothing is copied in "
+"the opposite direction."
 msgstr ""
-"El digiKam permet sincronitzar algunes entrades de metadades específiques "
-"des d'un fragment a un altre. Per exemple, els comentaris que es troben "
-"disponibles a l'Exif, IPTC i XMP en entrades separades. Marqueu les caselles "
-"de selecció **Sincronitza...** corresponents a les entrades que voleu copiar "
-"d'un format a l'altre."
+"El digiKam permet copiar algunes entrades de metadades específiques d'un "
+"fragment a un altre. Per exemple, la data de creació està disponible a Exif, "
+"IPTC i XMP com a entrades separades. Les caselles de selecció "
+"**Sincronitza...** copien l'entrada editada en la pestanya actual a les "
+"entrades corresponents d'un altre format. La còpia sempre es realitza des de "
+"la pestanya que editeu al format de destinació, en el moment d'aplicar el "
+"diàleg: per exemple, amb la pestanya Exif, la casella de selecció "
+"**Sincronitza la data de creació XMP** copia la data de creació Exif a les "
+"entrades de la data de creació XMP, mentre que amb la pestanya XMP, la "
+"casella de selecció **Sincronitza la data de creació Exif** copia la data de "
+"creació XMP a la data de creació Exif. No es copia res en direcció contrària."
 
 #: ../../post_processing/metadata_editor.rst:37
+msgid ""
+"When you apply the dialog, the tabs are processed in the order Exif, IPTC, "
+"then XMP, and each modified tab writes its entries to the file. If the same "
+"tag is written by more than one tab, the value written by the last processed "
+"tab wins. To prevent unexpected overwrites, edit a given entry on one tab "
+"only and use the sync check boxes to propagate it, leaving the corresponding "
+"entries untouched on the other tabs."
+msgstr ""
+"Quan apliqueu el diàleg, les pestanyes es processen en l'ordre Exif, IPTC i "
+"després XMP, i cada pestanya modificada escriu les seves entrades al fitxer. "
+"Si la mateixa etiqueta està escrita per més d'una pestanya, el valor escrit "
+"per l'última pestanya processada guanyarà. Per a evitar sobreescriptures "
+"inesperades, editeu una entrada determinada en una pestanya i utilitzeu les "
+"caselles de selecció de sincronització per a propagar-la, deixant les "
+"entrades corresponents intactes en les altres pestanyes."
+
+#: ../../post_processing/metadata_editor.rst:39
 msgid ""
 "If you select many items from the icon-view, the metadata editor dialog "
 "allows you to process the selection. You can navigate between items with the "
@@ -142,7 +171,7 @@ msgstr ""
 "a la selecció s'indiquen en el títol del diàleg. Serà visible una vista "
 "prèvia de l'element actual a la capçalera del diàleg des de la part superior."
 
-#: ../../post_processing/metadata_editor.rst:41
+#: ../../post_processing/metadata_editor.rst:43
 msgid ""
 "Synchronizing metadata may produce undesired results because Exif is limited "
 "to the ASCII character-set."
@@ -150,11 +179,11 @@ msgstr ""
 "La sincronització de les metadades pot produir resultats no desitjats a "
 "causa que l'Exif es limita al joc de caràcters ASCII."
 
-#: ../../post_processing/metadata_editor.rst:46
+#: ../../post_processing/metadata_editor.rst:48
 msgid "Edit Exif Tab"
 msgstr "La pestanya d'edició Exif"
 
-#: ../../post_processing/metadata_editor.rst:48
+#: ../../post_processing/metadata_editor.rst:50
 msgid ""
 "The sections available in this tab group are the most common Exif tags used "
 "by camera devices. They are listed for editing, with default values obtained "
@@ -164,11 +193,11 @@ msgstr ""
 "més habituals utilitzades pels dispositius de càmera. Es llisten per a "
 "l'edició, amb els valors predeterminats obtinguts de l'element."
 
-#: ../../post_processing/metadata_editor.rst:51
+#: ../../post_processing/metadata_editor.rst:53
 msgid "Caption"
 msgstr "Llegenda"
 
-#: ../../post_processing/metadata_editor.rst:53
+#: ../../post_processing/metadata_editor.rst:55
 msgid ""
 "This view supports editing of textual descriptions of the image. All text "
 "fields in this section are limited to ASCII characters unless stated "
@@ -178,7 +207,7 @@ msgstr ""
 "Tots els camps de text d'aquesta secció estan limitats a caràcters ASCII, "
 "tret que s'indiqui el contrari."
 
-#: ../../post_processing/metadata_editor.rst:55
+#: ../../post_processing/metadata_editor.rst:57
 msgid ""
 "**Name**: this checkbox allows you to edit the name of the document from "
 "which this image was been scanned."
@@ -186,14 +215,14 @@ msgstr ""
 "**Nom**: aquesta casella de selecció permet editar el nom del document des "
 "del qual s'ha escanejat la imatge."
 
-#: ../../post_processing/metadata_editor.rst:56
+#: ../../post_processing/metadata_editor.rst:58
 msgid ""
 "**Description**: this checkbox allows you to edit the image description."
 msgstr ""
 "**Descripció**: aquesta casella de selecció permet editar la descripció de "
 "la imatge."
 
-#: ../../post_processing/metadata_editor.rst:57
+#: ../../post_processing/metadata_editor.rst:59
 msgid ""
 "**Artist**: this checkbox allows you to edit the image author's name "
 "separated by semi-colons."
@@ -201,7 +230,7 @@ msgstr ""
 "**Artista**: aquesta casella de selecció permet editar el nom de l'autor de "
 "la imatge, separat per punt i coma."
 
-#: ../../post_processing/metadata_editor.rst:58
+#: ../../post_processing/metadata_editor.rst:60
 msgid ""
 "**Copyright**: this checkbox allows you to edit the copyright owner of the "
 "image."
@@ -210,7 +239,7 @@ msgstr ""
 "drets d'autor de la imatge."
 
 # skip-rule: punctuation-period-no
-#: ../../post_processing/metadata_editor.rst:59
+#: ../../post_processing/metadata_editor.rst:61
 msgid ""
 "**Caption**: this checkbox allows you to edit the image's caption. This "
 "field is not limited. UTF8 encoding will be used to save the text. This "
@@ -224,38 +253,49 @@ msgstr ""
 "JFIF**, la **Llegenda XMP** i la **Llegenda IPTC** (avís: el camp està "
 "limitat a 2.000 caràcters)."
 
-#: ../../post_processing/metadata_editor.rst:65
+#: ../../post_processing/metadata_editor.rst:67
 msgid "The Exif Caption View from Edit Metadata Tool"
 msgstr "La vista Exif de la llegenda des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:68
+#: ../../post_processing/metadata_editor.rst:70
 msgid "Date and Time"
 msgstr "Data i hora"
 
-#: ../../post_processing/metadata_editor.rst:70
+#: ../../post_processing/metadata_editor.rst:72
 msgid "This view supports editing of camera time-stamp properties."
 msgstr ""
 "Aquesta vista permet l'edició de les propietats de la marca horària de la "
 "càmera."
 
-#: ../../post_processing/metadata_editor.rst:72
+#: ../../post_processing/metadata_editor.rst:74
+#| msgid ""
+#| "**Creation date and time**: this checkbox allows you to edit the date and "
+#| "time of image creation. It is the date and time corresponding to the time-"
+#| "stamp when the file was changed. Use the calendar editor widget on the "
+#| "bottom to select the time-stamp and the button on the right side to reset "
+#| "the time-stamp to your computer's current date. This last one can be "
+#| "synchronized with the **XMP creation date** and **IPTC creation date**."
 msgid ""
 "**Creation date and time**: this checkbox allows you to edit the date and "
 "time of image creation. It is the date and time corresponding to the time-"
 "stamp when the file was changed. Use the calendar editor widget on the "
 "bottom to select the time-stamp and the button on the right side to reset "
-"the time-stamp to your computer's current date. This last one can be "
-"synchronized with the **XMP creation date** and **IPTC creation date**."
+"the time-stamp to your computer's current date. When this checkbox is "
+"checked, the **Sync XMP creation date** and **Sync IPTC creation date** "
+"check boxes below copy this date and time to the other formats, as described "
+"at the end of this section."
 msgstr ""
 "**Data i hora de creació**: aquesta casella de selecció permet editar la "
 "data i hora de creació de la imatge. És la data i hora corresponent a la "
 "marca de temps quan es va modificar el fitxer. Utilitzeu el giny de l'editor "
 "de calendari a la part inferior per a seleccionar la marca de temps i el "
 "botó a la part dreta per a restablir la marca de temps a la data actual de "
-"l'ordinador. Aquest darrer es pot sincronitzar amb la **Data de creació "
-"XMP** i la **Data de creació IPTC**."
+"l'ordinador. Quan aquesta casella de selecció està marcada, les caselles de "
+"selecció **Sincronitza la data de creació XMP** i **Sincronitza la data de "
+"creació IPTC** de sota copien aquesta data i hora als altres formats, com es "
+"descriu al final d'aquesta secció."
 
-#: ../../post_processing/metadata_editor.rst:73
+#: ../../post_processing/metadata_editor.rst:75
 msgid ""
 "**Creation sub-second**: this checkbox allows you to edit the fractions of "
 "seconds for the date and time of image creation."
@@ -263,7 +303,7 @@ msgstr ""
 "**Subsegon de creació**: aquesta casella de selecció permet editar les "
 "fraccions de segon de la data i hora de creació de la imatge."
 
-#: ../../post_processing/metadata_editor.rst:74
+#: ../../post_processing/metadata_editor.rst:76
 msgid ""
 "**Original date and time**: this checkbox allows you to edit the date and "
 "time when the original image data was generated. For a digital still camera "
@@ -280,7 +320,7 @@ msgstr ""
 "i el botó a la part dreta per a restablir la marca de temps a la data actual "
 "de l'ordinador."
 
-#: ../../post_processing/metadata_editor.rst:75
+#: ../../post_processing/metadata_editor.rst:77
 msgid ""
 "**Original sub-second**: this checkbox allows you to edit the fractions of "
 "seconds for the date and time when the original image data was generated."
@@ -289,7 +329,7 @@ msgstr ""
 "fraccions de segon de la data i hora en què es van generar les dades de la "
 "imatge original."
 
-#: ../../post_processing/metadata_editor.rst:76
+#: ../../post_processing/metadata_editor.rst:78
 msgid ""
 "**Digitization date and time**: this checkbox allows you to edit the date "
 "and time when the image was stored as digital data. If, for example, an "
@@ -307,7 +347,7 @@ msgstr ""
 "part inferior per a seleccionar la marca de temps i el botó a la part dreta "
 "per a restablir la marca de temps a la data actual de l'ordinador."
 
-#: ../../post_processing/metadata_editor.rst:77
+#: ../../post_processing/metadata_editor.rst:79
 msgid ""
 "**Digitization sub-second**: this checkbox allows you to edit the fractions "
 "of seconds for the date and time when the image was stored as digital data."
@@ -316,7 +356,7 @@ msgstr ""
 "les fraccions de segon per a la data i hora en què la imatge es va "
 "emmagatzemar com a dades digitals."
 
-#: ../../post_processing/metadata_editor.rst:79
+#: ../../post_processing/metadata_editor.rst:81
 msgid ""
 "The sub-second fields accept only digits, which represent the decimal part "
 "of the seconds. Leading zeros are significant: ``05`` means 0.05 seconds, "
@@ -329,22 +369,52 @@ msgstr ""
 "selecció de subsegüent, però el seu camp es deixa buit, no s'emmagatzema cap "
 "valor al fitxer."
 
-#: ../../post_processing/metadata_editor.rst:85
+#: ../../post_processing/metadata_editor.rst:83
+msgid ""
+"The **Sync XMP creation date** and **Sync IPTC creation date** check boxes "
+"are enabled when the **Creation date and time** checkbox is checked. They "
+"copy the creation date and time entered above to the other formats: the XMP "
+"creation date entries (``Xmp.xmp.CreateDate``, ``Xmp.photoshop."
+"DateCreated``, ``Xmp.tiff.DateTime``, ``Xmp.exif.DateTimeOriginal``, ``Xmp."
+"xmp.MetadataDate``, and ``Xmp.xmp.ModifyDate``) and the IPTC entries ``Iptc."
+"Application2.DateCreated`` and ``Iptc.Application2.TimeCreated``. Exif does "
+"not store a time zone, so the values are copied without one, replacing any "
+"time zone previously stored in these entries. Both check boxes apply only to "
+"the creation date: the **Original** and **Digitization** dates are never "
+"copied to the other formats. The check box states are remembered between "
+"sessions."
+msgstr ""
+"Les caselles de selecció **Sincronitza la data de creació XMP** i "
+"**Sincronitza la data de creació IPTC** estan habilitades quan la casella de "
+"selecció **Data i hora de creació** està marcada. Copien la data i l'hora de "
+"creació introduïdes anteriorment als altres formats: les entrades de la data "
+"de creació XMP (``Xmp.xmp.CreateDate``, ``Xmp.photoshop.DateCreated``, "
+"``Xmp.tiff.DateTime``, ``Xmp.exif.DateTimeOriginal``, ``Xmp.xmp."
+"MetadataDate`` i ``Xmp.xmp.ModifyDate``) i les entrades IPTC "
+"``Iptc.Application2.DateCreated`` i ``Iptc.Application2.TimeCreated``. "
+"L'Exif no emmagatzema cap fus horari, per tant, els valors es copien sense "
+"fus, substituint qualsevol fus horari prèviament emmagatzemat en aquestes "
+"entrades. Les dues caselles de selecció només s'apliquen a la data de "
+"creació: les dates **Original** i **Digitalització** mai es copien als "
+"altres formats. Els estats de la casella de selecció es recorden entre "
+"sessions."
+
+#: ../../post_processing/metadata_editor.rst:89
 msgid "The Exif Date and Time View from Edit Metadata Tool"
 msgstr "La vista Exif de la data i hora des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:88
+#: ../../post_processing/metadata_editor.rst:92
 msgid "Lens"
 msgstr "Lent"
 
-#: ../../post_processing/metadata_editor.rst:90
+#: ../../post_processing/metadata_editor.rst:94
 msgid ""
 "This view supports editing of information on the lens used with the camera."
 msgstr ""
 "Aquesta vista permet l'edició de la informació sobre la lent utilitzada amb "
 "la càmera."
 
-#: ../../post_processing/metadata_editor.rst:92
+#: ../../post_processing/metadata_editor.rst:96
 msgid ""
 "**Focal length**: this checkbox allows you to edit the lens focal length in "
 "millimeters used by camera to take the picture."
@@ -353,7 +423,7 @@ msgstr ""
 "focal de la lent en mil·límetres emprada per la càmera quan es va prendre la "
 "imatge."
 
-#: ../../post_processing/metadata_editor.rst:93
+#: ../../post_processing/metadata_editor.rst:97
 msgid ""
 "**Focal length in 35mm film**: this checkbox allows you to edit the "
 "equivalent focal length assuming a 35mm film camera, in mm. A value of 0 "
@@ -364,7 +434,7 @@ msgstr ""
 "pel·lícula de 35 mm, en mm. Un valor de 0 vol dir que la distància focal és "
 "desconeguda."
 
-#: ../../post_processing/metadata_editor.rst:94
+#: ../../post_processing/metadata_editor.rst:98
 msgid ""
 "**Digital zoom ratio**: this checkbox allows you to edit the digital zoom "
 "ratio used by camera to take the picture."
@@ -372,7 +442,7 @@ msgstr ""
 "**Relació del zoom digital**: aquesta casella de selecció permet editar la "
 "relació del zoom digital emprat per la càmera quan es va prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:95
+#: ../../post_processing/metadata_editor.rst:99
 msgid ""
 "**Lens aperture**: this checkbox allows you to edit the lens aperture (f-"
 "number) used by camera to take the picture."
@@ -381,7 +451,7 @@ msgstr ""
 "l'obertura (nombre f) de la lent en mil·límetres emprada per la càmera quan "
 "es va prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:96
+#: ../../post_processing/metadata_editor.rst:100
 msgid ""
 "**Max. lens aperture**: this checkbox allows you to edit the smallest "
 "aperture (f-number) of the lens used by camera to take the picture."
@@ -390,15 +460,15 @@ msgstr ""
 "l'obertura més petita (nombre f) de la lent emprada per la càmera quan es va "
 "prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:102
+#: ../../post_processing/metadata_editor.rst:106
 msgid "The Exif Lens View from Edit Metadata Tool"
 msgstr "La vista Exif de la lent des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:105
+#: ../../post_processing/metadata_editor.rst:109
 msgid "Device"
 msgstr "Dispositiu"
 
-#: ../../post_processing/metadata_editor.rst:107
+#: ../../post_processing/metadata_editor.rst:111
 msgid ""
 "This view supports editing of the settings used by the camera to take the "
 "shot."
@@ -407,7 +477,7 @@ msgstr ""
 "per a fer la captura."
 
 # skip-rule: t-acc_obe
-#: ../../post_processing/metadata_editor.rst:111
+#: ../../post_processing/metadata_editor.rst:115
 msgid ""
 "`Exif Makernotes <https://en.wikipedia.org/wiki/"
 "Exchangeable_image_file_format#MakerNote_data>`_ can be unreadable if you "
@@ -417,7 +487,7 @@ msgstr ""
 "Exchangeable_image_file_format#MakerNote_data>`_ poden esdevenir il·legibles "
 "si establiu la descripció errònia de **fabricant/model del dispositiu**."
 
-#: ../../post_processing/metadata_editor.rst:113
+#: ../../post_processing/metadata_editor.rst:117
 msgid ""
 "**Device manufacturer**: this checkbox allows you to edit the manufacturer "
 "of the camera (or scanner) used to take the picture. This field is limited "
@@ -427,7 +497,7 @@ msgstr ""
 "fabricant de la càmera (o escàner) utilitzat per a prendre la imatge. Aquest "
 "camp està limitat a caràcters ASCII."
 
-#: ../../post_processing/metadata_editor.rst:114
+#: ../../post_processing/metadata_editor.rst:118
 msgid ""
 "**Device model**: this checkbox allows you to edit the model of the camera "
 "(or scanner) used to take the picture. This field is limited to ASCII "
@@ -437,7 +507,7 @@ msgstr ""
 "de la càmera (o escàner) utilitzat per a prendre la imatge. Aquest camp està "
 "limitat a caràcters ASCII."
 
-#: ../../post_processing/metadata_editor.rst:115
+#: ../../post_processing/metadata_editor.rst:119
 msgid ""
 "**Device type**: this checkbox allows you to edit the camera (or scanner) "
 "type used to take the picture. Possible values are **Film scanner**, "
@@ -448,7 +518,7 @@ msgstr ""
 "possibles són **Escàner de pel·lícula**, **Escàner d'impressió de reflexió** "
 "i **Càmera fotogràfica digital**."
 
-#: ../../post_processing/metadata_editor.rst:116
+#: ../../post_processing/metadata_editor.rst:120
 msgid ""
 "**Exposure time**: this checkbox allows you to edit the exposure time of "
 "picture, given in seconds."
@@ -456,7 +526,7 @@ msgstr ""
 "**Temps d'exposició**: aquesta casella de selecció permet editar el temps "
 "d'exposició de la imatge, en segons."
 
-#: ../../post_processing/metadata_editor.rst:117
+#: ../../post_processing/metadata_editor.rst:121
 msgid ""
 "**Exposure program**: this checkbox allows you to edit the program used by "
 "the camera to set exposure when the picture was taken. Possible values are "
@@ -471,7 +541,7 @@ msgstr ""
 "d'obturador**, **Programa creatiu**, **Programa d'acció**, **Mode vertical** "
 "i **Mode horitzontal**."
 
-#: ../../post_processing/metadata_editor.rst:118
+#: ../../post_processing/metadata_editor.rst:122
 msgid ""
 "**Exposure mode**: this checkbox allows you to edit the mode used by the "
 "camera to set exposure when the picture was taken. In auto-bracketing mode, "
@@ -484,7 +554,7 @@ msgstr ""
 "fotogrames de la mateixa escena amb ajustos diferents de l'exposició. Els "
 "valors possibles són **Auto**, **Manual** i **Bràqueting automàtic**."
 
-#: ../../post_processing/metadata_editor.rst:119
+#: ../../post_processing/metadata_editor.rst:123
 msgid ""
 "**Exposure bias**: this checkbox allows you to edit the exposure bias value "
 "(in APEX units) used by the camera to take the picture."
@@ -493,7 +563,7 @@ msgstr ""
 "valor de compensació de l'exposició (en unitats APEX) emprat per la càmera "
 "quan es va prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:120
+#: ../../post_processing/metadata_editor.rst:124
 msgid ""
 "**Metering mode**: this checkbox allows you to edit the metering mode used "
 "by the camera to set exposure when the picture was taken. Possible values "
@@ -506,7 +576,7 @@ msgstr ""
 "**Mitjana ponderada al centre**, **Puntual**, **Multipunt**, "
 "**Multisegment**, **Parcial** i **Altres**."
 
-#: ../../post_processing/metadata_editor.rst:121
+#: ../../post_processing/metadata_editor.rst:125
 msgid ""
 "**Sensitivity**: this checkbox allows you to edit the ISO Speed of the "
 "camera which took the picture."
@@ -514,7 +584,7 @@ msgstr ""
 "**Sensibilitat**: aquesta casella de selecció permet editar la velocitat ISO "
 "de la càmera amb la qual es va prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:122
+#: ../../post_processing/metadata_editor.rst:126
 msgid ""
 "**Sensing method**: this checkbox allows you to edit the image sensor type "
 "used by the camera to take the picture. Possible values are **Not defined**, "
@@ -528,7 +598,7 @@ msgstr ""
 "de color de dos xips**, **Àrea de color de tres xips**, **Àrea seqüencial de "
 "color**, **Sensor trilineal** i **Color lineal seqüencial**."
 
-#: ../../post_processing/metadata_editor.rst:123
+#: ../../post_processing/metadata_editor.rst:127
 msgid ""
 "**Scene capture type**: this checkbox allows you to edit the type of scene "
 "used by the camera to take the picture. Possible values are **Standard**, "
@@ -539,7 +609,7 @@ msgstr ""
 "valors possibles són **Estàndard**, **Apaïsada**, **Retrat** i **Escena "
 "nocturna**."
 
-#: ../../post_processing/metadata_editor.rst:124
+#: ../../post_processing/metadata_editor.rst:128
 msgid ""
 "**Subject distance type**: this checkbox allows you to edit the type of "
 "distance between the subject and the image input equipment. Possible values "
@@ -550,21 +620,21 @@ msgstr ""
 "valors possibles són **Desconeguda**, **Macro**, **Vista propera** i **Vista "
 "distant**."
 
-#: ../../post_processing/metadata_editor.rst:130
+#: ../../post_processing/metadata_editor.rst:134
 msgid "The Exif Device View from Edit Metadata Tool"
 msgstr "La vista Exif del dispositiu des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:133
+#: ../../post_processing/metadata_editor.rst:137
 msgid "Light"
 msgstr "Llum"
 
-#: ../../post_processing/metadata_editor.rst:135
+#: ../../post_processing/metadata_editor.rst:139
 msgid "This view supports editing of light source condition for the image."
 msgstr ""
 "Aquesta vista permet l'edició de les condicions de la font de llum de la "
 "imatge."
 
-#: ../../post_processing/metadata_editor.rst:137
+#: ../../post_processing/metadata_editor.rst:141
 msgid ""
 "**Light source**: this checkbox allows you to edit the kind of light source "
 "used to take the picture."
@@ -572,7 +642,7 @@ msgstr ""
 "**Font de llum**: aquesta casella de selecció permet editar la classe de "
 "font de llum emprada quan es va prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:138
+#: ../../post_processing/metadata_editor.rst:142
 msgid ""
 "**Flash mode**: this checkbox allows you to edit the flash program mode used "
 "by the camera to take the picture."
@@ -580,7 +650,7 @@ msgstr ""
 "**Mode de flaix**: aquesta casella de selecció permet editar el mode del "
 "programa de flaix emprat per la càmera quan es va prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:139
+#: ../../post_processing/metadata_editor.rst:143
 msgid ""
 "**Flash energy**: this checkbox allows you to edit the flash energy used to "
 "take the picture in BCPS units. Beam Candle Power Seconds is the measure of "
@@ -594,7 +664,7 @@ msgstr ""
 "font de llum quan s'enfoca en un raig des d'un reflector o lent. Aquest "
 "valor és la intensitat efectiva durant un període d'un segon."
 
-#: ../../post_processing/metadata_editor.rst:140
+#: ../../post_processing/metadata_editor.rst:144
 msgid ""
 "**White balance**: this checkbox allows you to edit the white balance mode "
 "set by the camera when the picture was taken. Possible values are **Auto** "
@@ -604,20 +674,20 @@ msgstr ""
 "balanç de blancs establert per la càmera quan es va prendre la imatge. Els "
 "valors possibles són **Automàtic** i **Manual**."
 
-#: ../../post_processing/metadata_editor.rst:146
+#: ../../post_processing/metadata_editor.rst:150
 msgid "The Exif Light View from Edit Metadata Tool"
 msgstr "La vista Exif de la llum des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:149
+#: ../../post_processing/metadata_editor.rst:153
 msgid "Adjustments"
 msgstr "Ajustos"
 
-#: ../../post_processing/metadata_editor.rst:151
+#: ../../post_processing/metadata_editor.rst:155
 msgid "This view supports editing of technical details used by camera."
 msgstr ""
 "Aquesta vista permet l'edició dels detalls tècnics utilitzats per la càmera."
 
-#: ../../post_processing/metadata_editor.rst:153
+#: ../../post_processing/metadata_editor.rst:157
 msgid ""
 "**Brightness**: this checkbox allows you to edit the brightness adjustment "
 "value in APEX unit used by camera to take the picture."
@@ -625,7 +695,7 @@ msgstr ""
 "**Brillantor**: aquesta casella de selecció permet editar l'ajust de la "
 "brillantor en unitats APEX emprat per la càmera quan es va prendre la imatge."
 
-#: ../../post_processing/metadata_editor.rst:154
+#: ../../post_processing/metadata_editor.rst:158
 msgid ""
 "**Gain Control**: this checkbox allows you to edit the degree of overall "
 "image gain adjustment used by camera to take the picture. Possible values "
@@ -637,7 +707,7 @@ msgstr ""
 "la fotografia. Els valors possibles són **Cap**, **Guany baix amunt**, "
 "**Guany alt amunt**, **Guany baix avall** i **Guany alt avall**."
 
-#: ../../post_processing/metadata_editor.rst:155
+#: ../../post_processing/metadata_editor.rst:159
 msgid ""
 "**Contrast**: this checkbox allows you to edit the direction of contrast "
 "processing applied by the camera to take the picture. Possible values are "
@@ -647,7 +717,7 @@ msgstr ""
 "processament del contrast aplicat per la càmera per a prendre la fotografia. "
 "Els valors possibles són **Normal**, **Suau** i **Dur**."
 
-#: ../../post_processing/metadata_editor.rst:156
+#: ../../post_processing/metadata_editor.rst:160
 msgid ""
 "**Saturation**: this checkbox allows you to edit the direction of saturation "
 "processing applied by the camera to take the picture. Possible values are "
@@ -657,7 +727,7 @@ msgstr ""
 "processament de la saturació aplicat per la càmera per a prendre la "
 "fotografia. Els valors possibles són **Normal**, **Baixa** i **Alta**."
 
-#: ../../post_processing/metadata_editor.rst:157
+#: ../../post_processing/metadata_editor.rst:161
 msgid ""
 "**Sharpness**: this checkbox allows you to edit the direction of sharpness "
 "processing applied by the camera to take the picture. Possible values are "
@@ -667,7 +737,7 @@ msgstr ""
 "processament de la nitidesa aplicat per la càmera per a prendre la "
 "fotografia. Els valors possibles són **Normal**, **Suau** i **Dura**."
 
-#: ../../post_processing/metadata_editor.rst:158
+#: ../../post_processing/metadata_editor.rst:162
 msgid ""
 "**Custom rendered**: this checkbox allows you to edit the use of special "
 "processing on image data, such as rendering geared to output. Possible "
@@ -678,15 +748,15 @@ msgstr ""
 "renderització orientada a la sortida. Els valors possibles són el **Procés "
 "normal** i **Procés personalitzat**."
 
-#: ../../post_processing/metadata_editor.rst:164
+#: ../../post_processing/metadata_editor.rst:168
 msgid "The Exif Adjustments View from Edit Metadata Tool"
 msgstr "La vista Exif dels ajustos des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:169
+#: ../../post_processing/metadata_editor.rst:173
 msgid "IPTC Tab"
 msgstr "La pestanya IPTC"
 
-#: ../../post_processing/metadata_editor.rst:171
+#: ../../post_processing/metadata_editor.rst:175
 msgid ""
 "The sections available in this tab group are the most common IPTC tags used "
 "by photo-agencies. They are listed for editing with standardized values."
@@ -695,7 +765,7 @@ msgstr ""
 "habituals que utilitzen les agències fotogràfiques. Es llisten per a editar-"
 "les amb valors estàndards."
 
-#: ../../post_processing/metadata_editor.rst:173
+#: ../../post_processing/metadata_editor.rst:177
 msgid ""
 "Pre-configured subjects can be used to describe the items contents based on "
 "IPTC reference codes. All text fields in IPTC tab are limited in size. "
@@ -711,17 +781,17 @@ msgstr ""
 "**Afegeix**, **Suprimeix** i **Substitueix** situats a prop de la llista "
 "editada."
 
-#: ../../post_processing/metadata_editor.rst:176
-#: ../../post_processing/metadata_editor.rst:347
+#: ../../post_processing/metadata_editor.rst:180
+#: ../../post_processing/metadata_editor.rst:351
 msgid "Content"
 msgstr "Contingut"
 
-#: ../../post_processing/metadata_editor.rst:178
-#: ../../post_processing/metadata_editor.rst:349
+#: ../../post_processing/metadata_editor.rst:182
+#: ../../post_processing/metadata_editor.rst:353
 msgid "This view supports editing of the visual content of the item."
 msgstr "Aquesta vista permet l'edició del contingut visual de l'element."
 
-#: ../../post_processing/metadata_editor.rst:180
+#: ../../post_processing/metadata_editor.rst:184
 msgid ""
 "**Headline**: this checkbox allows you to edit the content synopsis. This "
 "field is limited to 256 characters."
@@ -729,7 +799,7 @@ msgstr ""
 "**Titular**: aquesta casella de selecció permet editar la sinopsi del "
 "contingut. Aquest camp està limitat a 256 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:181
+#: ../../post_processing/metadata_editor.rst:185
 msgid ""
 "**Caption**: this checkbox allows you to edit the content description. This "
 "field is limited to 2000 characters. This field can be synchronized with the "
@@ -740,7 +810,7 @@ msgstr ""
 "sincronitzar amb **Sincronitza la secció de comentaris JFIF** i "
 "**Sincronitza el comentari Exif**."
 
-#: ../../post_processing/metadata_editor.rst:182
+#: ../../post_processing/metadata_editor.rst:186
 msgid ""
 "**Caption Writer**: this checkbox allows you to edit the names of the "
 "caption authors. Multiple entries limited to 32 characters each can be "
@@ -750,22 +820,22 @@ msgstr ""
 "dels autors de la llegenda. Es poden afegir a la llista múltiples entrades "
 "limitades a 32 caràcters cadascuna."
 
-#: ../../post_processing/metadata_editor.rst:188
+#: ../../post_processing/metadata_editor.rst:192
 msgid "The IPTC Content View from Edit Metadata Tool"
 msgstr "La vista IPTC del contingut des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:191
-#: ../../post_processing/metadata_editor.rst:364
+#: ../../post_processing/metadata_editor.rst:195
+#: ../../post_processing/metadata_editor.rst:368
 msgid "Origin"
 msgstr "Origen"
 
-#: ../../post_processing/metadata_editor.rst:193
-#: ../../post_processing/metadata_editor.rst:366
+#: ../../post_processing/metadata_editor.rst:197
+#: ../../post_processing/metadata_editor.rst:370
 msgid "This view groups formal descriptive information about the item."
 msgstr "Aquesta vista agrupa la informació descriptiva formal sobre l'element."
 
 # skip-rule: t-sc-checkbox,kct-checkbox
-#: ../../post_processing/metadata_editor.rst:195
+#: ../../post_processing/metadata_editor.rst:199
 msgid ""
 "**Digitization date** and **Digitization time**: these checkboxes allow you "
 "to edit the date, time, and zone of the digital representation. Use the "
@@ -779,22 +849,32 @@ msgstr ""
 "marca de temps a la data actual de l'ordinador."
 
 # skip-rule: t-sc-checkbox
-#: ../../post_processing/metadata_editor.rst:196
+#: ../../post_processing/metadata_editor.rst:200
+#| msgid ""
+#| "**Creation date** and **Creation time**: these checkboxes allow you to "
+#| "edit the date, time, and zone of the intellectual content. Use the "
+#| "calendar editor widget on the bottom to select the time-stamp and the "
+#| "button on the right side to reset time-stamp to the current computer "
+#| "date. These values can be synchronized with the **Exif Creation date**."
 msgid ""
 "**Creation date** and **Creation time**: these checkboxes allow you to edit "
 "the date, time, and zone of the intellectual content. Use the calendar "
 "editor widget on the bottom to select the time-stamp and the button on the "
-"right side to reset time-stamp to the current computer date. These values "
-"can be synchronized with the **Exif Creation date**."
+"right side to reset time-stamp to the current computer date. When the **Sync "
+"Exif creation date** check box is checked, the IPTC creation date and time "
+"are also copied to the Exif creation date (``Exif.Image.DateTime``), without "
+"the time zone."
 msgstr ""
 "**Data de creació** i **Hora de creació**: aquestes caselles de selecció "
 "permeten editar la data, hora i zona del contingut intel·lectual. Utilitzeu "
 "el giny de l'editor de calendari a la part inferior per a seleccionar la "
 "marca de temps i el botó al costat dret per a restablir la marca de temps a "
-"la data actual de l'ordinador. Aquests valors es poden sincronitzar amb la "
-"**Data de creació Exif**."
+"la data actual de l'ordinador. Quan la casella de selecció **Sincronitza la "
+"data de creació Exif** està marcada, la data i hora de creació d'IPTC també "
+"es copien a la data de creació Exif (``Exif.Image.DateTime``), sense fus "
+"horari."
 
-#: ../../post_processing/metadata_editor.rst:197
+#: ../../post_processing/metadata_editor.rst:201
 msgid ""
 "**Location**: this checkbox allows you to edit the full country names "
 "referenced by the content. Multiple pre-configured entries can be appended "
@@ -804,7 +884,7 @@ msgstr ""
 "dels països a què fa referència el contingut. Es poden afegir a la llista "
 "múltiples entrades preconfigurades."
 
-#: ../../post_processing/metadata_editor.rst:198
+#: ../../post_processing/metadata_editor.rst:202
 msgid ""
 "**City**: this checkbox allows you to edit the city of content origin. This "
 "field is limited to 32 characters."
@@ -812,7 +892,7 @@ msgstr ""
 "**Ciutat**: aquesta casella de selecció permet editar la ciutat d'origen del "
 "contingut. Aquest camp està limitat a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:199
+#: ../../post_processing/metadata_editor.rst:203
 msgid ""
 "**Sublocation**: this checkbox allows you to edit the content location "
 "within city. This field is limited to 32 characters."
@@ -821,7 +901,7 @@ msgstr ""
 "localització del contingut dins la ciutat. Aquest camp està limitat a 32 "
 "caràcters."
 
-#: ../../post_processing/metadata_editor.rst:200
+#: ../../post_processing/metadata_editor.rst:204
 msgid ""
 "**State/Province**: this checkbox allows you to edit the Province or State "
 "of content origin. This field is limited to 32 characters."
@@ -829,8 +909,8 @@ msgstr ""
 "**Estat/província**: aquesta casella de selecció permet editar la província "
 "o estat d'origen del contingut. Aquest camp està limitat a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:201
-#: ../../post_processing/metadata_editor.rst:374
+#: ../../post_processing/metadata_editor.rst:205
+#: ../../post_processing/metadata_editor.rst:378
 msgid ""
 "**Country**: this checkbox allows you to select the country name of content "
 "origin."
@@ -838,16 +918,16 @@ msgstr ""
 "**País**: aquesta casella de selecció permet editar el país d'origen del "
 "contingut."
 
-#: ../../post_processing/metadata_editor.rst:207
+#: ../../post_processing/metadata_editor.rst:211
 msgid "The IPTC Origin View from Edit Metadata Tool"
 msgstr "La vista IPTC de l'origen des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:210
-#: ../../post_processing/metadata_editor.rst:383
+#: ../../post_processing/metadata_editor.rst:214
+#: ../../post_processing/metadata_editor.rst:387
 msgid "Credits"
 msgstr "Atribucions"
 
-#: ../../post_processing/metadata_editor.rst:212
+#: ../../post_processing/metadata_editor.rst:216
 msgid ""
 "This view supports editing of credit and copyright information about the "
 "item."
@@ -855,7 +935,7 @@ msgstr ""
 "Aquesta vista permet l'edició de la informació d'atribució i dels drets "
 "d'autor de l'element."
 
-#: ../../post_processing/metadata_editor.rst:214
+#: ../../post_processing/metadata_editor.rst:218
 msgid ""
 "**Byline**: this checkbox allows you to edit the names of content creators. "
 "Multiple text entries limited to 32 characters can be appended to the list."
@@ -864,7 +944,7 @@ msgstr ""
 "de contingut. Es poden afegir a la llista múltiples entrades de text "
 "limitades a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:215
+#: ../../post_processing/metadata_editor.rst:219
 msgid ""
 "**Byline Title**: this checkbox allows you to edit the titles of content "
 "creators. Multiple text entries limited to 32 characters can be appended to "
@@ -874,7 +954,7 @@ msgstr ""
 "dels creadors de contingut. Es poden afegir a la llista múltiples entrades "
 "de text limitades a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:216
+#: ../../post_processing/metadata_editor.rst:220
 msgid ""
 "**Contact**: this checkbox allows you to edit the persons or organization to "
 "contact. Multiple text entries limited to 128 characters can be appended to "
@@ -884,7 +964,7 @@ msgstr ""
 "organització amb la qual es pot contactar. Es poden afegir a la llista "
 "múltiples entrades de text limitades a 128 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:217
+#: ../../post_processing/metadata_editor.rst:221
 msgid ""
 "**Credit**: this checkbox allows you to edit the content provider. This "
 "field is limited to 32 characters."
@@ -892,7 +972,7 @@ msgstr ""
 "**Atribució**: aquesta casella de selecció permet editar el proveïdor del "
 "contingut. Aquest camp està limitat a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:218
+#: ../../post_processing/metadata_editor.rst:222
 msgid ""
 "**Source**: this checkbox allows you to edit the original owner of the "
 "content. This field is limited to 32 characters."
@@ -900,7 +980,7 @@ msgstr ""
 "**Origen**: aquesta casella de selecció permet editar el propietari original "
 "del contingut. Aquest camp està limitat a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:219
+#: ../../post_processing/metadata_editor.rst:223
 msgid ""
 "**Copyright**: this checkbox allows you to edit the necessary copyright "
 "notice. This field is limited to 128 characters."
@@ -908,22 +988,22 @@ msgstr ""
 "**Copyright** aquesta casella de selecció permet editar les notes "
 "necessàries dels drets d'autor. Aquest camp està limitat a 128 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:225
+#: ../../post_processing/metadata_editor.rst:229
 msgid "The IPTC Credits View from Edit Metadata Tool"
 msgstr "La vista IPTC de les atribucions des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:230
-#: ../../post_processing/metadata_editor.rst:400
+#: ../../post_processing/metadata_editor.rst:234
+#: ../../post_processing/metadata_editor.rst:404
 msgid "Subjects"
 msgstr "Motius"
 
-#: ../../post_processing/metadata_editor.rst:232
+#: ../../post_processing/metadata_editor.rst:236
 msgid "This view supports editing of subject information about the item."
 msgstr ""
 "Aquesta vista permet l'edició de la informació del motiu quant a l'element."
 
 # skip-rule: t-acc_obe
-#: ../../post_processing/metadata_editor.rst:234
+#: ../../post_processing/metadata_editor.rst:238
 msgid ""
 "**Use structured definition of the subject matter**: this checkbox allows "
 "you to edit the `IPTC/NAA taxonomy subject codes <https://iptc.org/standards/"
@@ -941,7 +1021,7 @@ msgstr ""
 "**Usa una definició personalitzada** permet personalitzar els valors. Podreu "
 "afegir més d'una entrada a una llista de referència."
 
-#: ../../post_processing/metadata_editor.rst:235
+#: ../../post_processing/metadata_editor.rst:239
 msgid ""
 "**IPR**: this field is the Informative Provider Reference. I.P.R is a name "
 "registered with the IPTC/NAA, identifying the provider that provides an "
@@ -953,7 +1033,7 @@ msgstr ""
 "contingut. El valor predeterminat per a la IPR és «*IPTC*» si s'utilitza un "
 "codi de referència estàndard. Aquest camp està limitat a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:236
+#: ../../post_processing/metadata_editor.rst:240
 msgid ""
 "**Reference**: this field is the Subject Reference Number. Provides a "
 "numeric code to indicate the Subject Name plus optional Subject Matter and "
@@ -974,7 +1054,7 @@ msgstr ""
 "referència estàndard, aquestes llistes són amb la versió de referència de "
 "l'idioma anglès. Aquest camp està limitat a un codi de 8 dígits."
 
-#: ../../post_processing/metadata_editor.rst:237
+#: ../../post_processing/metadata_editor.rst:241
 msgid ""
 "**Name**: this field is the Subject Name. English language is used if you "
 "selected a standard IPTC/NAA reference code. This field is limited to 64 "
@@ -984,7 +1064,7 @@ msgstr ""
 "seleccioneu un codi de referència IPTC/NAA estàndard. Aquest camp està "
 "limitat a 64 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:238
+#: ../../post_processing/metadata_editor.rst:242
 msgid ""
 "**Matter**: this field is the Subject Matter Name. English language is used "
 "if you selected a standard IPTC/NAA reference code. This field is limited to "
@@ -994,7 +1074,7 @@ msgstr ""
 "l'idioma anglès si seleccioneu un codi de referència IPTC/NAA estàndard. "
 "Aquest camp està limitat a 64 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:239
+#: ../../post_processing/metadata_editor.rst:243
 msgid ""
 "**Details**: this field is the Subject Detail Name. English language is used "
 "if you selected a standard IPTC/NAA reference code. This field is limited to "
@@ -1004,22 +1084,22 @@ msgstr ""
 "l'idioma anglès si seleccioneu un codi de referència IPTC/NAA estàndard. "
 "Aquest camp està limitat a 64 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:245
+#: ../../post_processing/metadata_editor.rst:249
 msgid "The IPTC Subjects View from Edit Metadata Tool"
 msgstr "La vista IPTC dels motius des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:250
-#: ../../post_processing/metadata_editor.rst:411
+#: ../../post_processing/metadata_editor.rst:254
+#: ../../post_processing/metadata_editor.rst:415
 msgid "Keywords"
 msgstr "Paraules clau"
 
-#: ../../post_processing/metadata_editor.rst:252
+#: ../../post_processing/metadata_editor.rst:256
 msgid "This view supports editing of keywords relevant to the item."
 msgstr ""
 "Aquesta vista permet l'edició de les paraules clau rellevants per a "
 "l'element."
 
-#: ../../post_processing/metadata_editor.rst:254
+#: ../../post_processing/metadata_editor.rst:258
 msgid ""
 "The **Use information retrieval words** checkbox allows you to edit the "
 "keywords list used to define the content. A text field below allows you to "
@@ -1036,21 +1116,21 @@ msgstr ""
 "de la llista i el botó **Substitueix** canviarà l'element seleccionat amb el "
 "valor de la paraula clau editada."
 
-#: ../../post_processing/metadata_editor.rst:260
+#: ../../post_processing/metadata_editor.rst:264
 msgid "The IPTC Keywords View from Edit Metadata Tool"
 msgstr "La vista IPTC de les paraules clau des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:265
-#: ../../post_processing/metadata_editor.rst:422
+#: ../../post_processing/metadata_editor.rst:269
+#: ../../post_processing/metadata_editor.rst:426
 msgid "Categories"
 msgstr "Categories"
 
-#: ../../post_processing/metadata_editor.rst:267
+#: ../../post_processing/metadata_editor.rst:271
 msgid "This view supports editing of categories relevant to the item."
 msgstr ""
 "Aquesta vista permet l'edició de les categories rellevants per a l'element."
 
-#: ../../post_processing/metadata_editor.rst:269
+#: ../../post_processing/metadata_editor.rst:273
 msgid ""
 "The **Identify subject of content** checkbox allows you to edit the "
 "categories list used to classify the content. A text field on the right "
@@ -1061,7 +1141,7 @@ msgstr ""
 "de text a la dreta permet introduir un ID nou de categoria, limitat a 3 "
 "caràcters."
 
-#: ../../post_processing/metadata_editor.rst:271
+#: ../../post_processing/metadata_editor.rst:275
 msgid ""
 "The **Supplemental categories** checkbox on the bottom allows you to edit a "
 "new supplemental category of content. This field is limited to 32 "
@@ -1076,21 +1156,21 @@ msgstr ""
 "botó **Substitueix** canvia l'element seleccionat a la llista amb els valors "
 "editats."
 
-#: ../../post_processing/metadata_editor.rst:277
+#: ../../post_processing/metadata_editor.rst:281
 msgid "The IPTC Categories View from Edit Metadata Tool"
 msgstr "La vista IPTC de les categories des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:280
-#: ../../post_processing/metadata_editor.rst:433
+#: ../../post_processing/metadata_editor.rst:284
+#: ../../post_processing/metadata_editor.rst:437
 msgid "Status"
 msgstr "Estat"
 
-#: ../../post_processing/metadata_editor.rst:282
-#: ../../post_processing/metadata_editor.rst:435
+#: ../../post_processing/metadata_editor.rst:286
+#: ../../post_processing/metadata_editor.rst:439
 msgid "This view supports editing of workflow information."
 msgstr "Aquesta vista permet l'edició de la informació del flux de treball."
 
-#: ../../post_processing/metadata_editor.rst:284
+#: ../../post_processing/metadata_editor.rst:288
 msgid ""
 "**Title**: this checkbox allows you to edit the shorthand reference of "
 "content. This field is limited to 64 characters."
@@ -1098,7 +1178,7 @@ msgstr ""
 "**Títol**: aquesta casella de selecció permet editar la referència curta del "
 "contingut. Aquest camp està limitat a 64 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:285
+#: ../../post_processing/metadata_editor.rst:289
 msgid ""
 "**Edit Status**: this checkbox allows you to edit the title of content "
 "status. This field is limited to 64 characters."
@@ -1106,7 +1186,7 @@ msgstr ""
 "**Estat d'edició**: aquesta casella de selecció permet editar el títol de "
 "l'estat del contingut. Aquest camp està limitat a 64 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:286
+#: ../../post_processing/metadata_editor.rst:290
 msgid ""
 "**Job Identifier**: this checkbox allows you to edit the string that "
 "identifies content that recurs. This field is limited to 32 characters."
@@ -1115,7 +1195,7 @@ msgstr ""
 "cadena que identifica contingut que es repeteix. Aquest camp està limitat a "
 "32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:287
+#: ../../post_processing/metadata_editor.rst:291
 msgid ""
 "**Special Instructions**: this checkbox allows you to edit the editorial "
 "usage instructions. This field is limited to 256 characters."
@@ -1123,21 +1203,21 @@ msgstr ""
 "**Instruccions especials**: aquesta casella de selecció permet editar les "
 "instruccions d'ús editorial. Aquest camp està limitat a 256 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:293
+#: ../../post_processing/metadata_editor.rst:297
 msgid "The IPTC Status View from Edit Metadata Tool"
 msgstr "La vista IPTC de l'estat des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:296
-#: ../../post_processing/metadata_editor.rst:449
+#: ../../post_processing/metadata_editor.rst:300
+#: ../../post_processing/metadata_editor.rst:453
 msgid "Properties"
 msgstr "Propietats"
 
-#: ../../post_processing/metadata_editor.rst:298
-#: ../../post_processing/metadata_editor.rst:451
+#: ../../post_processing/metadata_editor.rst:302
+#: ../../post_processing/metadata_editor.rst:455
 msgid "This view supports editing of workflow properties."
 msgstr "Aquesta vista permet l'edició de les propietats del flux de treball."
 
-#: ../../post_processing/metadata_editor.rst:300
+#: ../../post_processing/metadata_editor.rst:304
 msgid ""
 "**Release date** and **Release time**: these checkboxes allow you to edit "
 "the earliest intended usable date, time, and zone of intellectual content. "
@@ -1152,7 +1232,7 @@ msgstr ""
 "al costat dret per a restablir la marca de temps a la data actual de "
 "l'ordinador."
 
-#: ../../post_processing/metadata_editor.rst:301
+#: ../../post_processing/metadata_editor.rst:305
 msgid ""
 "**Expiration date** and **Expiration time**: these checkboxes allow you to "
 "edit the latest intended usable date, time, and zone of intellectual "
@@ -1166,7 +1246,7 @@ msgstr ""
 "part inferior per a seleccionar la marca de temps i el botó al costat dret "
 "per a restablir la marca de temps a la data actual de l'ordinador."
 
-#: ../../post_processing/metadata_editor.rst:302
+#: ../../post_processing/metadata_editor.rst:306
 msgid ""
 "**Language**: this checkbox allows you to select the language used by the "
 "content."
@@ -1174,8 +1254,8 @@ msgstr ""
 "**Idioma**: aquesta casella de selecció permet seleccionar l'idioma d'origen "
 "utilitzat pel contingut."
 
-#: ../../post_processing/metadata_editor.rst:303
-#: ../../post_processing/metadata_editor.rst:454
+#: ../../post_processing/metadata_editor.rst:307
+#: ../../post_processing/metadata_editor.rst:458
 msgid ""
 "**Priority**: this checkbox allows you to select the editorial urgency of "
 "content. Possible values are **0: None**, **1: high**, **2**, **3**, **4**, "
@@ -1186,7 +1266,7 @@ msgstr ""
 "**2**, **3**, **4**, **5: normal**, **6**, **7**, **8: baixa** i **9: "
 "definida per l'usuari**."
 
-#: ../../post_processing/metadata_editor.rst:304
+#: ../../post_processing/metadata_editor.rst:308
 msgid ""
 "**Cycle**: this checkbox allows you to select the editorial cycle of "
 "content. Possible values are **Morning**, **Afternoon**, and **Evening**."
@@ -1194,7 +1274,7 @@ msgstr ""
 "**Cicle**: aquesta casella de selecció permet seleccionar el cicle editorial "
 "del contingut. Els valors possibles són **Matí**, **Tarda** i **Nit**."
 
-#: ../../post_processing/metadata_editor.rst:305
+#: ../../post_processing/metadata_editor.rst:309
 msgid ""
 "**Type**: this checkbox allows you to select the content type. Possible "
 "values are **News**, **Data**, and **Advisory**. On the right you can edit "
@@ -1206,7 +1286,7 @@ msgstr ""
 "**Assessorament**. A la dreta podreu editar la descripció del tipus "
 "editorial del contingut. Aquest camp està limitat a 64 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:306
+#: ../../post_processing/metadata_editor.rst:310
 msgid ""
 "**Attribute**: this checkbox allows you to select the editorial attributes "
 "of content and to edit the editorial attribute descriptions. Multiple "
@@ -1217,7 +1297,7 @@ msgstr ""
 "editorials del contingut i editar-ne les descripcions. Es poden afegir a la "
 "llista múltiples entrades. Una descripció està limitada a 64 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:307
+#: ../../post_processing/metadata_editor.rst:311
 msgid ""
 "**Reference**: this checkbox allows you to edit the original content "
 "transmission reference. This field is limited to 32 characters."
@@ -1226,19 +1306,19 @@ msgstr ""
 "la transmissió del contingut original. Aquest camp està limitat a 32 "
 "caràcters."
 
-#: ../../post_processing/metadata_editor.rst:313
+#: ../../post_processing/metadata_editor.rst:317
 msgid "The IPTC Properties View from Edit Metadata Tool"
 msgstr "La vista IPTC de les propietats des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:316
+#: ../../post_processing/metadata_editor.rst:320
 msgid "Envelope"
 msgstr "Sobre"
 
-#: ../../post_processing/metadata_editor.rst:318
+#: ../../post_processing/metadata_editor.rst:322
 msgid "This view supports editing of editorial details."
 msgstr "Aquesta vista permet l'edició dels detalls de l'editorial."
 
-#: ../../post_processing/metadata_editor.rst:320
+#: ../../post_processing/metadata_editor.rst:324
 msgid ""
 "**Destination**: this checkbox allows you to edit the envelope destination. "
 "This field is limited to 1024 characters."
@@ -1246,7 +1326,7 @@ msgstr ""
 "**Destinació**: aquesta casella de selecció permet editar la destinació del "
 "sobre. Aquest camp està limitat a 1024 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:321
+#: ../../post_processing/metadata_editor.rst:325
 msgid ""
 "**U.N.O ID**: this checkbox allows you to edit the Unique Name of Object "
 "identifier. This field is limited to 80 characters."
@@ -1254,7 +1334,7 @@ msgstr ""
 "**U.N.O. ID**: aquesta casella de selecció permet editar l'identificador de "
 "Nom Únic d'Objecte. Aquest camp està limitat a 80 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:322
+#: ../../post_processing/metadata_editor.rst:326
 msgid ""
 "**Product ID**: this checkbox allows you to edit the product identifier. "
 "This field is limited to 32 characters."
@@ -1262,7 +1342,7 @@ msgstr ""
 "**ID del producte**: aquesta casella de selecció permet editar "
 "l'identificador del producte. Aquest camp està limitat a 32 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:323
+#: ../../post_processing/metadata_editor.rst:327
 msgid ""
 "**Service ID**: this checkbox allows you to edit the service identifier. "
 "This field is limited to 10 characters."
@@ -1270,7 +1350,7 @@ msgstr ""
 "**ID del servei**: aquesta casella de selecció permet editar l'identificador "
 "del servei. Aquest camp està limitat a 10 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:324
+#: ../../post_processing/metadata_editor.rst:328
 msgid ""
 "**Envelope ID**: this checkbox allows you to edit the envelope identifier. "
 "This field is limited to 8 characters."
@@ -1278,7 +1358,7 @@ msgstr ""
 "**ID del sobre**: aquesta casella de selecció permet editar l'identificador "
 "del sobre. Aquest camp està limitat a 8 caràcters."
 
-#: ../../post_processing/metadata_editor.rst:325
+#: ../../post_processing/metadata_editor.rst:329
 msgid ""
 "**Priority**: this checkbox allows you to select the envelope urgency. "
 "Possible values are **0: None**, **1: high**, **2**, **3**, **4**, **5: "
@@ -1289,7 +1369,7 @@ msgstr ""
 "**4**, **5: normal**, **6**, **7**, **8: baixa** i **9: definida per "
 "l'usuari**."
 
-#: ../../post_processing/metadata_editor.rst:326
+#: ../../post_processing/metadata_editor.rst:330
 msgid ""
 "**Format**: this checkbox allows you to select the envelope file format."
 msgstr ""
@@ -1297,7 +1377,7 @@ msgstr ""
 "del sobre."
 
 # skip-rule: t-sc-checkbox
-#: ../../post_processing/metadata_editor.rst:327
+#: ../../post_processing/metadata_editor.rst:331
 msgid ""
 "**Send date** and **Send time**: these checkboxes allows you to edit the "
 "date, time, and zone when the service sent the material usable. Use the "
@@ -1310,15 +1390,15 @@ msgstr ""
 "per a seleccionar la marca de temps i el botó al costat dret per a restablir "
 "la marca de temps a la data actual de l'ordinador."
 
-#: ../../post_processing/metadata_editor.rst:333
+#: ../../post_processing/metadata_editor.rst:337
 msgid "The IPTC Envelope View from Edit Metadata Tool"
 msgstr "La vista IPTC del sobre des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:338
+#: ../../post_processing/metadata_editor.rst:342
 msgid "XMP Tab"
 msgstr "La pestanya XMP"
 
-#: ../../post_processing/metadata_editor.rst:340
+#: ../../post_processing/metadata_editor.rst:344
 msgid ""
 "The sections available in this tab group XMP information which are an "
 "evolution of IPTC. XMP removes the limitations of text size and introduce "
@@ -1333,7 +1413,7 @@ msgstr ""
 "existeix en l'estàndard XMP. XMP també introdueix camps nous en altres "
 "seccions."
 
-#: ../../post_processing/metadata_editor.rst:344
+#: ../../post_processing/metadata_editor.rst:348
 msgid ""
 "The XMP field supporting alternative-language features can use the :ref:"
 "`online translator capability <localize_settings>` from digiKam to "
@@ -1343,13 +1423,13 @@ msgstr ""
 "ref:`capacitat de traducció en línia <localize_settings>` del digiKam per a "
 "internacionalitzar automàticament les cadenes."
 
-#: ../../post_processing/metadata_editor.rst:351
+#: ../../post_processing/metadata_editor.rst:355
 msgid "**Headline**: this checkbox allows you to edit the content synopsis."
 msgstr ""
 "**Titular**: aquesta casella de selecció permet editar la sinopsi del "
 "contingut."
 
-#: ../../post_processing/metadata_editor.rst:352
+#: ../../post_processing/metadata_editor.rst:356
 msgid ""
 "**Caption**: this checkbox allows you to edit the content descriptions. The "
 "default caption alternative-language value can be synchronized with the "
@@ -1360,7 +1440,7 @@ msgstr ""
 "es pot sincronitzar amb **Sincronitza la secció de comentaris JFIF** i "
 "**Sincronitza el comentari Exif**."
 
-#: ../../post_processing/metadata_editor.rst:353
+#: ../../post_processing/metadata_editor.rst:357
 msgid ""
 "**Caption Writer**: this checkbox allows you to edit the names of the "
 "caption authors."
@@ -1368,7 +1448,7 @@ msgstr ""
 "**Autor de la llegenda**: aquesta casella de selecció permet editar els noms "
 "dels autors de la llegenda."
 
-#: ../../post_processing/metadata_editor.rst:354
+#: ../../post_processing/metadata_editor.rst:358
 msgid ""
 "**Copyright**: this checkbox allows you to edit the necessary copyright "
 "notices. The default copyright alternative-language value can be "
@@ -1378,7 +1458,7 @@ msgstr ""
 "d'autor necessàries. El valor d'idioma alternatiu predeterminat per als "
 "drets d'autor es pot sincronitzar amb el **Copyright Exif**."
 
-#: ../../post_processing/metadata_editor.rst:355
+#: ../../post_processing/metadata_editor.rst:359
 msgid ""
 "**Right Usage Terms**: this checkbox allows you to edit the instructions on "
 "how the resource can be legally used."
@@ -1386,11 +1466,11 @@ msgstr ""
 "**Clàusules del dret d'ús**: aquesta casella de selecció permet editar les "
 "instruccions sobre com es pot utilitzar legalment el recurs."
 
-#: ../../post_processing/metadata_editor.rst:361
+#: ../../post_processing/metadata_editor.rst:365
 msgid "The XMP Content View from Edit Metadata Tool"
 msgstr "La vista XMP del contingut des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:368
+#: ../../post_processing/metadata_editor.rst:372
 msgid ""
 "**Digitization date**: this checkbox allows you to edit the date and zone of "
 "the digital representation. Use the calendar editor widget on the bottom to "
@@ -1403,21 +1483,30 @@ msgstr ""
 "al costat dret per a restablir la marca de temps a la data actual de "
 "l'ordinador."
 
-#: ../../post_processing/metadata_editor.rst:369
+#: ../../post_processing/metadata_editor.rst:373
+#| msgid ""
+#| "**Creation date**: this checkbox allows you to edit the date and zone of "
+#| "the intellectual content. Use the calendar editor widget on the bottom to "
+#| "select the time-stamp and the button on the right side to reset time-"
+#| "stamp to the current computer date. These values can be synchronized with "
+#| "the **Exif Creation date**."
 msgid ""
 "**Creation date**: this checkbox allows you to edit the date and zone of the "
 "intellectual content. Use the calendar editor widget on the bottom to select "
 "the time-stamp and the button on the right side to reset time-stamp to the "
-"current computer date. These values can be synchronized with the **Exif "
-"Creation date**."
+"current computer date. When the **Sync Exif creation date** check box is "
+"checked, this date is also copied to the Exif creation date (``Exif.Image."
+"DateTime``), without the time zone."
 msgstr ""
 "**Data de creació**: aquesta casella de selecció permet editar la data i "
 "zona del contingut intel·lectual. Utilitzeu el giny de l'editor de calendari "
 "a la part inferior per a seleccionar la marca de temps i el botó al costat "
-"dret per a restablir la marca de temps a la data actual de l'ordinador. "
-"Aquests valors es poden **Sincronitza la data de creació Exif**."
+"dret per a restablir la marca de temps a la data actual de l'ordinador. Quan "
+"es marca la casella de selecció **Sincronitza la data de creació Exif**, "
+"aquesta data també es copia a la data de creació Exif "
+"(``Exif.Image.DateTime``), sense fus horari."
 
-#: ../../post_processing/metadata_editor.rst:370
+#: ../../post_processing/metadata_editor.rst:374
 msgid ""
 "**Video date**: this checkbox allows you to edit the date and zone of the "
 "video intellectual content. Use the calendar editor widget on the bottom to "
@@ -1430,13 +1519,13 @@ msgstr ""
 "al costat dret per a restablir la marca de temps a la data actual de "
 "l'ordinador."
 
-#: ../../post_processing/metadata_editor.rst:371
+#: ../../post_processing/metadata_editor.rst:375
 msgid "**City**: this checkbox allows you to edit the city of content origin."
 msgstr ""
 "**Ciutat**: aquesta casella de selecció permet editar la ciutat d'origen del "
 "contingut."
 
-#: ../../post_processing/metadata_editor.rst:372
+#: ../../post_processing/metadata_editor.rst:376
 msgid ""
 "**Sublocation**: this checkbox allows you to edit the content location "
 "within city."
@@ -1444,7 +1533,7 @@ msgstr ""
 "**Sublocalització**: aquesta casella de selecció permet editar la "
 "localització del contingut dins la ciutat."
 
-#: ../../post_processing/metadata_editor.rst:373
+#: ../../post_processing/metadata_editor.rst:377
 msgid ""
 "**State/Province**: this checkbox allows you to edit the Province or State "
 "of content origin."
@@ -1452,16 +1541,16 @@ msgstr ""
 "**Estat/província**: aquesta casella de selecció permet editar la província "
 "o estat d'origen del contingut."
 
-#: ../../post_processing/metadata_editor.rst:380
+#: ../../post_processing/metadata_editor.rst:384
 msgid "The XMP Origin View from Edit Metadata Tool"
 msgstr "La vista XMP de l'origen des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:385
+#: ../../post_processing/metadata_editor.rst:389
 msgid "This view supports editing of copyright information about the item."
 msgstr ""
 "Aquesta vista permet l'edició de la informació del copyright de l'element."
 
-#: ../../post_processing/metadata_editor.rst:387
+#: ../../post_processing/metadata_editor.rst:391
 msgid ""
 "**Creator**: this checkbox allows you to edit the names of content creators. "
 "Multiple text entries can be appended to the list. The default creator "
@@ -1472,7 +1561,7 @@ msgstr ""
 "valor predeterminat de l'idioma alternatiu del creador es pot sincronitzar "
 "amb **Sincronitza l'artista Exif**."
 
-#: ../../post_processing/metadata_editor.rst:388
+#: ../../post_processing/metadata_editor.rst:392
 msgid ""
 "**Creator Title**: this checkbox allows you to edit the titles of content "
 "creators. Multiple text entries can be appended to the list."
@@ -1481,7 +1570,7 @@ msgstr ""
 "dels creadors de contingut. Es poden afegir a la llista múltiples entrades "
 "de text."
 
-#: ../../post_processing/metadata_editor.rst:389
+#: ../../post_processing/metadata_editor.rst:393
 msgid ""
 "**Contact**: this options group allows you to edit the properties of the "
 "person or organization to contact. Available values are **E-mail**, **URL**, "
@@ -1493,24 +1582,24 @@ msgstr ""
 "electrònic**, **URL**, **Telèfon**, **Adreça**, **Codi postal**, **Ciutat**, "
 "**Estat/província** i **País**."
 
-#: ../../post_processing/metadata_editor.rst:390
+#: ../../post_processing/metadata_editor.rst:394
 msgid "**Credit**: this checkbox allows you to edit the content provider."
 msgstr ""
 "**Atribució**: aquesta casella de selecció permet editar el proveïdor del "
 "contingut."
 
-#: ../../post_processing/metadata_editor.rst:391
+#: ../../post_processing/metadata_editor.rst:395
 msgid ""
 "**Source**: this checkbox allows you to edit the original owner of content."
 msgstr ""
 "**Origen**: aquesta casella de selecció permet editar el propietari original "
 "del contingut."
 
-#: ../../post_processing/metadata_editor.rst:397
+#: ../../post_processing/metadata_editor.rst:401
 msgid "The XMP Credits View from Edit Metadata Tool"
 msgstr "La vista XMP de les atribucions des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:402
+#: ../../post_processing/metadata_editor.rst:406
 msgid ""
 "This view supports editing of subject information about the item. It's "
 "identical to the :ref:`IPTC Subjects <iptc_subjects>` section, but with no "
@@ -1520,11 +1609,11 @@ msgstr ""
 "idèntica a la secció :ref:`IPTC dels motius <iptc_subjects>`, però sense "
 "limitacions de mida de cadena."
 
-#: ../../post_processing/metadata_editor.rst:408
+#: ../../post_processing/metadata_editor.rst:412
 msgid "The XMP Subjects View from Edit Metadata Tool"
 msgstr "La vista XMP dels motius des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:413
+#: ../../post_processing/metadata_editor.rst:417
 msgid ""
 "This view supports editing of keywords relevant to the item. It's identical "
 "to the :ref:`IPTC Keywords <iptc_keywords>` section, but with no limitations "
@@ -1534,11 +1623,11 @@ msgstr ""
 "És idèntica a la secció :ref:`IPTC de les paraules clau <iptc_keywords>`, "
 "però sense limitacions de mida de cadena."
 
-#: ../../post_processing/metadata_editor.rst:419
+#: ../../post_processing/metadata_editor.rst:423
 msgid "The XMP Keywords View from Edit Metadata Tool"
 msgstr "La vista XMP de les paraules clau des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:424
+#: ../../post_processing/metadata_editor.rst:428
 msgid ""
 "This view supports editing of categories relevant to the item. It's "
 "identical to the :ref:`IPTC Categories <iptc_categories>` section, but with "
@@ -1548,11 +1637,11 @@ msgstr ""
 "idèntica a la secció :ref:`IPTC de les categories <iptc_categories>`, però "
 "sense limitacions de mida de cadena."
 
-#: ../../post_processing/metadata_editor.rst:430
+#: ../../post_processing/metadata_editor.rst:434
 msgid "The XMP Categories View from Edit Metadata Tool"
 msgstr "La vista XMP de les categories des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:437
+#: ../../post_processing/metadata_editor.rst:441
 msgid ""
 "**Title**: this checkbox allows you to edit the shorthand references of "
 "content."
@@ -1560,7 +1649,7 @@ msgstr ""
 "**Títol**: aquesta casella de selecció permet editar les referències curtes "
 "per al contingut."
 
-#: ../../post_processing/metadata_editor.rst:438
+#: ../../post_processing/metadata_editor.rst:442
 msgid ""
 "**Nickname**: this checkbox allows you to edit the short informal name for "
 "the resource."
@@ -1568,7 +1657,7 @@ msgstr ""
 "**Sobrenom**: aquesta casella de selecció permet editar el nom curt informal "
 "del recurs."
 
-#: ../../post_processing/metadata_editor.rst:439
+#: ../../post_processing/metadata_editor.rst:443
 msgid ""
 "**Identifiers**: this checkbox allows you to edit the strings that identify "
 "content that recurs. Multiple text entries can be appended to the list."
@@ -1577,7 +1666,7 @@ msgstr ""
 "que identifiquen el contingut que es repeteix. Es poden afegir a la llista "
 "múltiples entrades de text."
 
-#: ../../post_processing/metadata_editor.rst:440
+#: ../../post_processing/metadata_editor.rst:444
 msgid ""
 "**Special Instructions**: this checkbox allows you to edit the editorial "
 "usage instructions."
@@ -1585,11 +1674,11 @@ msgstr ""
 "**Instruccions especials**: aquesta casella de selecció permet editar les "
 "instruccions d'ús editorial."
 
-#: ../../post_processing/metadata_editor.rst:446
+#: ../../post_processing/metadata_editor.rst:450
 msgid "The XMP Status View from Edit Metadata Tool"
 msgstr "La vista XMP de l'estat des de l'eina Edita les metadades"
 
-#: ../../post_processing/metadata_editor.rst:453
+#: ../../post_processing/metadata_editor.rst:457
 msgid ""
 "**Language**: this checkbox allows you to select the languages used by the "
 "content. Multiple text entries can be appended to the list."
@@ -1598,7 +1687,7 @@ msgstr ""
 "utilitzats pel contingut. Es poden afegir a la llista múltiples entrades de "
 "text."
 
-#: ../../post_processing/metadata_editor.rst:455
+#: ../../post_processing/metadata_editor.rst:459
 msgid ""
 "**Scene**: this checkbox allows you to select the scenes type of the "
 "content. Multiple values can be appended to the list."
@@ -1606,7 +1695,7 @@ msgstr ""
 "**Escena**: aquesta casella de selecció permet seleccionar el tipus "
 "d'escenes del contingut. Es poden afegir a la llista valors múltiples."
 
-#: ../../post_processing/metadata_editor.rst:456
+#: ../../post_processing/metadata_editor.rst:460
 msgid ""
 "**Type**: this checkbox allows you to select the content types. Multiple "
 "values can be appended to the list."
@@ -1614,7 +1703,7 @@ msgstr ""
 "**Tipus**: aquesta casella de selecció permet seleccionar els tipus del "
 "contingut. Es poden afegir a la llista valors múltiples."
 
-#: ../../post_processing/metadata_editor.rst:457
+#: ../../post_processing/metadata_editor.rst:461
 msgid ""
 "**Attribute**: this checkbox allows you to select the editorial attributes "
 "of content and to edit the editorial attribute descriptions. Multiple "
@@ -1624,7 +1713,7 @@ msgstr ""
 "editorials del contingut i editar-ne les descripcions. Es poden afegir a la "
 "llista múltiples entrades."
 
-#: ../../post_processing/metadata_editor.rst:458
+#: ../../post_processing/metadata_editor.rst:462
 msgid ""
 "**Reference**: this checkbox allows you to edit the original content "
 "transmission reference."
@@ -1632,6 +1721,18 @@ msgstr ""
 "**Referència**: aquesta casella de selecció permet editar la referència de "
 "la transmissió del contingut original."
 
-#: ../../post_processing/metadata_editor.rst:464
+#: ../../post_processing/metadata_editor.rst:468
 msgid "The XMP Properties View from Edit Metadata Tool"
 msgstr "La vista XMP de les propietats des de l'eina Edita les metadades"
+
+#~ msgid ""
+#~ "digiKam allows you to synchronize some specific metadata entries from one "
+#~ "chunk to another. For example, comments are available in Exif, IPTC, and "
+#~ "XMP as separate entries. Mark the **Sync...** check boxes corresponding "
+#~ "to the entries you wish to copy from one format to another."
+#~ msgstr ""
+#~ "El digiKam permet sincronitzar algunes entrades de metadades específiques "
+#~ "des d'un fragment a un altre. Per exemple, els comentaris que es troben "
+#~ "disponibles a l'Exif, IPTC i XMP en entrades separades. Marqueu les "
+#~ "caselles de selecció **Sincronitza...** corresponents a les entrades que "
+#~ "voleu copiar d'un format a l'altre."

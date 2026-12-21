@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 02:37+0000\n"
+"POT-Creation-Date: 2026-12-23 02:53+0000\n"
 "PO-Revision-Date: 2023-01-05 00:40+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -82,7 +82,8 @@ msgid ""
 "The **Map** tab on the Right Sidebar, described in this section, shows a map "
 "with a marker or a thumbnail to indicate the GPS location of the selected "
 "image. The map display is purely informative. The GPS coordinates are "
-"displayed below the map, along with the time the image was taken."
+"displayed below the map, along with the time the image was taken, when a "
+"single image is selected."
 msgstr ""
 
 #: ../../right_sidebar/maps_view.rst:42
@@ -95,7 +96,11 @@ msgid ""
 "section <mapsearch_view>`. Clicking on the navigation control's arrow "
 "buttons moves the map frame north/south or east/west. You can also move the "
 "map frame by using the keyboard arrow keys, or by clicking and dragging on "
-"the map."
+"the map. The available map backends and map styles, and their different "
+"maximum zoom levels, are described in the :ref:`Geolocation Map "
+"<geoeditor_map>` section: if the map cannot be zoomed in any further, switch "
+"the map style, for example to OpenStreetMap, with the **Map Settings** "
+"button at the left end of the row of buttons under the map."
 msgstr ""
 
 #: ../../right_sidebar/maps_view.rst:46
@@ -124,25 +129,36 @@ msgstr ""
 
 #: ../../right_sidebar/maps_view.rst:52
 msgid ""
-"The lock icon |lock_map| will freeze the map. The map will no longer "
-"automatically be moved when a photo is selected, and so may not be focused "
-"on the GPS points of the selected images."
+"The lock icon |lock_map| will freeze the map. While the map is unlocked, it "
+"automatically recenters on the GPS position of the images when the selection "
+"changes. Once locked, the map will no longer automatically be moved when a "
+"photo is selected, and so may not be focused on the GPS points of the "
+"selected images."
 msgstr ""
 
 #: ../../right_sidebar/maps_view.rst:54
 msgid ""
-"The copy icon |copy|, on the next line, will copy the coordinates of the "
-"current image position in the map to the clipboard as plain text."
+"The copy icon |copy|, on the next line, copies the GPS coordinates of the "
+"current image to the clipboard as plain text, as decimal latitude and "
+"longitude separated by a comma, for example ``48.858370, 2.294481``."
 msgstr ""
 
 #: ../../right_sidebar/maps_view.rst:56
+msgid ""
+"The coordinates below the map and the copy icon are only available when a "
+"single image with GPS data is selected (for a grouped image, the coordinates "
+"of the group leader are used). When several images are selected, no "
+"coordinates are displayed and the copy icon is disabled."
+msgstr ""
+
+#: ../../right_sidebar/maps_view.rst:58
 msgid ""
 "Different map services can be selected from the drop-down field under the "
 "line of buttons. Choose a map service and then click the **See more "
 "information on the Internet** button to the right."
 msgstr ""
 
-#: ../../right_sidebar/maps_view.rst:58
+#: ../../right_sidebar/maps_view.rst:60
 msgid ""
 "The displayed positioning data are stored in the image's Exif tags if the "
 "option :menuselection:`Settings --> Configure digikam... --> Metadata page --"

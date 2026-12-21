@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 02:37+0000\n"
-"PO-Revision-Date: 2026-12-02 16:18+0100\n"
+"POT-Creation-Date: 2026-12-23 02:53+0000\n"
+"PO-Revision-Date: 2026-12-23 07:21+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
-"%100==4 ? 3 : 0);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0);\n"
 "X-Generator: Poedit 3.10\n"
 
 #: ../../geolocation_editor/geoeditor_map.rst:-1
@@ -98,8 +98,8 @@ msgstr ""
 "Urejevalnik geolokacije lahko uporabite za dodajanje ali urejanje koordinat "
 "GPS, shranjenih v metapodatkih slike. Geografski podatki so shranjeni na "
 "sliki kot oznake Exif, lokacija pa je lahko prikazana v notranjem ali "
-"zunanjem zemljevidu brskalnika. Urejevalnik geolokacije ponuja tudi orodje :"
-"ref:`Obratno geokodiranje <geoeditor_reverse>`."
+"zunanjem zemljevidu brskalnika. Urejevalnik geolokacije ponuja tudi "
+"orodje :ref:`Obratno geokodiranje <geoeditor_reverse>`."
 
 #: ../../geolocation_editor/geoeditor_map.rst:56
 msgid ""
@@ -108,10 +108,10 @@ msgid ""
 "(Windows), :kbd:`⌘⇧G` (macOS). It requires at least one image to be "
 "selected, otherwise it will not open."
 msgstr ""
-"Urejevalnik geolokacije lahko odprete z vnosom v meniju :menuselection:"
-"`Element --> Uredi geolokacijo` ali s pritiskom na :kbd:`Ctrl+Shift+G` "
-"(Linux), :kbd:`Ctrl+Shift+G` (Windows), :kbd:`⌘⇧G` (macOS). Zahtevano je, da "
-"izberete vsaj eno sliko, sicer se ne bo odprla."
+"Urejevalnik geolokacije lahko odprete z vnosom v "
+"meniju :menuselection:`Element --> Uredi geolokacijo` ali s pritiskom "
+"na :kbd:`Ctrl+Shift+G` (Linux), :kbd:`Ctrl+Shift+G` (Windows), :kbd:`⌘⇧G` "
+"(macOS). Zahtevano je, da izberete vsaj eno sliko, sicer se ne bo odprla."
 
 #: ../../geolocation_editor/geoeditor_map.rst:62
 msgid ""
@@ -212,28 +212,81 @@ msgstr "Tik pod zemljevidom najdete vrsto gumbov. Od leve proti desni imamo:"
 
 #: ../../geolocation_editor/geoeditor_map.rst:89
 msgid ""
-"The **Map Settings** button |map_settings| opens a small menu which allows "
-"you to choose between OpenStreeMap and Off-line Maps, and depending on that "
-"choice to choose the kind of map you want to use. Furthermore, you can "
-"select the projection (**Spherical**, **Mercator**, **Equi-Rectangular**) "
-"and you can display a few additional tools like compass and scale on the map."
+"The **Map Settings** button |map_settings|, the first button at the left of "
+"the row, opens the map configuration menu. The menu is organized in the "
+"following sections: the **map backend**, the **map style** and the "
+"**projection** used to render the globe on the screen (**Spherical**, "
+"**Mercator**, **Equi-Rectangular**), plus a few display options like the "
+"compass and the scale on the map. The selected backend, map style and "
+"projection are remembered for the next sessions."
 msgstr ""
-"Gumb **Nastavitve zemljevida** |map_settings| odpre majhen meni, ki vam "
-"omogoča izbiro med OpenStreeMap in zemljevidi brez povezave ter glede na to "
-"izbiro, da izberete vrsto zemljevida, ki ga želite uporabiti. Poleg tega "
-"lahko izberete projekcijo (**Sferično**, **Mercatorjevo**, **Ekvidistantno "
-"cilindrično**) in na zemljevidu lahko prikažete nekaj dodatnih orodij, kot "
-"sta kompas in merilo."
+"Gumb **Nastavitve zemljevida** |map_settings|, ki je prvi gumb na levi "
+"strani vrstice, odpre meni za konfiguracijo zemljevida. Meni je razdeljen na "
+"naslednje razdelke: **zaledni sistem zemljevida**, **slog zemljevida** in "
+"**projekcija**, uporabljena za prikaz globusa na zaslonu (**sferična**, "
+"**Mercatorjeva**, **ekvirektangularna**), ter nekatere možnosti prikaza, kot "
+"sta kompas in merilo na zemljevidu. Izbrani zaledni sistem, slog zemljevida "
+"in projekcija se shranijo za prihodnje seje."
 
 #: ../../geolocation_editor/geoeditor_map.rst:91
+msgid ""
+"The **map backend** is the engine that renders the map. **Marble Virtual "
+"Globe** is the default: the map is rendered locally on your computer by the "
+"Marble library and works without an internet connection. **Google Maps** "
+"uses the online Google Maps service and requires an internet connection."
+msgstr ""
+"**Zaledje zemljevida** (map backend) je mehanizem, ki izrisuje zemljevid. "
+"Privzeta možnost je **Marble Virtual Globe**: zemljevid se izrisuje lokalno "
+"na vašem računalniku s pomočjo knjižnice Marble in deluje brez internetne "
+"povezave. **Google Maps** uporablja spletno storitev Google Maps in zahteva "
+"internetno povezavo."
+
+#: ../../geolocation_editor/geoeditor_map.rst:93
+msgid ""
+"The **map style**, available with the Marble Virtual Globe backend, is the "
+"kind of map that is drawn: **Atlas map** is a topographic relief map of the "
+"Earth, **Satellite map** is a satellite imagery map, and **OpenStreetMap** "
+"and **OpenStreetMap (Vector)** are street-level maps rendered from the "
+"OpenStreetMap data. Additional themes provided by Marble are listed in the "
+"**Other Marble Themes** sub-menu."
+msgstr ""
+"**Slog zemljevida**, ki je na voljo v zaledju virtualnega globusa Marble, "
+"določa način izrisa zemljevida: **Atlas** je topografski reliefni zemljevid "
+"Zemlje, **Satelitski zemljevid** prikazuje satelitske posnetke, "
+"**OpenStreetMap** in **OpenStreetMap (vektorski)** pa sta zemljevida na "
+"ravni ulic, izrisana na podlagi podatkov OpenStreetMap. Dodatne teme, ki jih "
+"ponuja Marble, so navedene v podmeniju **Druge teme Marble**."
+
+#: ../../geolocation_editor/geoeditor_map.rst:97
+msgid ""
+"Each map style covers the Earth with its own level of detail and has its own "
+"maximum zoom level. The Atlas map and the Satellite map are global maps "
+"which stop at a regional scale: they cannot be zoomed in to city or street "
+"level. The OpenStreetMap styles provide the highest level of detail and can "
+"be zoomed in until individual streets and buildings are visible. If zooming "
+"in does not show any more detail, the current map style has reached its "
+"maximum level of detail: switch to another style, for example OpenStreetMap, "
+"with the **Map Settings** button |map_settings|."
+msgstr ""
+"Vsak slog zemljevida prikazuje Zemljo z določeno stopnjo podrobnosti in ima "
+"svojo najvišjo raven povečave. Zemljevida »Atlas« in »Satelit« sta globalna "
+"zemljevida, ki sta omejena na regionalno raven; ni ju mogoče povečati do "
+"ravni mesta ali ulice. Slogi OpenStreetMap ponujajo največ podrobnosti in "
+"jih je mogoče povečati tako, da so vidne posamezne ulice in zgradbe. Če se s "
+"povečevanjem ne prikažejo dodatne podrobnosti, to pomeni, da je trenutni "
+"slog zemljevida dosegel svojo najvišjo raven podrobnosti. V tem primeru "
+"preklopite na drug slog, na primer OpenStreetMap, z uporabo gumba "
+"**Nastavitve zemljevida** |map_settings|."
+
+#: ../../geolocation_editor/geoeditor_map.rst:99
 msgid "The **Zoom In** button |zoom_in|."
 msgstr "Gumb **Povečaj** |zoom_in|."
 
-#: ../../geolocation_editor/geoeditor_map.rst:93
+#: ../../geolocation_editor/geoeditor_map.rst:101
 msgid "The **Zoom Out** button |zoom_out|."
 msgstr "Gumb **Pomanjšaj** |zoom_out|."
 
-#: ../../geolocation_editor/geoeditor_map.rst:95
+#: ../../geolocation_editor/geoeditor_map.rst:103
 msgid ""
 "The **Switch Between Markers And Thumbnails** button, will display as |"
 "markers| or |thumbnails| to let you choose whether you want the positions of "
@@ -245,7 +298,7 @@ msgstr ""
 "vaših slik označeni s simbolom markerja ali s sličico na zemljevidu. Če "
 "izberete sličice, sta še posebej zanimiva naslednja dva gumba."
 
-#: ../../geolocation_editor/geoeditor_map.rst:99
+#: ../../geolocation_editor/geoeditor_map.rst:107
 msgid ""
 "The Markers color over the map depends of the number of items grouped at a "
 "location, and it depends on the zoom level. The meanings of the colors are "
@@ -254,55 +307,55 @@ msgstr ""
 "Barva markerjev na zemljevidu je odvisna od števila elementov, združenih na "
 "lokaciji, in je odvisna od stopnje povečave. Pomeni barv so navedeni spodaj:"
 
-#: ../../geolocation_editor/geoeditor_map.rst:102
+#: ../../geolocation_editor/geoeditor_map.rst:110
 msgid "Color"
 msgstr "Barva"
 
-#: ../../geolocation_editor/geoeditor_map.rst:102
+#: ../../geolocation_editor/geoeditor_map.rst:110
 msgid "Number of Grouped Items"
 msgstr "Število združenih elementov"
 
-#: ../../geolocation_editor/geoeditor_map.rst:104
+#: ../../geolocation_editor/geoeditor_map.rst:112
 msgid "Cyan"
 msgstr "Cian"
 
-#: ../../geolocation_editor/geoeditor_map.rst:104
+#: ../../geolocation_editor/geoeditor_map.rst:112
 msgid "1"
 msgstr "1"
 
-#: ../../geolocation_editor/geoeditor_map.rst:105
+#: ../../geolocation_editor/geoeditor_map.rst:113
 msgid "Green"
 msgstr "Zelena"
 
-#: ../../geolocation_editor/geoeditor_map.rst:105
+#: ../../geolocation_editor/geoeditor_map.rst:113
 msgid "2"
 msgstr "2"
 
-#: ../../geolocation_editor/geoeditor_map.rst:106
+#: ../../geolocation_editor/geoeditor_map.rst:114
 msgid "Yellow"
 msgstr "Rumena"
 
-#: ../../geolocation_editor/geoeditor_map.rst:106
+#: ../../geolocation_editor/geoeditor_map.rst:114
 msgid "10"
 msgstr "10"
 
-#: ../../geolocation_editor/geoeditor_map.rst:107
+#: ../../geolocation_editor/geoeditor_map.rst:115
 msgid "Orange"
 msgstr "Oranžna"
 
-#: ../../geolocation_editor/geoeditor_map.rst:107
+#: ../../geolocation_editor/geoeditor_map.rst:115
 msgid "50"
 msgstr "50"
 
-#: ../../geolocation_editor/geoeditor_map.rst:108
+#: ../../geolocation_editor/geoeditor_map.rst:116
 msgid "Red"
 msgstr "Rdeča"
 
-#: ../../geolocation_editor/geoeditor_map.rst:108
+#: ../../geolocation_editor/geoeditor_map.rst:116
 msgid "100"
 msgstr "100"
 
-#: ../../geolocation_editor/geoeditor_map.rst:111
+#: ../../geolocation_editor/geoeditor_map.rst:119
 msgid ""
 "The **Increase The Thumbnail Size On The Map** button |increase_thumbnail| "
 "and the **Decrease The Thumbnail Size On The Map button** |"
@@ -312,7 +365,7 @@ msgstr ""
 "**Zmanjšaj velikost sličice na zemljevidu** |decrease_thumbnail| spremeni "
 "velikost sličic."
 
-#: ../../geolocation_editor/geoeditor_map.rst:113
+#: ../../geolocation_editor/geoeditor_map.rst:121
 msgid ""
 "The **Pan Mode** button |pan_mode| lets you move the map by clicking and "
 "dragging. The cursor symbol will change to a hand."
@@ -320,7 +373,7 @@ msgstr ""
 "Gumb **Premikalni način** |pan_mode| omogoča premikanje zemljevida s klikom "
 "in vlečenjem. Simbol kazalca se bo spremenil v roko."
 
-#: ../../geolocation_editor/geoeditor_map.rst:115
+#: ../../geolocation_editor/geoeditor_map.rst:123
 msgid ""
 "The **Zoom Into A Group** button |zoom_into_group| is useful if you have "
 "images so close to each other on the map that all but the topmost are "
@@ -336,7 +389,7 @@ msgstr ""
 "ne zgodi, imajo popolnoma enak geografski položaj in/ali je faktor povečave "
 "že največji."
 
-#: ../../geolocation_editor/geoeditor_map.rst:119
+#: ../../geolocation_editor/geoeditor_map.rst:127
 msgid ""
 "**Group** in this context *has nothing to do* with grouped images as "
 "described in :ref:`this section <grouping_photograph>` of the manual. Here "
@@ -348,7 +401,7 @@ msgstr ""
 "nanaša na slike, ki so na zemljevidu zelo blizu ena drugi (odvisno od "
 "faktorja povečave) ali imajo popolnoma enak geografski položaj."
 
-#: ../../geolocation_editor/geoeditor_map.rst:121
+#: ../../geolocation_editor/geoeditor_map.rst:129
 msgid ""
 "The **Select Images** button |select_images| toggles the selection of an "
 "image, or a group of images, in the list of images right below the buttons "
@@ -370,17 +423,17 @@ msgstr ""
 "več kot ena slika s svetlo modrim ozadjem, bodo druge slike preklicane. Samo "
 "s klikom na sliko na seznamu se njen predogled prikaže desno od seznama."
 
-#: ../../geolocation_editor/geoeditor_map.rst:123
+#: ../../geolocation_editor/geoeditor_map.rst:131
 msgid ""
 "The **Display Bookmarked Positions On The Map** button |display_bookmarks| "
-"can be used to display places on the map that are already registered in the :"
-"ref:`Bookmarks Manager <geoeditor_bookmarks>`."
+"can be used to display places on the map that are already registered in "
+"the :ref:`Bookmarks Manager <geoeditor_bookmarks>`."
 msgstr ""
 "Gumb **Prikaži označene položaje na zemljevidu** |display_bookmarks| lahko "
-"uporabite za prikaz mest na zemljevidu, ki so že registrirana v :ref:"
-"`Upravitelju zaznamkov <geoeditor_bookmarks>`."
+"uporabite za prikaz mest na zemljevidu, ki so že registrirana "
+"v :ref:`Upravitelju zaznamkov <geoeditor_bookmarks>`."
 
-#: ../../geolocation_editor/geoeditor_map.rst:126
+#: ../../geolocation_editor/geoeditor_map.rst:134
 msgid ""
 "**Copy Coordinates** copies the geographic coordinates at the cursor "
 "position to the clipboard, e.g. 4° 29' 11.1\"W,48° 22' 48.5\"N"
@@ -388,7 +441,7 @@ msgstr ""
 "**Kopiraj koordinate** kopira geografske koordinate na položaju kazalca v "
 "odložišče, npr. 4° 29' 11,1\" W, 48° 22' 48,5\"N"
 
-#: ../../geolocation_editor/geoeditor_map.rst:127
+#: ../../geolocation_editor/geoeditor_map.rst:135
 msgid ""
 "**Copy geo: URL** copies the geographic coordinates at the cursor position "
 "to the clipboard in decimal degrees, e.g. geo:48.3800450672,-4.4865371254"
@@ -396,7 +449,7 @@ msgstr ""
 "**Kopiraj geo: URL** kopira geografske koordinate na položaju kazalca v "
 "odložišče v decimalnih stopinjah, npr. geo:48.3800450672,-4.4865371254"
 
-#: ../../geolocation_editor/geoeditor_map.rst:128
+#: ../../geolocation_editor/geoeditor_map.rst:136
 msgid ""
 "**Address Details** performs a reverse location lookup to display the "
 "address of the selected location in a dialog."
@@ -404,7 +457,7 @@ msgstr ""
 "**Podrobnosti naslova** izvede povratno iskanje lokacije za prikaz naslova "
 "izbrane lokacije v pogovornem oknu."
 
-#: ../../geolocation_editor/geoeditor_map.rst:129
+#: ../../geolocation_editor/geoeditor_map.rst:137
 msgid ""
 "**Info Boxes** allows you to select which widgets to display on the map, "
 "including compass, scale bar, navigation widget, overview map, and a "
@@ -414,7 +467,7 @@ msgstr ""
 "prikazati na zemljevidu, vključno s kompasom, mersko lestvico, navigacijskim "
 "pripomočkom, preglednim zemljevidom in indikatorjem napredka."
 
-#: ../../geolocation_editor/geoeditor_map.rst:130
+#: ../../geolocation_editor/geoeditor_map.rst:138
 msgid ""
 "**Add Measure Point** add a measure point at the clicked location. Add a "
 "second point to measure distance between the two points. Add a third point "
@@ -424,14 +477,14 @@ msgstr ""
 "drugo točko za merjenje razdalje med obema točkama. Dodajte tretjo točko za "
 "merjenje skupne razdalje in kotov med točkama."
 
-#: ../../geolocation_editor/geoeditor_map.rst:131
+#: ../../geolocation_editor/geoeditor_map.rst:139
 msgid ""
 "**Remove Last Measure Point** remove the last measure point to be added."
 msgstr ""
 "**Odstrani zadnjo merilno točko** odstranite zadnjo merilno točko, ki bo "
 "dodana."
 
-#: ../../geolocation_editor/geoeditor_map.rst:132
+#: ../../geolocation_editor/geoeditor_map.rst:140
 msgid ""
 "The map's context menu, selected by right clicking on the map, contains "
 "other items of interest:"
@@ -439,11 +492,11 @@ msgstr ""
 "Kontekstni meni zemljevida, izbran z desnim klikom na zemljevid, vsebuje "
 "druge zanimive elemente:"
 
-#: ../../geolocation_editor/geoeditor_map.rst:132
+#: ../../geolocation_editor/geoeditor_map.rst:140
 msgid "**Remove Measure Points** removes all measure points."
 msgstr "**Odstrani merilne točke** odstrani vse merilne točke."
 
-#: ../../geolocation_editor/geoeditor_map.rst:134
+#: ../../geolocation_editor/geoeditor_map.rst:142
 msgid ""
 "Additional information on the map view is available from the `Marble "
 "handbook <https://docs.kde.org/trunk_kf6/en/marble/marble/index.html>`_."
@@ -451,7 +504,7 @@ msgstr ""
 "Dodatne informacije o pogledu zemljevida so na voljo v priročniku `Marble "
 "priročnik <https://docs.kde.org/trunk_kf6/en/marble/marble/index.html>`_."
 
-#: ../../geolocation_editor/geoeditor_map.rst:136
+#: ../../geolocation_editor/geoeditor_map.rst:144
 msgid ""
 "Note that you can change the layout from one map to two maps, beside or "
 "above each other via the little drop-down menu at the bottom of the "
@@ -461,11 +514,11 @@ msgstr ""
 "zemljevida, drug poleg ali nad drugim, prek majhnega spustnega menija na dnu "
 "urejevalnika geolokacije."
 
-#: ../../geolocation_editor/geoeditor_map.rst:143
+#: ../../geolocation_editor/geoeditor_map.rst:151
 msgid "The Bookmarks Manager"
 msgstr "Upravljalnik zaznamkov"
 
-#: ../../geolocation_editor/geoeditor_map.rst:145
+#: ../../geolocation_editor/geoeditor_map.rst:153
 msgid ""
 "The digiKam geolocation **Bookmarks Manager** is a tool to register a nested "
 "list of favorite places which can be reused later to geolocalize items taken "
@@ -476,7 +529,7 @@ msgstr ""
 "pozneje ponovno uporabiti za geolokacijo elementov, posnetih na istih "
 "lokacijah."
 
-#: ../../geolocation_editor/geoeditor_map.rst:147
+#: ../../geolocation_editor/geoeditor_map.rst:155
 msgid ""
 "The digiKam Bookmarks Manager is available from the items list context menu "
 "as you can see in the screenshot below."
@@ -484,7 +537,7 @@ msgstr ""
 "Upravljalnik zaznamkov digiKam je na voljo v kontekstnem meniju seznama "
 "elementov, kot lahko vidite na spodnjem posnetku zaslona."
 
-#: ../../geolocation_editor/geoeditor_map.rst:153
+#: ../../geolocation_editor/geoeditor_map.rst:161
 msgid ""
 "The digiKam Geolocation Bookmarks Manager Available from the Items List "
 "Context Menu"
@@ -492,11 +545,11 @@ msgstr ""
 "Upravljalnik geolokacijskih zaznamkov digiKam na voljo v kontekstnem meniju "
 "seznama elementov"
 
-#: ../../geolocation_editor/geoeditor_map.rst:155
+#: ../../geolocation_editor/geoeditor_map.rst:163
 msgid "From this menu you can:"
 msgstr "V tem meniju lahko:"
 
-#: ../../geolocation_editor/geoeditor_map.rst:157
+#: ../../geolocation_editor/geoeditor_map.rst:165
 msgid ""
 "**Add Bookmark**: if the current selected item from the list has GPS "
 "information, this location can be bookmarked with this option. A dialog to "
@@ -506,14 +559,14 @@ msgstr ""
 "GPS, lahko to lokacijo s to možnostjo dodate med zaznamke. Nato se prikaže "
 "pogovorno okno za vnos lastnosti zaznamka."
 
-#: ../../geolocation_editor/geoeditor_map.rst:163
+#: ../../geolocation_editor/geoeditor_map.rst:171
 msgid ""
 "The digiKam Geolocation Bookmarks Manager Dialog To Register A New Entry"
 msgstr ""
 "Pogovorno okno upravljalnika geolokacijskih zaznamkov digiKam za "
 "registracijo novega vnosa"
 
-#: ../../geolocation_editor/geoeditor_map.rst:165
+#: ../../geolocation_editor/geoeditor_map.rst:173
 msgid ""
 "You can customize the name, add a comment to describe the location, and "
 "specify the place in the bookmark hierarchy."
@@ -521,7 +574,7 @@ msgstr ""
 "Prilagodite lahko ime, dodate komentar za opis lokacije in določite mesto v "
 "hierarhiji zaznamkov."
 
-#: ../../geolocation_editor/geoeditor_map.rst:167
+#: ../../geolocation_editor/geoeditor_map.rst:175
 msgid ""
 "**Edit Bookmarks**: displays a dialog with the complete hierarchy of managed "
 "bookmarks. You can change item properties, the place in the hierarchy using "
@@ -536,17 +589,32 @@ msgstr ""
 "desne strani. V hierarhiji lahko dodate nove veje z uporabo gumba **Dodaj "
 "mapo**. Gumb **Odstrani** vam omogoča, da izbrišete element v hierarhiji."
 
-#: ../../geolocation_editor/geoeditor_map.rst:173
+#: ../../geolocation_editor/geoeditor_map.rst:181
 msgid "The digiKam Geolocation Bookmarks Editor Dialog"
 msgstr "Pogovorno okno urejevalnika geolokacijskih zaznamkov digiKam"
 
-#: ../../geolocation_editor/geoeditor_map.rst:175
+#: ../../geolocation_editor/geoeditor_map.rst:183
 msgid ""
 "Quickly access the bookmarks hierarchy to assign a location to the current "
 "selected item."
 msgstr ""
 "Hiter dostop do hierarhije zaznamkov za dodelitev lokacije trenutno "
 "izbranemu elementu."
+
+#~ msgid ""
+#~ "The **Map Settings** button |map_settings| opens a small menu which "
+#~ "allows you to choose between OpenStreeMap and Off-line Maps, and "
+#~ "depending on that choice to choose the kind of map you want to use. "
+#~ "Furthermore, you can select the projection (**Spherical**, **Mercator**, "
+#~ "**Equi-Rectangular**) and you can display a few additional tools like "
+#~ "compass and scale on the map."
+#~ msgstr ""
+#~ "Gumb **Nastavitve zemljevida** |map_settings| odpre majhen meni, ki vam "
+#~ "omogoča izbiro med OpenStreeMap in zemljevidi brez povezave ter glede na "
+#~ "to izbiro, da izberete vrsto zemljevida, ki ga želite uporabiti. Poleg "
+#~ "tega lahko izberete projekcijo (**Sferično**, **Mercatorjevo**, "
+#~ "**Ekvidistantno cilindrično**) in na zemljevidu lahko prikažete nekaj "
+#~ "dodatnih orodij, kot sta kompas in merilo."
 
 #~ msgid "Geolocation Map"
 #~ msgstr "Geolokacijski zemljevid"

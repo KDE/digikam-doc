@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-02 02:37+0000\n"
+"POT-Creation-Date: 2026-12-23 02:53+0000\n"
 "PO-Revision-Date: 2024-04-21 04:52\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -197,25 +197,54 @@ msgstr "在地图下方有一排按钮，功能如下（从左到右）："
 
 #: ../../geolocation_editor/geoeditor_map.rst:89
 msgid ""
-"The **Map Settings** button |map_settings| opens a small menu which allows "
-"you to choose between OpenStreeMap and Off-line Maps, and depending on that "
-"choice to choose the kind of map you want to use. Furthermore, you can "
-"select the projection (**Spherical**, **Mercator**, **Equi-Rectangular**) "
-"and you can display a few additional tools like compass and scale on the map."
+"The **Map Settings** button |map_settings|, the first button at the left of "
+"the row, opens the map configuration menu. The menu is organized in the "
+"following sections: the **map backend**, the **map style** and the "
+"**projection** used to render the globe on the screen (**Spherical**, "
+"**Mercator**, **Equi-Rectangular**), plus a few display options like the "
+"compass and the scale on the map. The selected backend, map style and "
+"projection are remembered for the next sessions."
 msgstr ""
-" **地图设置** 按钮：可以选择使用 OpenStreetMap 或离线地图，还能选择地图类型。"
-"也可以设置地图的投影方式（ **球体** 、 **墨卡托投影** 、 **等距圆柱投影"
-"** ），并显示指南针、比例尺等小工具。"
 
 #: ../../geolocation_editor/geoeditor_map.rst:91
+msgid ""
+"The **map backend** is the engine that renders the map. **Marble Virtual "
+"Globe** is the default: the map is rendered locally on your computer by the "
+"Marble library and works without an internet connection. **Google Maps** "
+"uses the online Google Maps service and requires an internet connection."
+msgstr ""
+
+#: ../../geolocation_editor/geoeditor_map.rst:93
+msgid ""
+"The **map style**, available with the Marble Virtual Globe backend, is the "
+"kind of map that is drawn: **Atlas map** is a topographic relief map of the "
+"Earth, **Satellite map** is a satellite imagery map, and **OpenStreetMap** "
+"and **OpenStreetMap (Vector)** are street-level maps rendered from the "
+"OpenStreetMap data. Additional themes provided by Marble are listed in the "
+"**Other Marble Themes** sub-menu."
+msgstr ""
+
+#: ../../geolocation_editor/geoeditor_map.rst:97
+msgid ""
+"Each map style covers the Earth with its own level of detail and has its own "
+"maximum zoom level. The Atlas map and the Satellite map are global maps "
+"which stop at a regional scale: they cannot be zoomed in to city or street "
+"level. The OpenStreetMap styles provide the highest level of detail and can "
+"be zoomed in until individual streets and buildings are visible. If zooming "
+"in does not show any more detail, the current map style has reached its "
+"maximum level of detail: switch to another style, for example OpenStreetMap, "
+"with the **Map Settings** button |map_settings|."
+msgstr ""
+
+#: ../../geolocation_editor/geoeditor_map.rst:99
 msgid "The **Zoom In** button |zoom_in|."
 msgstr "** 放大** 按钮 |zoom_in| "
 
-#: ../../geolocation_editor/geoeditor_map.rst:93
+#: ../../geolocation_editor/geoeditor_map.rst:101
 msgid "The **Zoom Out** button |zoom_out|."
 msgstr " **缩小** 按钮 |zoom_out| "
 
-#: ../../geolocation_editor/geoeditor_map.rst:95
+#: ../../geolocation_editor/geoeditor_map.rst:103
 msgid ""
 "The **Switch Between Markers And Thumbnails** button, will display as |"
 "markers| or |thumbnails| to let you choose whether you want the positions of "
@@ -226,62 +255,62 @@ msgstr ""
 "缩略图 |thumbnails| 来标示图片位置。如果选择显示缩略图，那么接下来的两个按钮"
 "就很有用："
 
-#: ../../geolocation_editor/geoeditor_map.rst:99
+#: ../../geolocation_editor/geoeditor_map.rst:107
 msgid ""
 "The Markers color over the map depends of the number of items grouped at a "
 "location, and it depends on the zoom level. The meanings of the colors are "
 "listed below:"
 msgstr ""
 
-#: ../../geolocation_editor/geoeditor_map.rst:102
+#: ../../geolocation_editor/geoeditor_map.rst:110
 msgid "Color"
 msgstr "颜色"
 
-#: ../../geolocation_editor/geoeditor_map.rst:102
+#: ../../geolocation_editor/geoeditor_map.rst:110
 msgid "Number of Grouped Items"
 msgstr "分组项目数"
 
-#: ../../geolocation_editor/geoeditor_map.rst:104
+#: ../../geolocation_editor/geoeditor_map.rst:112
 msgid "Cyan"
 msgstr "青色"
 
-#: ../../geolocation_editor/geoeditor_map.rst:104
+#: ../../geolocation_editor/geoeditor_map.rst:112
 msgid "1"
 msgstr "1"
 
-#: ../../geolocation_editor/geoeditor_map.rst:105
+#: ../../geolocation_editor/geoeditor_map.rst:113
 msgid "Green"
 msgstr "绿色"
 
-#: ../../geolocation_editor/geoeditor_map.rst:105
+#: ../../geolocation_editor/geoeditor_map.rst:113
 msgid "2"
 msgstr "2"
 
-#: ../../geolocation_editor/geoeditor_map.rst:106
+#: ../../geolocation_editor/geoeditor_map.rst:114
 msgid "Yellow"
 msgstr "黄色"
 
-#: ../../geolocation_editor/geoeditor_map.rst:106
+#: ../../geolocation_editor/geoeditor_map.rst:114
 msgid "10"
 msgstr "10"
 
-#: ../../geolocation_editor/geoeditor_map.rst:107
+#: ../../geolocation_editor/geoeditor_map.rst:115
 msgid "Orange"
 msgstr "橙色"
 
-#: ../../geolocation_editor/geoeditor_map.rst:107
+#: ../../geolocation_editor/geoeditor_map.rst:115
 msgid "50"
 msgstr "50"
 
-#: ../../geolocation_editor/geoeditor_map.rst:108
+#: ../../geolocation_editor/geoeditor_map.rst:116
 msgid "Red"
 msgstr "红色"
 
-#: ../../geolocation_editor/geoeditor_map.rst:108
+#: ../../geolocation_editor/geoeditor_map.rst:116
 msgid "100"
 msgstr "100"
 
-#: ../../geolocation_editor/geoeditor_map.rst:111
+#: ../../geolocation_editor/geoeditor_map.rst:119
 msgid ""
 "The **Increase The Thumbnail Size On The Map** button |increase_thumbnail| "
 "and the **Decrease The Thumbnail Size On The Map button** |"
@@ -290,7 +319,7 @@ msgstr ""
 "**放大地图中的缩略图** 按钮 |increase_thumbnail| 和 **缩小地图中的缩略图** 按"
 "钮 |decrease_thumbnail| 用来调整地图中照片缩略图的大小尺寸。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:113
+#: ../../geolocation_editor/geoeditor_map.rst:121
 msgid ""
 "The **Pan Mode** button |pan_mode| lets you move the map by clicking and "
 "dragging. The cursor symbol will change to a hand."
@@ -298,7 +327,7 @@ msgstr ""
 " **平移模式** 按钮 |pan_mode| ：点击后可通过拖拽来移动地图，鼠标指针会变成小"
 "手图标。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:115
+#: ../../geolocation_editor/geoeditor_map.rst:123
 msgid ""
 "The **Zoom Into A Group** button |zoom_into_group| is useful if you have "
 "images so close to each other on the map that all but the topmost are "
@@ -311,7 +340,7 @@ msgstr ""
 "这个按钮会自动调整缩放，让后面的照片也能一起显示出来。如果点击后没反应，可能"
 "是这些图像完全重叠，或缩放级别已达最大。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:119
+#: ../../geolocation_editor/geoeditor_map.rst:127
 msgid ""
 "**Group** in this context *has nothing to do* with grouped images as "
 "described in :ref:`this section <grouping_photograph>` of the manual. Here "
@@ -322,7 +351,7 @@ msgstr ""
 "<grouping_photograph>` 所说的手动分组的照片。这里“组”指的是在地图上非常接近的"
 "一些图片（取决于放大的程度），或者地理位置完全相同的一些图片。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:121
+#: ../../geolocation_editor/geoeditor_map.rst:129
 msgid ""
 "The **Select Images** button |select_images| toggles the selection of an "
 "image, or a group of images, in the list of images right below the buttons "
@@ -340,7 +369,7 @@ msgstr ""
 "原本有多个浅蓝背景的图像，其他图像会被取消选择。只有在列表中点击图像，右侧预"
 "览窗口才会显示该图像内容。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:123
+#: ../../geolocation_editor/geoeditor_map.rst:131
 msgid ""
 "The **Display Bookmarked Positions On The Map** button |display_bookmarks| "
 "can be used to display places on the map that are already registered in the :"
@@ -349,7 +378,7 @@ msgstr ""
 " **在地图上显示书签位置** 按钮 |display_bookmarks| ：用来在地图上显示你已经"
 "在 :ref:`书签管理器 <geoeditor_bookmarks>` 中保存的地点。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:126
+#: ../../geolocation_editor/geoeditor_map.rst:134
 msgid ""
 "**Copy Coordinates** copies the geographic coordinates at the cursor "
 "position to the clipboard, e.g. 4° 29' 11.1\"W,48° 22' 48.5\"N"
@@ -357,7 +386,7 @@ msgstr ""
 "**复制坐标** ：复制当前位置的经纬度坐标到剪贴板，比如 4° 29' 11.1\"W,48° 22' "
 "48.5\"N "
 
-#: ../../geolocation_editor/geoeditor_map.rst:127
+#: ../../geolocation_editor/geoeditor_map.rst:135
 msgid ""
 "**Copy geo: URL** copies the geographic coordinates at the cursor position "
 "to the clipboard in decimal degrees, e.g. geo:48.3800450672,-4.4865371254"
@@ -365,13 +394,13 @@ msgstr ""
 " **复制换位坐标**： 以十进制度的形式复制坐标，比如 "
 "geo:48.3800450672,-4.4865371254"
 
-#: ../../geolocation_editor/geoeditor_map.rst:128
+#: ../../geolocation_editor/geoeditor_map.rst:136
 msgid ""
 "**Address Details** performs a reverse location lookup to display the "
 "address of the selected location in a dialog."
 msgstr " **地址详情** ：执行反向地址查询，在弹窗中显示当前位置的地址。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:129
+#: ../../geolocation_editor/geoeditor_map.rst:137
 msgid ""
 "**Info Boxes** allows you to select which widgets to display on the map, "
 "including compass, scale bar, navigation widget, overview map, and a "
@@ -380,7 +409,7 @@ msgstr ""
 " **信息框** ：选择是否在地图上显示指南针、比例尺、导航按钮、概览地图、下载进"
 "度指示器等组件。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:130
+#: ../../geolocation_editor/geoeditor_map.rst:138
 msgid ""
 "**Add Measure Point** add a measure point at the clicked location. Add a "
 "second point to measure distance between the two points. Add a third point "
@@ -389,28 +418,28 @@ msgstr ""
 " **添加测量点** ：点击地图添加第一个点，再添加第二个点就可以测量两点间距离。"
 "第三个点起可以测量总长度和角度。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:131
+#: ../../geolocation_editor/geoeditor_map.rst:139
 msgid ""
 "**Remove Last Measure Point** remove the last measure point to be added."
 msgstr " **移除最后一个测量点** ：删除最后一个添加的测量点。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:132
+#: ../../geolocation_editor/geoeditor_map.rst:140
 msgid ""
 "The map's context menu, selected by right clicking on the map, contains "
 "other items of interest:"
 msgstr "通过右键单击地图选择的地图上下文菜单包含其他有趣的项目："
 
-#: ../../geolocation_editor/geoeditor_map.rst:132
+#: ../../geolocation_editor/geoeditor_map.rst:140
 msgid "**Remove Measure Points** removes all measure points."
 msgstr " **移除测量点** ：移除所有的测量点。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:134
+#: ../../geolocation_editor/geoeditor_map.rst:142
 msgid ""
 "Additional information on the map view is available from the `Marble "
 "handbook <https://docs.kde.org/trunk_kf6/en/marble/marble/index.html>`_."
 msgstr ""
 
-#: ../../geolocation_editor/geoeditor_map.rst:136
+#: ../../geolocation_editor/geoeditor_map.rst:144
 msgid ""
 "Note that you can change the layout from one map to two maps, beside or "
 "above each other via the little drop-down menu at the bottom of the "
@@ -419,18 +448,18 @@ msgstr ""
 "此外你还可以在地理位置编辑器底部的小下拉菜单中，将视图从单地图切换为左右或上"
 "下双地图布局。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:143
+#: ../../geolocation_editor/geoeditor_map.rst:151
 msgid "The Bookmarks Manager"
 msgstr "地理位置书签管理器"
 
-#: ../../geolocation_editor/geoeditor_map.rst:145
+#: ../../geolocation_editor/geoeditor_map.rst:153
 msgid ""
 "The digiKam geolocation **Bookmarks Manager** is a tool to register a nested "
 "list of favorite places which can be reused later to geolocalize items taken "
 "at the same positions."
 msgstr ""
 
-#: ../../geolocation_editor/geoeditor_map.rst:147
+#: ../../geolocation_editor/geoeditor_map.rst:155
 msgid ""
 "The digiKam Bookmarks Manager is available from the items list context menu "
 "as you can see in the screenshot below."
@@ -438,17 +467,17 @@ msgstr ""
 "在地理位置编辑器的图像列表，你可以从列表的右键菜单中打开书签管理器，如下图所"
 "示："
 
-#: ../../geolocation_editor/geoeditor_map.rst:153
+#: ../../geolocation_editor/geoeditor_map.rst:161
 msgid ""
 "The digiKam Geolocation Bookmarks Manager Available from the Items List "
 "Context Menu"
 msgstr "从图像列表右键菜单进入的 digiKam 地理位置书签管理器"
 
-#: ../../geolocation_editor/geoeditor_map.rst:155
+#: ../../geolocation_editor/geoeditor_map.rst:163
 msgid "From this menu you can:"
 msgstr "在这个菜单中你可以："
 
-#: ../../geolocation_editor/geoeditor_map.rst:157
+#: ../../geolocation_editor/geoeditor_map.rst:165
 msgid ""
 "**Add Bookmark**: if the current selected item from the list has GPS "
 "information, this location can be bookmarked with this option. A dialog to "
@@ -457,18 +486,18 @@ msgstr ""
 " **添加书签** ：如果当前选中的图片含有 GPS 信息，可以使用这个选项将其位置保存"
 "为书签，随后会弹出一个对话框输入书签信息。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:163
+#: ../../geolocation_editor/geoeditor_map.rst:171
 msgid ""
 "The digiKam Geolocation Bookmarks Manager Dialog To Register A New Entry"
 msgstr "新建地理位置书签时的设置界面"
 
-#: ../../geolocation_editor/geoeditor_map.rst:165
+#: ../../geolocation_editor/geoeditor_map.rst:173
 msgid ""
 "You can customize the name, add a comment to describe the location, and "
 "specify the place in the bookmark hierarchy."
 msgstr "你可以给书签自定义名称，添加描述说明，还能选择放在哪个书签目录下。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:167
+#: ../../geolocation_editor/geoeditor_map.rst:175
 msgid ""
 "**Edit Bookmarks**: displays a dialog with the complete hierarchy of managed "
 "bookmarks. You can change item properties, the place in the hierarchy using "
@@ -481,14 +510,26 @@ msgstr ""
 "级，右侧还能在地图上预览该位置。你也可以通过 **添加文件夹** 按钮增加目录层"
 "级，点击 **移除** 按钮移除某个书签。"
 
-#: ../../geolocation_editor/geoeditor_map.rst:173
+#: ../../geolocation_editor/geoeditor_map.rst:181
 msgid "The digiKam Geolocation Bookmarks Editor Dialog"
 msgstr "编辑地理位置书签的界面"
 
-#: ../../geolocation_editor/geoeditor_map.rst:175
+#: ../../geolocation_editor/geoeditor_map.rst:183
 msgid ""
 "Quickly access the bookmarks hierarchy to assign a location to the current "
 "selected item."
 msgstr ""
 "通过这个书签系统，你可以快速为当前选中的图像分配一个常用地点，操作更高效、也"
 "更便于日后查找和管理。"
+
+#~ msgid ""
+#~ "The **Map Settings** button |map_settings| opens a small menu which "
+#~ "allows you to choose between OpenStreeMap and Off-line Maps, and "
+#~ "depending on that choice to choose the kind of map you want to use. "
+#~ "Furthermore, you can select the projection (**Spherical**, **Mercator**, "
+#~ "**Equi-Rectangular**) and you can display a few additional tools like "
+#~ "compass and scale on the map."
+#~ msgstr ""
+#~ " **地图设置** 按钮：可以选择使用 OpenStreetMap 或离线地图，还能选择地图类"
+#~ "型。也可以设置地图的投影方式（ **球体** 、 **墨卡托投影** 、 **等距圆柱投"
+#~ "影** ），并显示指南针、比例尺等小工具。"

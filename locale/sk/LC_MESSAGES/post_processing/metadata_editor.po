@@ -4,7 +4,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: docs_digikam_org_post_processing___metadata_editor\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-03 02:31+0000\n"
+"POT-Creation-Date: 2026-12-23 02:53+0000\n"
 "PO-Revision-Date: 2023-03-19 10:24+0100\n"
 "Last-Translator: Roman Paholik <wizzardsk@gmail.com>\n"
 "Language-Team: Slovak <kde-sk@linux.sk>\n"
@@ -109,17 +109,29 @@ msgstr ""
 
 #: ../../post_processing/metadata_editor.rst:35
 msgid ""
-"digiKam allows you to synchronize some specific metadata entries from one "
-"chunk to another. For example, comments are available in Exif, IPTC, and XMP "
-"as separate entries. Mark the **Sync...** check boxes corresponding to the "
-"entries you wish to copy from one format to another."
+"digiKam allows you to copy some specific metadata entries from one chunk to "
+"another. For example, the creation date is available in Exif, IPTC, and XMP "
+"as separate entries. The **Sync...** check boxes copy the entry edited in "
+"the current tab to the corresponding entries of another format. The copy is "
+"always performed from the tab you edit to the target format, at the time you "
+"apply the dialog: for example, with the Exif tab, the **Sync XMP creation "
+"date** check box copies the Exif creation date to the XMP creation date "
+"entries, while with the XMP tab, the **Sync Exif creation date** check box "
+"copies the XMP creation date to the Exif creation date. Nothing is copied in "
+"the opposite direction."
 msgstr ""
-"digiKam umožňuje synchronizovať niektoré konkrétne záznamy metadát z jedného "
-"bloku do druhého. Napríklad komentáre sú dostupné v Exif, IPTC a XMP ako "
-"samostatné záznamy. Zaškrtnite zaškrtávacie políčka **Synchronizovať...** "
-"zodpovedajúce záznamom, ktoré chcete skopírovať z jedného formátu do druhého."
 
 #: ../../post_processing/metadata_editor.rst:37
+msgid ""
+"When you apply the dialog, the tabs are processed in the order Exif, IPTC, "
+"then XMP, and each modified tab writes its entries to the file. If the same "
+"tag is written by more than one tab, the value written by the last processed "
+"tab wins. To prevent unexpected overwrites, edit a given entry on one tab "
+"only and use the sync check boxes to propagate it, leaving the corresponding "
+"entries untouched on the other tabs."
+msgstr ""
+
+#: ../../post_processing/metadata_editor.rst:39
 msgid ""
 "If you select many items from the icon-view, the metadata editor dialog "
 "allows you to process the selection. You can navigate between items with the "
@@ -133,7 +145,7 @@ msgstr ""
 "index vo výbere sú uvedené v názve dialógu. Náhľad aktuálnej položky je "
 "viditeľný v záhlaví dialógu v hornej časti."
 
-#: ../../post_processing/metadata_editor.rst:41
+#: ../../post_processing/metadata_editor.rst:43
 msgid ""
 "Synchronizing metadata may produce undesired results because Exif is limited "
 "to the ASCII character-set."
@@ -141,11 +153,11 @@ msgstr ""
 "Synchronizácia metadát môže produkovať nežiaduce výsledky, pretože Exif je "
 "obmedzený na znaky ASCII."
 
-#: ../../post_processing/metadata_editor.rst:46
+#: ../../post_processing/metadata_editor.rst:48
 msgid "Edit Exif Tab"
 msgstr "Karta Upraviť Exif"
 
-#: ../../post_processing/metadata_editor.rst:48
+#: ../../post_processing/metadata_editor.rst:50
 msgid ""
 "The sections available in this tab group are the most common Exif tags used "
 "by camera devices. They are listed for editing, with default values obtained "
@@ -155,11 +167,11 @@ msgstr ""
 "fotoaparátmi. Sú uvedené na úpravu s predvolenými hodnotami získanými z "
 "položky."
 
-#: ../../post_processing/metadata_editor.rst:51
+#: ../../post_processing/metadata_editor.rst:53
 msgid "Caption"
 msgstr "Titulok"
 
-#: ../../post_processing/metadata_editor.rst:53
+#: ../../post_processing/metadata_editor.rst:55
 msgid ""
 "This view supports editing of textual descriptions of the image. All text "
 "fields in this section are limited to ASCII characters unless stated "
@@ -168,7 +180,7 @@ msgstr ""
 "Toto zobrazenie podporuje úpravu textových popisov obrázka. Všetky textové "
 "polia v tejto sekcii sú obmedzené na znaky ASCII, pokiaľ nie je uvedené inak."
 
-#: ../../post_processing/metadata_editor.rst:55
+#: ../../post_processing/metadata_editor.rst:57
 msgid ""
 "**Name**: this checkbox allows you to edit the name of the document from "
 "which this image was been scanned."
@@ -176,12 +188,12 @@ msgstr ""
 "**Názov**: toto zaškrtávacie políčko umožňuje upraviť názov dokumentu, z "
 "ktorého bol tento obrázok naskenovaný."
 
-#: ../../post_processing/metadata_editor.rst:56
+#: ../../post_processing/metadata_editor.rst:58
 msgid ""
 "**Description**: this checkbox allows you to edit the image description."
 msgstr "**Popis**: toto zaškrtávacie políčko umožňuje upraviť popis obrázka."
 
-#: ../../post_processing/metadata_editor.rst:57
+#: ../../post_processing/metadata_editor.rst:59
 msgid ""
 "**Artist**: this checkbox allows you to edit the image author's name "
 "separated by semi-colons."
@@ -189,7 +201,7 @@ msgstr ""
 "**Umelec**: toto zaškrtávacie políčko umožňuje upraviť meno autora obrázka "
 "oddelené bodkočiarkami."
 
-#: ../../post_processing/metadata_editor.rst:58
+#: ../../post_processing/metadata_editor.rst:60
 msgid ""
 "**Copyright**: this checkbox allows you to edit the copyright owner of the "
 "image."
@@ -197,7 +209,7 @@ msgstr ""
 "**Autorské práva**: toto zaškrtávacie políčko umožňuje upraviť vlastníka "
 "autorských práv k obrázku."
 
-#: ../../post_processing/metadata_editor.rst:59
+#: ../../post_processing/metadata_editor.rst:61
 msgid ""
 "**Caption**: this checkbox allows you to edit the image's caption. This "
 "field is not limited. UTF8 encoding will be used to save the text. This "
@@ -210,27 +222,37 @@ msgstr ""
 "pole možno synchronizovať so **sekciou komentárov JFIF**, **popisom XMP** a "
 "**popisom IPTC** (upozornenie: pole je obmedzené na 2000 znakov)"
 
-#: ../../post_processing/metadata_editor.rst:65
+#: ../../post_processing/metadata_editor.rst:67
 msgid "The Exif Caption View from Edit Metadata Tool"
 msgstr "Zobrazenie popisov Exif v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:68
+#: ../../post_processing/metadata_editor.rst:70
 msgid "Date and Time"
 msgstr "Dátum a čas"
 
-#: ../../post_processing/metadata_editor.rst:70
+#: ../../post_processing/metadata_editor.rst:72
 msgid "This view supports editing of camera time-stamp properties."
 msgstr ""
 "Toto zobrazenie podporuje úpravu vlastností časovej pečiatky fotoaparátu."
 
-#: ../../post_processing/metadata_editor.rst:72
+#: ../../post_processing/metadata_editor.rst:74
+#, fuzzy
+#| msgid ""
+#| "**Creation date and time**: this checkbox allows you to edit the date and "
+#| "time of image creation. It is the date and time corresponding to the time-"
+#| "stamp when the file was changed. Use the calendar editor widget on the "
+#| "bottom to select the time-stamp and the button on the right side to reset "
+#| "the time-stamp to your computer's current date. This last one can be "
+#| "synchronized with the **XMP creation date** and **IPTC creation date**."
 msgid ""
 "**Creation date and time**: this checkbox allows you to edit the date and "
 "time of image creation. It is the date and time corresponding to the time-"
 "stamp when the file was changed. Use the calendar editor widget on the "
 "bottom to select the time-stamp and the button on the right side to reset "
-"the time-stamp to your computer's current date. This last one can be "
-"synchronized with the **XMP creation date** and **IPTC creation date**."
+"the time-stamp to your computer's current date. When this checkbox is "
+"checked, the **Sync XMP creation date** and **Sync IPTC creation date** "
+"check boxes below copy this date and time to the other formats, as described "
+"at the end of this section."
 msgstr ""
 "**Dátum a čas vytvorenia**: toto zaškrtávacie políčko umožňuje upraviť dátum "
 "a čas vytvorenia obrázka. Je to dátum a čas zodpovedajúci časovej pečiatke "
@@ -239,7 +261,7 @@ msgstr ""
 "aktuálny dátum vášho počítača. Toto posledné pole možno synchronizovať s "
 "**dátumom vytvorenia XMP** a **dátumom vytvorenia IPTC**."
 
-#: ../../post_processing/metadata_editor.rst:73
+#: ../../post_processing/metadata_editor.rst:75
 msgid ""
 "**Creation sub-second**: this checkbox allows you to edit the fractions of "
 "seconds for the date and time of image creation."
@@ -247,7 +269,7 @@ msgstr ""
 "**Stotiny sekundy vytvorenia**: toto zaškrtávacie políčko umožňuje upraviť "
 "zlomky sekúnd pre dátum a čas vytvorenia obrázka."
 
-#: ../../post_processing/metadata_editor.rst:74
+#: ../../post_processing/metadata_editor.rst:76
 msgid ""
 "**Original date and time**: this checkbox allows you to edit the date and "
 "time when the original image data was generated. For a digital still camera "
@@ -263,7 +285,7 @@ msgstr ""
 "dolnej časti a tlačidlom na pravej strane obnovte časovú pečiatku na "
 "aktuálny dátum počítača."
 
-#: ../../post_processing/metadata_editor.rst:75
+#: ../../post_processing/metadata_editor.rst:77
 msgid ""
 "**Original sub-second**: this checkbox allows you to edit the fractions of "
 "seconds for the date and time when the original image data was generated."
@@ -271,7 +293,7 @@ msgstr ""
 "**Stotiny sekundy originálu**: toto zaškrtávacie políčko umožňuje upraviť "
 "zlomky sekúnd pre dátum a čas, kedy boli vygenerované pôvodné dáta obrázka."
 
-#: ../../post_processing/metadata_editor.rst:76
+#: ../../post_processing/metadata_editor.rst:78
 msgid ""
 "**Digitization date and time**: this checkbox allows you to edit the date "
 "and time when the image was stored as digital data. If, for example, an "
@@ -289,7 +311,7 @@ msgstr ""
 "tlačidlom na pravej strane obnovte časovú pečiatku na aktuálny dátum "
 "počítača."
 
-#: ../../post_processing/metadata_editor.rst:77
+#: ../../post_processing/metadata_editor.rst:79
 msgid ""
 "**Digitization sub-second**: this checkbox allows you to edit the fractions "
 "of seconds for the date and time when the image was stored as digital data."
@@ -298,7 +320,7 @@ msgstr ""
 "upraviť zlomky sekúnd pre dátum a čas, kedy bol obrázok uložený ako "
 "digitálne dáta."
 
-#: ../../post_processing/metadata_editor.rst:79
+#: ../../post_processing/metadata_editor.rst:81
 msgid ""
 "The sub-second fields accept only digits, which represent the decimal part "
 "of the seconds. Leading zeros are significant: ``05`` means 0.05 seconds, "
@@ -310,22 +332,38 @@ msgstr ""
 "znamená 0,5 sekundy. Ak je zaškrtávacie pole zlomku sekundy zapnuté, ale "
 "jeho pole ostane prázdne, do súboru sa neuloží žiadna hodnota."
 
-#: ../../post_processing/metadata_editor.rst:85
+#: ../../post_processing/metadata_editor.rst:83
+msgid ""
+"The **Sync XMP creation date** and **Sync IPTC creation date** check boxes "
+"are enabled when the **Creation date and time** checkbox is checked. They "
+"copy the creation date and time entered above to the other formats: the XMP "
+"creation date entries (``Xmp.xmp.CreateDate``, ``Xmp.photoshop."
+"DateCreated``, ``Xmp.tiff.DateTime``, ``Xmp.exif.DateTimeOriginal``, ``Xmp."
+"xmp.MetadataDate``, and ``Xmp.xmp.ModifyDate``) and the IPTC entries ``Iptc."
+"Application2.DateCreated`` and ``Iptc.Application2.TimeCreated``. Exif does "
+"not store a time zone, so the values are copied without one, replacing any "
+"time zone previously stored in these entries. Both check boxes apply only to "
+"the creation date: the **Original** and **Digitization** dates are never "
+"copied to the other formats. The check box states are remembered between "
+"sessions."
+msgstr ""
+
+#: ../../post_processing/metadata_editor.rst:89
 msgid "The Exif Date and Time View from Edit Metadata Tool"
 msgstr "Zobrazenie dátumu a času Exif v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:88
+#: ../../post_processing/metadata_editor.rst:92
 msgid "Lens"
 msgstr "Šošovka"
 
-#: ../../post_processing/metadata_editor.rst:90
+#: ../../post_processing/metadata_editor.rst:94
 msgid ""
 "This view supports editing of information on the lens used with the camera."
 msgstr ""
 "Toto zobrazenie podporuje úpravu informácií o objektíve použitom s "
 "fotoaparátom."
 
-#: ../../post_processing/metadata_editor.rst:92
+#: ../../post_processing/metadata_editor.rst:96
 msgid ""
 "**Focal length**: this checkbox allows you to edit the lens focal length in "
 "millimeters used by camera to take the picture."
@@ -334,7 +372,7 @@ msgstr ""
 "ohniskovú vzdialenosť objektívu v milimetroch, ktorú fotoaparát použil pri "
 "snímaní fotografie."
 
-#: ../../post_processing/metadata_editor.rst:93
+#: ../../post_processing/metadata_editor.rst:97
 msgid ""
 "**Focal length in 35mm film**: this checkbox allows you to edit the "
 "equivalent focal length assuming a 35mm film camera, in mm. A value of 0 "
@@ -344,7 +382,7 @@ msgstr ""
 "upraviť ekvivalentnú ohniskovú vzdialenosť pri predpoklade fotoaparátu s "
 "35mm filmom, v mm. Hodnota 0 znamená, že ohnisková vzdialenosť je neznáma."
 
-#: ../../post_processing/metadata_editor.rst:94
+#: ../../post_processing/metadata_editor.rst:98
 msgid ""
 "**Digital zoom ratio**: this checkbox allows you to edit the digital zoom "
 "ratio used by camera to take the picture."
@@ -352,7 +390,7 @@ msgstr ""
 "**Pomer digitálneho zoomu**: toto zaškrtávacie políčko umožňuje upraviť "
 "pomer digitálneho zoomu, ktorý fotoaparát použil pri snímaní fotografie."
 
-#: ../../post_processing/metadata_editor.rst:95
+#: ../../post_processing/metadata_editor.rst:99
 msgid ""
 "**Lens aperture**: this checkbox allows you to edit the lens aperture (f-"
 "number) used by camera to take the picture."
@@ -360,7 +398,7 @@ msgstr ""
 "**Clona objektívu**: toto zaškrtávacie políčko umožňuje upraviť clonu "
 "objektívu (f-číslo), ktorú fotoaparát použil pri snímaní fotografie."
 
-#: ../../post_processing/metadata_editor.rst:96
+#: ../../post_processing/metadata_editor.rst:100
 msgid ""
 "**Max. lens aperture**: this checkbox allows you to edit the smallest "
 "aperture (f-number) of the lens used by camera to take the picture."
@@ -369,15 +407,15 @@ msgstr ""
 "najmenšiu clonu (f-číslo) objektívu, ktorý fotoaparát použil pri snímaní "
 "fotografie."
 
-#: ../../post_processing/metadata_editor.rst:102
+#: ../../post_processing/metadata_editor.rst:106
 msgid "The Exif Lens View from Edit Metadata Tool"
 msgstr "Zobrazenie objektívu Exif v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:105
+#: ../../post_processing/metadata_editor.rst:109
 msgid "Device"
 msgstr "Zariadenie"
 
-#: ../../post_processing/metadata_editor.rst:107
+#: ../../post_processing/metadata_editor.rst:111
 msgid ""
 "This view supports editing of the settings used by the camera to take the "
 "shot."
@@ -385,7 +423,7 @@ msgstr ""
 "Toto zobrazenie podporuje úpravu nastavení, ktoré fotoaparát použil pri "
 "snímaní záberu."
 
-#: ../../post_processing/metadata_editor.rst:111
+#: ../../post_processing/metadata_editor.rst:115
 msgid ""
 "`Exif Makernotes <https://en.wikipedia.org/wiki/"
 "Exchangeable_image_file_format#MakerNote_data>`_ can be unreadable if you "
@@ -395,7 +433,7 @@ msgstr ""
 "Exchangeable_image_file_format#MakerNote_data>`_ môžu byť nečitateľné, ak "
 "nastavíte nesprávny popis **výrobcu/modelu zariadenia**."
 
-#: ../../post_processing/metadata_editor.rst:113
+#: ../../post_processing/metadata_editor.rst:117
 msgid ""
 "**Device manufacturer**: this checkbox allows you to edit the manufacturer "
 "of the camera (or scanner) used to take the picture. This field is limited "
@@ -405,7 +443,7 @@ msgstr ""
 "fotoaparátu (alebo skenera) použitého na snímanie fotografie. Toto pole je "
 "obmedzené na znaky ASCII."
 
-#: ../../post_processing/metadata_editor.rst:114
+#: ../../post_processing/metadata_editor.rst:118
 msgid ""
 "**Device model**: this checkbox allows you to edit the model of the camera "
 "(or scanner) used to take the picture. This field is limited to ASCII "
@@ -415,7 +453,7 @@ msgstr ""
 "fotoaparátu (alebo skenera) použitého na snímanie fotografie. Toto pole je "
 "obmedzené na znaky ASCII."
 
-#: ../../post_processing/metadata_editor.rst:115
+#: ../../post_processing/metadata_editor.rst:119
 msgid ""
 "**Device type**: this checkbox allows you to edit the camera (or scanner) "
 "type used to take the picture. Possible values are **Film scanner**, "
@@ -426,7 +464,7 @@ msgstr ""
 "sú **Filmový skener**, **Skener reflexných odtlačkov** a **Digitálny "
 "fotoaparát**."
 
-#: ../../post_processing/metadata_editor.rst:116
+#: ../../post_processing/metadata_editor.rst:120
 msgid ""
 "**Exposure time**: this checkbox allows you to edit the exposure time of "
 "picture, given in seconds."
@@ -434,7 +472,7 @@ msgstr ""
 "**Čas expozície**: toto zaškrtávacie políčko umožňuje upraviť čas expozície "
 "fotografie udaný v sekundách."
 
-#: ../../post_processing/metadata_editor.rst:117
+#: ../../post_processing/metadata_editor.rst:121
 msgid ""
 "**Exposure program**: this checkbox allows you to edit the program used by "
 "the camera to set exposure when the picture was taken. Possible values are "
@@ -448,7 +486,7 @@ msgstr ""
 "clony**, **Priorita uzávierky**, **Kreatívny program**, **Akčný program**, "
 "**Režim portrét** a **Režim krajina**."
 
-#: ../../post_processing/metadata_editor.rst:118
+#: ../../post_processing/metadata_editor.rst:122
 msgid ""
 "**Exposure mode**: this checkbox allows you to edit the mode used by the "
 "camera to set exposure when the picture was taken. In auto-bracketing mode, "
@@ -461,7 +499,7 @@ msgstr ""
 "rôznych nastaveniach expozície. Možné hodnoty sú **Automatický**, "
 "**Manuálny** a **Automatický braketing**."
 
-#: ../../post_processing/metadata_editor.rst:119
+#: ../../post_processing/metadata_editor.rst:123
 msgid ""
 "**Exposure bias**: this checkbox allows you to edit the exposure bias value "
 "(in APEX units) used by the camera to take the picture."
@@ -470,7 +508,7 @@ msgstr ""
 "korekcie expozície (v jednotkách APEX), ktorú fotoaparát použil pri snímaní "
 "fotografie."
 
-#: ../../post_processing/metadata_editor.rst:120
+#: ../../post_processing/metadata_editor.rst:124
 msgid ""
 "**Metering mode**: this checkbox allows you to edit the metering mode used "
 "by the camera to set exposure when the picture was taken. Possible values "
@@ -482,7 +520,7 @@ msgstr ""
 "Možné hodnoty sú **Neznámy**, **Priemerný**, **Stredovo vážený priemer**, "
 "**Bodový**, **Viacbodový**, **Viacsegmentový**, **Čiastočný** a **Iný**."
 
-#: ../../post_processing/metadata_editor.rst:121
+#: ../../post_processing/metadata_editor.rst:125
 msgid ""
 "**Sensitivity**: this checkbox allows you to edit the ISO Speed of the "
 "camera which took the picture."
@@ -490,7 +528,7 @@ msgstr ""
 "**Citlivosť**: toto zaškrtávacie políčko umožňuje upraviť rýchlosť ISO "
 "fotoaparátu, ktorý fotografiu nasnímal."
 
-#: ../../post_processing/metadata_editor.rst:122
+#: ../../post_processing/metadata_editor.rst:126
 msgid ""
 "**Sensing method**: this checkbox allows you to edit the image sensor type "
 "used by the camera to take the picture. Possible values are **Not defined**, "
@@ -505,7 +543,7 @@ msgstr ""
 "**Sekvenčná farebná plocha**, **Trilineárny senzor** a **Sekvenčný farebný "
 "lineárny**."
 
-#: ../../post_processing/metadata_editor.rst:123
+#: ../../post_processing/metadata_editor.rst:127
 msgid ""
 "**Scene capture type**: this checkbox allows you to edit the type of scene "
 "used by the camera to take the picture. Possible values are **Standard**, "
@@ -515,7 +553,7 @@ msgstr ""
 "scény, ktorý fotoaparát použil pri snímaní fotografie. Možné hodnoty sú "
 "**Štandardný**, **Krajina**, **Portrét** a **Nočná scéna**."
 
-#: ../../post_processing/metadata_editor.rst:124
+#: ../../post_processing/metadata_editor.rst:128
 msgid ""
 "**Subject distance type**: this checkbox allows you to edit the type of "
 "distance between the subject and the image input equipment. Possible values "
@@ -525,20 +563,20 @@ msgstr ""
 "typ vzdialenosti medzi predmetom a zariadením na snímanie obrázkov. Možné "
 "hodnoty sú **Neznáma**, **Makro**, **Blízky pohľad** a **Vzdialený pohľad**."
 
-#: ../../post_processing/metadata_editor.rst:130
+#: ../../post_processing/metadata_editor.rst:134
 msgid "The Exif Device View from Edit Metadata Tool"
 msgstr "Zobrazenie zariadenia Exif v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:133
+#: ../../post_processing/metadata_editor.rst:137
 msgid "Light"
 msgstr "Svetlo"
 
-#: ../../post_processing/metadata_editor.rst:135
+#: ../../post_processing/metadata_editor.rst:139
 msgid "This view supports editing of light source condition for the image."
 msgstr ""
 "Toto zobrazenie podporuje úpravu podmienok svetelného zdroja pre obrázok."
 
-#: ../../post_processing/metadata_editor.rst:137
+#: ../../post_processing/metadata_editor.rst:141
 msgid ""
 "**Light source**: this checkbox allows you to edit the kind of light source "
 "used to take the picture."
@@ -546,7 +584,7 @@ msgstr ""
 "**Svetelný zdroj**: toto zaškrtávacie políčko umožňuje upraviť druh "
 "svetelného zdroja použitého pri snímaní fotografie."
 
-#: ../../post_processing/metadata_editor.rst:138
+#: ../../post_processing/metadata_editor.rst:142
 msgid ""
 "**Flash mode**: this checkbox allows you to edit the flash program mode used "
 "by the camera to take the picture."
@@ -554,7 +592,7 @@ msgstr ""
 "**Režim blesku**: toto zaškrtávacie políčko umožňuje upraviť režim programu "
 "blesku, ktorý fotoaparát použil pri snímaní fotografie."
 
-#: ../../post_processing/metadata_editor.rst:139
+#: ../../post_processing/metadata_editor.rst:143
 msgid ""
 "**Flash energy**: this checkbox allows you to edit the flash energy used to "
 "take the picture in BCPS units. Beam Candle Power Seconds is the measure of "
@@ -568,7 +606,7 @@ msgstr ""
 "do lúča reflektorom alebo objektívom. Táto hodnota je efektívna intenzita za "
 "obdobie jednej sekundy."
 
-#: ../../post_processing/metadata_editor.rst:140
+#: ../../post_processing/metadata_editor.rst:144
 msgid ""
 "**White balance**: this checkbox allows you to edit the white balance mode "
 "set by the camera when the picture was taken. Possible values are **Auto** "
@@ -578,21 +616,21 @@ msgstr ""
 "vyváženia bielej nastavený fotoaparátom pri snímaní fotografie. Možné "
 "hodnoty sú **Automatické** a **Manuálne**."
 
-#: ../../post_processing/metadata_editor.rst:146
+#: ../../post_processing/metadata_editor.rst:150
 msgid "The Exif Light View from Edit Metadata Tool"
 msgstr "Zobrazenie svetla Exif v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:149
+#: ../../post_processing/metadata_editor.rst:153
 msgid "Adjustments"
 msgstr "Úpravy"
 
-#: ../../post_processing/metadata_editor.rst:151
+#: ../../post_processing/metadata_editor.rst:155
 msgid "This view supports editing of technical details used by camera."
 msgstr ""
 "Toto zobrazenie podporuje úpravu technických podrobností, ktoré fotoaparát "
 "použil."
 
-#: ../../post_processing/metadata_editor.rst:153
+#: ../../post_processing/metadata_editor.rst:157
 msgid ""
 "**Brightness**: this checkbox allows you to edit the brightness adjustment "
 "value in APEX unit used by camera to take the picture."
@@ -600,7 +638,7 @@ msgstr ""
 "**Jas**: toto zaškrtávacie políčko umožňuje upraviť hodnotu nastavenia jasu "
 "v jednotkách APEX, ktorú fotoaparát použil pri snímaní fotografie."
 
-#: ../../post_processing/metadata_editor.rst:154
+#: ../../post_processing/metadata_editor.rst:158
 msgid ""
 "**Gain Control**: this checkbox allows you to edit the degree of overall "
 "image gain adjustment used by camera to take the picture. Possible values "
@@ -613,7 +651,7 @@ msgstr ""
 "**Veľké zvýšenie zosilnenia**, **Malé zníženie zosilnenia** a **Veľké "
 "zníženie zosilnenia**."
 
-#: ../../post_processing/metadata_editor.rst:155
+#: ../../post_processing/metadata_editor.rst:159
 msgid ""
 "**Contrast**: this checkbox allows you to edit the direction of contrast "
 "processing applied by the camera to take the picture. Possible values are "
@@ -623,7 +661,7 @@ msgstr ""
 "kontrastu, ktorý fotoaparát použil pri snímaní fotografie. Možné hodnoty sú "
 "**Normálny**, **Mäkký** a **Tvrdý**."
 
-#: ../../post_processing/metadata_editor.rst:156
+#: ../../post_processing/metadata_editor.rst:160
 msgid ""
 "**Saturation**: this checkbox allows you to edit the direction of saturation "
 "processing applied by the camera to take the picture. Possible values are "
@@ -633,7 +671,7 @@ msgstr ""
 "sýtosti, ktorý fotoaparát použil pri snímaní fotografie. Možné hodnoty sú "
 "**Normálna**, **Nízka** a **Vysoká**."
 
-#: ../../post_processing/metadata_editor.rst:157
+#: ../../post_processing/metadata_editor.rst:161
 msgid ""
 "**Sharpness**: this checkbox allows you to edit the direction of sharpness "
 "processing applied by the camera to take the picture. Possible values are "
@@ -643,7 +681,7 @@ msgstr ""
 "ostrosti, ktorý fotoaparát použil pri snímaní fotografie. Možné hodnoty sú "
 "**Normálna**, **Mäkká** a **Tvrdá**."
 
-#: ../../post_processing/metadata_editor.rst:158
+#: ../../post_processing/metadata_editor.rst:162
 msgid ""
 "**Custom rendered**: this checkbox allows you to edit the use of special "
 "processing on image data, such as rendering geared to output. Possible "
@@ -654,15 +692,15 @@ msgstr ""
 "prispôsobeného výstupu. Možné hodnoty sú **Normálny proces** a **Vlastný "
 "proces**."
 
-#: ../../post_processing/metadata_editor.rst:164
+#: ../../post_processing/metadata_editor.rst:168
 msgid "The Exif Adjustments View from Edit Metadata Tool"
 msgstr "Zobrazenie nastavení Exif v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:169
+#: ../../post_processing/metadata_editor.rst:173
 msgid "IPTC Tab"
 msgstr "Karta IPTC"
 
-#: ../../post_processing/metadata_editor.rst:171
+#: ../../post_processing/metadata_editor.rst:175
 msgid ""
 "The sections available in this tab group are the most common IPTC tags used "
 "by photo-agencies. They are listed for editing with standardized values."
@@ -671,7 +709,7 @@ msgstr ""
 "fotografickými agentúrami. Sú uvedené na úpravu so štandardizovanými "
 "hodnotami."
 
-#: ../../post_processing/metadata_editor.rst:173
+#: ../../post_processing/metadata_editor.rst:177
 msgid ""
 "Pre-configured subjects can be used to describe the items contents based on "
 "IPTC reference codes. All text fields in IPTC tab are limited in size. "
@@ -686,17 +724,17 @@ msgstr ""
 "záznamami možno spravovať pomocou tlačidiel **Pridať**, **Odstrániť** a "
 "**Nahradiť** umiestnených pri upravovanom zozname."
 
-#: ../../post_processing/metadata_editor.rst:176
-#: ../../post_processing/metadata_editor.rst:347
+#: ../../post_processing/metadata_editor.rst:180
+#: ../../post_processing/metadata_editor.rst:351
 msgid "Content"
 msgstr "Obsah"
 
-#: ../../post_processing/metadata_editor.rst:178
-#: ../../post_processing/metadata_editor.rst:349
+#: ../../post_processing/metadata_editor.rst:182
+#: ../../post_processing/metadata_editor.rst:353
 msgid "This view supports editing of the visual content of the item."
 msgstr "Toto zobrazenie podporuje úpravu vizuálneho obsahu položky."
 
-#: ../../post_processing/metadata_editor.rst:180
+#: ../../post_processing/metadata_editor.rst:184
 msgid ""
 "**Headline**: this checkbox allows you to edit the content synopsis. This "
 "field is limited to 256 characters."
@@ -704,7 +742,7 @@ msgstr ""
 "**Titulok**: toto zaškrtávacie políčko umožňuje upraviť synopsu obsahu. Toto "
 "pole je obmedzené na 256 znakov."
 
-#: ../../post_processing/metadata_editor.rst:181
+#: ../../post_processing/metadata_editor.rst:185
 msgid ""
 "**Caption**: this checkbox allows you to edit the content description. This "
 "field is limited to 2000 characters. This field can be synchronized with the "
@@ -714,7 +752,7 @@ msgstr ""
 "pole je obmedzené na 2000 znakov. Toto pole možno synchronizovať so "
 "**sekciou komentárov JFIF** a **komentárom Exif**."
 
-#: ../../post_processing/metadata_editor.rst:182
+#: ../../post_processing/metadata_editor.rst:186
 msgid ""
 "**Caption Writer**: this checkbox allows you to edit the names of the "
 "caption authors. Multiple entries limited to 32 characters each can be "
@@ -724,21 +762,21 @@ msgstr ""
 "popisov. K zoznamu možno pripojiť viacero záznamov obmedzených na 32 znakov "
 "každý."
 
-#: ../../post_processing/metadata_editor.rst:188
+#: ../../post_processing/metadata_editor.rst:192
 msgid "The IPTC Content View from Edit Metadata Tool"
 msgstr "Zobrazenie obsahu IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:191
-#: ../../post_processing/metadata_editor.rst:364
+#: ../../post_processing/metadata_editor.rst:195
+#: ../../post_processing/metadata_editor.rst:368
 msgid "Origin"
 msgstr "Pôvod"
 
-#: ../../post_processing/metadata_editor.rst:193
-#: ../../post_processing/metadata_editor.rst:366
+#: ../../post_processing/metadata_editor.rst:197
+#: ../../post_processing/metadata_editor.rst:370
 msgid "This view groups formal descriptive information about the item."
 msgstr "Toto zobrazenie zoskupuje formálne opisné informácie o položke."
 
-#: ../../post_processing/metadata_editor.rst:195
+#: ../../post_processing/metadata_editor.rst:199
 msgid ""
 "**Digitization date** and **Digitization time**: these checkboxes allow you "
 "to edit the date, time, and zone of the digital representation. Use the "
@@ -751,13 +789,22 @@ msgstr ""
 "tlačidlom na pravej strane obnovte časovú pečiatku na aktuálny dátum "
 "počítača."
 
-#: ../../post_processing/metadata_editor.rst:196
+#: ../../post_processing/metadata_editor.rst:200
+#, fuzzy
+#| msgid ""
+#| "**Creation date** and **Creation time**: these checkboxes allow you to "
+#| "edit the date, time, and zone of the intellectual content. Use the "
+#| "calendar editor widget on the bottom to select the time-stamp and the "
+#| "button on the right side to reset time-stamp to the current computer "
+#| "date. These values can be synchronized with the **Exif Creation date**."
 msgid ""
 "**Creation date** and **Creation time**: these checkboxes allow you to edit "
 "the date, time, and zone of the intellectual content. Use the calendar "
 "editor widget on the bottom to select the time-stamp and the button on the "
-"right side to reset time-stamp to the current computer date. These values "
-"can be synchronized with the **Exif Creation date**."
+"right side to reset time-stamp to the current computer date. When the **Sync "
+"Exif creation date** check box is checked, the IPTC creation date and time "
+"are also copied to the Exif creation date (``Exif.Image.DateTime``), without "
+"the time zone."
 msgstr ""
 "**Dátum vytvorenia** a **Čas vytvorenia**: tieto zaškrtávacie políčka "
 "umožňujú upraviť dátum, čas a časové pásmo intelektuálneho obsahu. Na výber "
@@ -765,7 +812,7 @@ msgstr ""
 "tlačidlom na pravej strane obnovte časovú pečiatku na aktuálny dátum "
 "počítača. Tieto hodnoty možno synchronizovať s **dátumom vytvorenia Exif**."
 
-#: ../../post_processing/metadata_editor.rst:197
+#: ../../post_processing/metadata_editor.rst:201
 msgid ""
 "**Location**: this checkbox allows you to edit the full country names "
 "referenced by the content. Multiple pre-configured entries can be appended "
@@ -775,7 +822,7 @@ msgstr ""
 "odkazovaných obsahom. K zoznamu možno pripojiť viacero predkonfigurovaných "
 "záznamov."
 
-#: ../../post_processing/metadata_editor.rst:198
+#: ../../post_processing/metadata_editor.rst:202
 msgid ""
 "**City**: this checkbox allows you to edit the city of content origin. This "
 "field is limited to 32 characters."
@@ -783,7 +830,7 @@ msgstr ""
 "**Mesto**: toto zaškrtávacie políčko umožňuje upraviť mesto pôvodu obsahu. "
 "Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:199
+#: ../../post_processing/metadata_editor.rst:203
 msgid ""
 "**Sublocation**: this checkbox allows you to edit the content location "
 "within city. This field is limited to 32 characters."
@@ -791,7 +838,7 @@ msgstr ""
 "**Podpoloha**: toto zaškrtávacie políčko umožňuje upraviť polohu obsahu v "
 "rámci mesta. Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:200
+#: ../../post_processing/metadata_editor.rst:204
 msgid ""
 "**State/Province**: this checkbox allows you to edit the Province or State "
 "of content origin. This field is limited to 32 characters."
@@ -799,8 +846,8 @@ msgstr ""
 "**Štát/Provincia**: toto zaškrtávacie políčko umožňuje upraviť provinciu "
 "alebo štát pôvodu obsahu. Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:201
-#: ../../post_processing/metadata_editor.rst:374
+#: ../../post_processing/metadata_editor.rst:205
+#: ../../post_processing/metadata_editor.rst:378
 msgid ""
 "**Country**: this checkbox allows you to select the country name of content "
 "origin."
@@ -808,16 +855,16 @@ msgstr ""
 "**Krajina**: toto zaškrtávacie políčko umožňuje vybrať názov krajiny pôvodu "
 "obsahu."
 
-#: ../../post_processing/metadata_editor.rst:207
+#: ../../post_processing/metadata_editor.rst:211
 msgid "The IPTC Origin View from Edit Metadata Tool"
 msgstr "Zobrazenie pôvodu IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:210
-#: ../../post_processing/metadata_editor.rst:383
+#: ../../post_processing/metadata_editor.rst:214
+#: ../../post_processing/metadata_editor.rst:387
 msgid "Credits"
 msgstr "Zásluhy"
 
-#: ../../post_processing/metadata_editor.rst:212
+#: ../../post_processing/metadata_editor.rst:216
 msgid ""
 "This view supports editing of credit and copyright information about the "
 "item."
@@ -825,7 +872,7 @@ msgstr ""
 "Toto zobrazenie podporuje úpravu informácií o kreditoch a autorských právach "
 "k položke."
 
-#: ../../post_processing/metadata_editor.rst:214
+#: ../../post_processing/metadata_editor.rst:218
 msgid ""
 "**Byline**: this checkbox allows you to edit the names of content creators. "
 "Multiple text entries limited to 32 characters can be appended to the list."
@@ -834,7 +881,7 @@ msgstr ""
 "obsahu. K zoznamu možno pripojiť viacero textových záznamov obmedzených na "
 "32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:215
+#: ../../post_processing/metadata_editor.rst:219
 msgid ""
 "**Byline Title**: this checkbox allows you to edit the titles of content "
 "creators. Multiple text entries limited to 32 characters can be appended to "
@@ -844,7 +891,7 @@ msgstr ""
 "tvorcov obsahu. K zoznamu možno pripojiť viacero textových záznamov "
 "obmedzených na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:216
+#: ../../post_processing/metadata_editor.rst:220
 msgid ""
 "**Contact**: this checkbox allows you to edit the persons or organization to "
 "contact. Multiple text entries limited to 128 characters can be appended to "
@@ -854,7 +901,7 @@ msgstr ""
 "organizáciu na kontaktovanie. K zoznamu možno pripojiť viacero textových "
 "záznamov obmedzených na 128 znakov."
 
-#: ../../post_processing/metadata_editor.rst:217
+#: ../../post_processing/metadata_editor.rst:221
 msgid ""
 "**Credit**: this checkbox allows you to edit the content provider. This "
 "field is limited to 32 characters."
@@ -862,7 +909,7 @@ msgstr ""
 "**Kredit**: toto zaškrtávacie políčko umožňuje upraviť poskytovateľa obsahu. "
 "Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:218
+#: ../../post_processing/metadata_editor.rst:222
 msgid ""
 "**Source**: this checkbox allows you to edit the original owner of the "
 "content. This field is limited to 32 characters."
@@ -870,7 +917,7 @@ msgstr ""
 "**Zdroj**: toto zaškrtávacie políčko umožňuje upraviť pôvodného vlastníka "
 "obsahu. Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:219
+#: ../../post_processing/metadata_editor.rst:223
 msgid ""
 "**Copyright**: this checkbox allows you to edit the necessary copyright "
 "notice. This field is limited to 128 characters."
@@ -878,20 +925,20 @@ msgstr ""
 "**Autorské práva**: toto zaškrtávacie políčko umožňuje upraviť potrebné "
 "oznámenie o autorských právach. Toto pole je obmedzené na 128 znakov."
 
-#: ../../post_processing/metadata_editor.rst:225
+#: ../../post_processing/metadata_editor.rst:229
 msgid "The IPTC Credits View from Edit Metadata Tool"
 msgstr "Zobrazenie kreditov IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:230
-#: ../../post_processing/metadata_editor.rst:400
+#: ../../post_processing/metadata_editor.rst:234
+#: ../../post_processing/metadata_editor.rst:404
 msgid "Subjects"
 msgstr "Témy"
 
-#: ../../post_processing/metadata_editor.rst:232
+#: ../../post_processing/metadata_editor.rst:236
 msgid "This view supports editing of subject information about the item."
 msgstr "Toto zobrazenie podporuje úpravu informácií o predmete položky."
 
-#: ../../post_processing/metadata_editor.rst:234
+#: ../../post_processing/metadata_editor.rst:238
 msgid ""
 "**Use structured definition of the subject matter**: this checkbox allows "
 "you to edit the `IPTC/NAA taxonomy subject codes <https://iptc.org/standards/"
@@ -909,7 +956,7 @@ msgstr ""
 "definíciu** umožňuje prispôsobiť hodnoty. K zoznamu referencií možno "
 "pripojiť viac ako jeden záznam."
 
-#: ../../post_processing/metadata_editor.rst:235
+#: ../../post_processing/metadata_editor.rst:239
 msgid ""
 "**IPR**: this field is the Informative Provider Reference. I.P.R is a name "
 "registered with the IPTC/NAA, identifying the provider that provides an "
@@ -921,7 +968,7 @@ msgstr ""
 "indikátor obsahu. Predvolená hodnota pre I.P.R. je *IPTC*, ak sa používa "
 "štandardný referenčný kód. Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:236
+#: ../../post_processing/metadata_editor.rst:240
 msgid ""
 "**Reference**: this field is the Subject Reference Number. Provides a "
 "numeric code to indicate the Subject Name plus optional Subject Matter and "
@@ -941,7 +988,7 @@ msgstr ""
 "používa štandardný referenčný kód, tieto zoznamy sú referenčné verzie v "
 "anglickom jazyku. Toto pole je obmedzené na 8-miestny kód."
 
-#: ../../post_processing/metadata_editor.rst:237
+#: ../../post_processing/metadata_editor.rst:241
 msgid ""
 "**Name**: this field is the Subject Name. English language is used if you "
 "selected a standard IPTC/NAA reference code. This field is limited to 64 "
@@ -951,7 +998,7 @@ msgstr ""
 "vybrali štandardný referenčný kód IPTC/NAA. Toto pole je obmedzené na 64 "
 "znakov."
 
-#: ../../post_processing/metadata_editor.rst:238
+#: ../../post_processing/metadata_editor.rst:242
 msgid ""
 "**Matter**: this field is the Subject Matter Name. English language is used "
 "if you selected a standard IPTC/NAA reference code. This field is limited to "
@@ -961,7 +1008,7 @@ msgstr ""
 "ste vybrali štandardný referenčný kód IPTC/NAA. Toto pole je obmedzené na 64 "
 "znakov."
 
-#: ../../post_processing/metadata_editor.rst:239
+#: ../../post_processing/metadata_editor.rst:243
 msgid ""
 "**Details**: this field is the Subject Detail Name. English language is used "
 "if you selected a standard IPTC/NAA reference code. This field is limited to "
@@ -971,21 +1018,21 @@ msgstr ""
 "použije, ak ste vybrali štandardný referenčný kód IPTC/NAA. Toto pole je "
 "obmedzené na 64 znakov."
 
-#: ../../post_processing/metadata_editor.rst:245
+#: ../../post_processing/metadata_editor.rst:249
 msgid "The IPTC Subjects View from Edit Metadata Tool"
 msgstr "Zobrazenie predmetov IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:250
-#: ../../post_processing/metadata_editor.rst:411
+#: ../../post_processing/metadata_editor.rst:254
+#: ../../post_processing/metadata_editor.rst:415
 msgid "Keywords"
 msgstr "Kľúčové slová"
 
-#: ../../post_processing/metadata_editor.rst:252
+#: ../../post_processing/metadata_editor.rst:256
 msgid "This view supports editing of keywords relevant to the item."
 msgstr ""
 "Toto zobrazenie podporuje úpravu kľúčových slov relevantných pre položku."
 
-#: ../../post_processing/metadata_editor.rst:254
+#: ../../post_processing/metadata_editor.rst:258
 msgid ""
 "The **Use information retrieval words** checkbox allows you to edit the "
 "keywords list used to define the content. A text field below allows you to "
@@ -1001,20 +1048,20 @@ msgstr ""
 "Tlačidlo **Odstrániť** odstraňuje záznam zo zoznamu a tlačidlo **Nahradiť** "
 "zmení aktuálne vybranú položku v zozname na upravenú hodnotu kľúčového slova."
 
-#: ../../post_processing/metadata_editor.rst:260
+#: ../../post_processing/metadata_editor.rst:264
 msgid "The IPTC Keywords View from Edit Metadata Tool"
 msgstr "Zobrazenie kľúčových slov IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:265
-#: ../../post_processing/metadata_editor.rst:422
+#: ../../post_processing/metadata_editor.rst:269
+#: ../../post_processing/metadata_editor.rst:426
 msgid "Categories"
 msgstr "Kategórie"
 
-#: ../../post_processing/metadata_editor.rst:267
+#: ../../post_processing/metadata_editor.rst:271
 msgid "This view supports editing of categories relevant to the item."
 msgstr "Toto zobrazenie podporuje úpravu kategórií relevantných pre položku."
 
-#: ../../post_processing/metadata_editor.rst:269
+#: ../../post_processing/metadata_editor.rst:273
 msgid ""
 "The **Identify subject of content** checkbox allows you to edit the "
 "categories list used to classify the content. A text field on the right "
@@ -1024,7 +1071,7 @@ msgstr ""
 "zoznam kategórií používaných na klasifikáciu obsahu. Textové pole na pravej "
 "strane umožňuje zadať nové ID kategórie obmedzené na 3 znaky."
 
-#: ../../post_processing/metadata_editor.rst:271
+#: ../../post_processing/metadata_editor.rst:275
 msgid ""
 "The **Supplemental categories** checkbox on the bottom allows you to edit a "
 "new supplemental category of content. This field is limited to 32 "
@@ -1038,21 +1085,21 @@ msgstr ""
 "**Odstrániť** odstraňuje záznam zo zoznamu a tlačidlo **Nahradiť** zmení "
 "aktuálne vybranú položku v zozname na upravené hodnoty."
 
-#: ../../post_processing/metadata_editor.rst:277
+#: ../../post_processing/metadata_editor.rst:281
 msgid "The IPTC Categories View from Edit Metadata Tool"
 msgstr "Zobrazenie kategórií IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:280
-#: ../../post_processing/metadata_editor.rst:433
+#: ../../post_processing/metadata_editor.rst:284
+#: ../../post_processing/metadata_editor.rst:437
 msgid "Status"
 msgstr "Stav"
 
-#: ../../post_processing/metadata_editor.rst:282
-#: ../../post_processing/metadata_editor.rst:435
+#: ../../post_processing/metadata_editor.rst:286
+#: ../../post_processing/metadata_editor.rst:439
 msgid "This view supports editing of workflow information."
 msgstr "Toto zobrazenie podporuje úpravu informácií o pracovnom postupe."
 
-#: ../../post_processing/metadata_editor.rst:284
+#: ../../post_processing/metadata_editor.rst:288
 msgid ""
 "**Title**: this checkbox allows you to edit the shorthand reference of "
 "content. This field is limited to 64 characters."
@@ -1060,7 +1107,7 @@ msgstr ""
 "**Názov**: toto zaškrtávacie políčko umožňuje upraviť skrátený odkaz na "
 "obsah. Toto pole je obmedzené na 64 znakov."
 
-#: ../../post_processing/metadata_editor.rst:285
+#: ../../post_processing/metadata_editor.rst:289
 msgid ""
 "**Edit Status**: this checkbox allows you to edit the title of content "
 "status. This field is limited to 64 characters."
@@ -1068,7 +1115,7 @@ msgstr ""
 "**Stav úprav**: toto zaškrtávacie políčko umožňuje upraviť názov stavu "
 "obsahu. Toto pole je obmedzené na 64 znakov."
 
-#: ../../post_processing/metadata_editor.rst:286
+#: ../../post_processing/metadata_editor.rst:290
 msgid ""
 "**Job Identifier**: this checkbox allows you to edit the string that "
 "identifies content that recurs. This field is limited to 32 characters."
@@ -1077,7 +1124,7 @@ msgstr ""
 "ktorý identifikuje obsah, ktorý sa opakuje. Toto pole je obmedzené na 32 "
 "znakov."
 
-#: ../../post_processing/metadata_editor.rst:287
+#: ../../post_processing/metadata_editor.rst:291
 msgid ""
 "**Special Instructions**: this checkbox allows you to edit the editorial "
 "usage instructions. This field is limited to 256 characters."
@@ -1085,21 +1132,21 @@ msgstr ""
 "**Špeciálne pokyny**: toto zaškrtávacie políčko umožňuje upraviť redakčné "
 "pokyny na použitie. Toto pole je obmedzené na 256 znakov."
 
-#: ../../post_processing/metadata_editor.rst:293
+#: ../../post_processing/metadata_editor.rst:297
 msgid "The IPTC Status View from Edit Metadata Tool"
 msgstr "Zobrazenie stavu IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:296
-#: ../../post_processing/metadata_editor.rst:449
+#: ../../post_processing/metadata_editor.rst:300
+#: ../../post_processing/metadata_editor.rst:453
 msgid "Properties"
 msgstr "Vlastnosti"
 
-#: ../../post_processing/metadata_editor.rst:298
-#: ../../post_processing/metadata_editor.rst:451
+#: ../../post_processing/metadata_editor.rst:302
+#: ../../post_processing/metadata_editor.rst:455
 msgid "This view supports editing of workflow properties."
 msgstr "Toto zobrazenie podporuje úpravu vlastností pracovného postupu."
 
-#: ../../post_processing/metadata_editor.rst:300
+#: ../../post_processing/metadata_editor.rst:304
 msgid ""
 "**Release date** and **Release time**: these checkboxes allow you to edit "
 "the earliest intended usable date, time, and zone of intellectual content. "
@@ -1113,7 +1160,7 @@ msgstr ""
 "kalendárového editora v dolnej časti a tlačidlom na pravej strane obnovte "
 "časovú pečiatku na aktuálny dátum počítača."
 
-#: ../../post_processing/metadata_editor.rst:301
+#: ../../post_processing/metadata_editor.rst:305
 msgid ""
 "**Expiration date** and **Expiration time**: these checkboxes allow you to "
 "edit the latest intended usable date, time, and zone of intellectual "
@@ -1127,7 +1174,7 @@ msgstr ""
 "použite widget kalendárového editora v dolnej časti a tlačidlom na pravej "
 "strane obnovte časovú pečiatku na aktuálny dátum počítača."
 
-#: ../../post_processing/metadata_editor.rst:302
+#: ../../post_processing/metadata_editor.rst:306
 msgid ""
 "**Language**: this checkbox allows you to select the language used by the "
 "content."
@@ -1135,8 +1182,8 @@ msgstr ""
 "**Jazyk**: toto zaškrtávacie políčko umožňuje vybrať jazyk, ktorý obsah "
 "používa."
 
-#: ../../post_processing/metadata_editor.rst:303
-#: ../../post_processing/metadata_editor.rst:454
+#: ../../post_processing/metadata_editor.rst:307
+#: ../../post_processing/metadata_editor.rst:458
 msgid ""
 "**Priority**: this checkbox allows you to select the editorial urgency of "
 "content. Possible values are **0: None**, **1: high**, **2**, **3**, **4**, "
@@ -1146,7 +1193,7 @@ msgstr ""
 "obsahu. Možné hodnoty sú **0: Žiadna**, **1: vysoká**, **2**, **3**, **4**, "
 "**5: normálna**, **6**, **7**, **8: nízka** a **9: definovaná používateľom**."
 
-#: ../../post_processing/metadata_editor.rst:304
+#: ../../post_processing/metadata_editor.rst:308
 msgid ""
 "**Cycle**: this checkbox allows you to select the editorial cycle of "
 "content. Possible values are **Morning**, **Afternoon**, and **Evening**."
@@ -1154,7 +1201,7 @@ msgstr ""
 "**Cyklus**: toto zaškrtávacie políčko umožňuje vybrať redakčný cyklus "
 "obsahu. Možné hodnoty sú **Ráno**, **Popoludní** a **Večer**."
 
-#: ../../post_processing/metadata_editor.rst:305
+#: ../../post_processing/metadata_editor.rst:309
 msgid ""
 "**Type**: this checkbox allows you to select the content type. Possible "
 "values are **News**, **Data**, and **Advisory**. On the right you can edit "
@@ -1165,7 +1212,7 @@ msgstr ""
 "sú **Správy**, **Dáta** a **Poradenstvo**. Na pravej strane môžete upraviť "
 "popis redakčného typu obsahu. Toto pole je obmedzené na 64 znakov."
 
-#: ../../post_processing/metadata_editor.rst:306
+#: ../../post_processing/metadata_editor.rst:310
 msgid ""
 "**Attribute**: this checkbox allows you to select the editorial attributes "
 "of content and to edit the editorial attribute descriptions. Multiple "
@@ -1176,7 +1223,7 @@ msgstr ""
 "obsahu a upraviť popisy redakčných atribútov. K zoznamu možno pripojiť "
 "viacero záznamov. Popis je obmedzený na 64 znakov."
 
-#: ../../post_processing/metadata_editor.rst:307
+#: ../../post_processing/metadata_editor.rst:311
 msgid ""
 "**Reference**: this checkbox allows you to edit the original content "
 "transmission reference. This field is limited to 32 characters."
@@ -1184,19 +1231,19 @@ msgstr ""
 "**Referencia**: toto zaškrtávacie políčko umožňuje upraviť pôvodnú "
 "referenciu prenosu obsahu. Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:313
+#: ../../post_processing/metadata_editor.rst:317
 msgid "The IPTC Properties View from Edit Metadata Tool"
 msgstr "Zobrazenie vlastností IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:316
+#: ../../post_processing/metadata_editor.rst:320
 msgid "Envelope"
 msgstr "Obálka"
 
-#: ../../post_processing/metadata_editor.rst:318
+#: ../../post_processing/metadata_editor.rst:322
 msgid "This view supports editing of editorial details."
 msgstr "Toto zobrazenie podporuje úpravu redakčných podrobností."
 
-#: ../../post_processing/metadata_editor.rst:320
+#: ../../post_processing/metadata_editor.rst:324
 msgid ""
 "**Destination**: this checkbox allows you to edit the envelope destination. "
 "This field is limited to 1024 characters."
@@ -1204,7 +1251,7 @@ msgstr ""
 "**Cieľ**: toto zaškrtávacie políčko umožňuje upraviť cieľ obálky. Toto pole "
 "je obmedzené na 1024 znakov."
 
-#: ../../post_processing/metadata_editor.rst:321
+#: ../../post_processing/metadata_editor.rst:325
 msgid ""
 "**U.N.O ID**: this checkbox allows you to edit the Unique Name of Object "
 "identifier. This field is limited to 80 characters."
@@ -1212,7 +1259,7 @@ msgstr ""
 "**U.N.O ID**: toto zaškrtávacie políčko umožňuje upraviť jedinečný názov "
 "identifikátora objektu. Toto pole je obmedzené na 80 znakov."
 
-#: ../../post_processing/metadata_editor.rst:322
+#: ../../post_processing/metadata_editor.rst:326
 msgid ""
 "**Product ID**: this checkbox allows you to edit the product identifier. "
 "This field is limited to 32 characters."
@@ -1220,7 +1267,7 @@ msgstr ""
 "**ID produktu**: toto zaškrtávacie políčko umožňuje upraviť identifikátor "
 "produktu. Toto pole je obmedzené na 32 znakov."
 
-#: ../../post_processing/metadata_editor.rst:323
+#: ../../post_processing/metadata_editor.rst:327
 msgid ""
 "**Service ID**: this checkbox allows you to edit the service identifier. "
 "This field is limited to 10 characters."
@@ -1228,7 +1275,7 @@ msgstr ""
 "**ID služby**: toto zaškrtávacie políčko umožňuje upraviť identifikátor "
 "služby. Toto pole je obmedzené na 10 znakov."
 
-#: ../../post_processing/metadata_editor.rst:324
+#: ../../post_processing/metadata_editor.rst:328
 msgid ""
 "**Envelope ID**: this checkbox allows you to edit the envelope identifier. "
 "This field is limited to 8 characters."
@@ -1236,7 +1283,7 @@ msgstr ""
 "**ID obálky**: toto zaškrtávacie políčko umožňuje upraviť identifikátor "
 "obálky. Toto pole je obmedzené na 8 znakov."
 
-#: ../../post_processing/metadata_editor.rst:325
+#: ../../post_processing/metadata_editor.rst:329
 msgid ""
 "**Priority**: this checkbox allows you to select the envelope urgency. "
 "Possible values are **0: None**, **1: high**, **2**, **3**, **4**, **5: "
@@ -1246,13 +1293,13 @@ msgstr ""
 "Možné hodnoty sú **0: Žiadna**, **1: vysoká**, **2**, **3**, **4**, **5: "
 "normálna**, **6**, **7**, **8: nízka** a **9: definovaná používateľom**."
 
-#: ../../post_processing/metadata_editor.rst:326
+#: ../../post_processing/metadata_editor.rst:330
 msgid ""
 "**Format**: this checkbox allows you to select the envelope file format."
 msgstr ""
 "**Formát**: toto zaškrtávacie políčko umožňuje vybrať formát súboru obálky."
 
-#: ../../post_processing/metadata_editor.rst:327
+#: ../../post_processing/metadata_editor.rst:331
 msgid ""
 "**Send date** and **Send time**: these checkboxes allows you to edit the "
 "date, time, and zone when the service sent the material usable. Use the "
@@ -1265,15 +1312,15 @@ msgstr ""
 "časti a tlačidlom na pravej strane obnovte časovú pečiatku na aktuálny dátum "
 "počítača."
 
-#: ../../post_processing/metadata_editor.rst:333
+#: ../../post_processing/metadata_editor.rst:337
 msgid "The IPTC Envelope View from Edit Metadata Tool"
 msgstr "Zobrazenie obálky IPTC v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:338
+#: ../../post_processing/metadata_editor.rst:342
 msgid "XMP Tab"
 msgstr "Karta XMP"
 
-#: ../../post_processing/metadata_editor.rst:340
+#: ../../post_processing/metadata_editor.rst:344
 msgid ""
 "The sections available in this tab group XMP information which are an "
 "evolution of IPTC. XMP removes the limitations of text size and introduce "
@@ -1287,7 +1334,7 @@ msgstr ""
 "**Obálka**, ktorá v štandarde XMP neexistuje. XMP tiež zavádza nové polia v "
 "iných sekciách."
 
-#: ../../post_processing/metadata_editor.rst:344
+#: ../../post_processing/metadata_editor.rst:348
 msgid ""
 "The XMP field supporting alternative-language features can use the :ref:"
 "`online translator capability <localize_settings>` from digiKam to "
@@ -1297,12 +1344,12 @@ msgstr ""
 "`schopnosť online prekladača <localize_settings>` z digiKamu na automatickú "
 "internacionalizáciu reťazcov."
 
-#: ../../post_processing/metadata_editor.rst:351
+#: ../../post_processing/metadata_editor.rst:355
 msgid "**Headline**: this checkbox allows you to edit the content synopsis."
 msgstr ""
 "**Titulok**: toto zaškrtávacie políčko umožňuje upraviť synopsu obsahu."
 
-#: ../../post_processing/metadata_editor.rst:352
+#: ../../post_processing/metadata_editor.rst:356
 msgid ""
 "**Caption**: this checkbox allows you to edit the content descriptions. The "
 "default caption alternative-language value can be synchronized with the "
@@ -1312,7 +1359,7 @@ msgstr ""
 "Predvolená hodnota popisu v alternatívnom jazyku môže byť synchronizovaná so "
 "**sekciou komentárov JFIF** a **komentárom Exif**."
 
-#: ../../post_processing/metadata_editor.rst:353
+#: ../../post_processing/metadata_editor.rst:357
 msgid ""
 "**Caption Writer**: this checkbox allows you to edit the names of the "
 "caption authors."
@@ -1320,7 +1367,7 @@ msgstr ""
 "**Autor popisu**: toto zaškrtávacie políčko umožňuje upraviť mená autorov "
 "popisov."
 
-#: ../../post_processing/metadata_editor.rst:354
+#: ../../post_processing/metadata_editor.rst:358
 msgid ""
 "**Copyright**: this checkbox allows you to edit the necessary copyright "
 "notices. The default copyright alternative-language value can be "
@@ -1330,7 +1377,7 @@ msgstr ""
 "oznámenia o autorských právach. Predvolená hodnota autorských práv v "
 "alternatívnom jazyku môže byť synchronizovaná s **autorskými právami Exif**."
 
-#: ../../post_processing/metadata_editor.rst:355
+#: ../../post_processing/metadata_editor.rst:359
 msgid ""
 "**Right Usage Terms**: this checkbox allows you to edit the instructions on "
 "how the resource can be legally used."
@@ -1338,11 +1385,11 @@ msgstr ""
 "**Podmienky použitia**: toto zaškrtávacie políčko umožňuje upraviť pokyny o "
 "tom, ako možno zdroj legálne používať."
 
-#: ../../post_processing/metadata_editor.rst:361
+#: ../../post_processing/metadata_editor.rst:365
 msgid "The XMP Content View from Edit Metadata Tool"
 msgstr "Zobrazenie obsahu XMP v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:368
+#: ../../post_processing/metadata_editor.rst:372
 msgid ""
 "**Digitization date**: this checkbox allows you to edit the date and zone of "
 "the digital representation. Use the calendar editor widget on the bottom to "
@@ -1354,13 +1401,21 @@ msgstr ""
 "widget kalendárového editora v dolnej časti a tlačidlom na pravej strane "
 "obnovte časovú pečiatku na aktuálny dátum počítača."
 
-#: ../../post_processing/metadata_editor.rst:369
+#: ../../post_processing/metadata_editor.rst:373
+#, fuzzy
+#| msgid ""
+#| "**Creation date**: this checkbox allows you to edit the date and zone of "
+#| "the intellectual content. Use the calendar editor widget on the bottom to "
+#| "select the time-stamp and the button on the right side to reset time-"
+#| "stamp to the current computer date. These values can be synchronized with "
+#| "the **Exif Creation date**."
 msgid ""
 "**Creation date**: this checkbox allows you to edit the date and zone of the "
 "intellectual content. Use the calendar editor widget on the bottom to select "
 "the time-stamp and the button on the right side to reset time-stamp to the "
-"current computer date. These values can be synchronized with the **Exif "
-"Creation date**."
+"current computer date. When the **Sync Exif creation date** check box is "
+"checked, this date is also copied to the Exif creation date (``Exif.Image."
+"DateTime``), without the time zone."
 msgstr ""
 "**Dátum vytvorenia**: toto zaškrtávacie políčko umožňuje upraviť dátum a "
 "časové pásmo intelektuálneho obsahu. Na výber časovej pečiatky použite "
@@ -1368,7 +1423,7 @@ msgstr ""
 "obnovte časovú pečiatku na aktuálny dátum počítača. Tieto hodnoty možno "
 "synchronizovať s **dátumom vytvorenia Exif**."
 
-#: ../../post_processing/metadata_editor.rst:370
+#: ../../post_processing/metadata_editor.rst:374
 msgid ""
 "**Video date**: this checkbox allows you to edit the date and zone of the "
 "video intellectual content. Use the calendar editor widget on the bottom to "
@@ -1380,12 +1435,12 @@ msgstr ""
 "kalendárového editora v dolnej časti a tlačidlom na pravej strane obnovte "
 "časovú pečiatku na aktuálny dátum počítača."
 
-#: ../../post_processing/metadata_editor.rst:371
+#: ../../post_processing/metadata_editor.rst:375
 msgid "**City**: this checkbox allows you to edit the city of content origin."
 msgstr ""
 "**Mesto**: toto zaškrtávacie políčko umožňuje upraviť mesto pôvodu obsahu."
 
-#: ../../post_processing/metadata_editor.rst:372
+#: ../../post_processing/metadata_editor.rst:376
 msgid ""
 "**Sublocation**: this checkbox allows you to edit the content location "
 "within city."
@@ -1393,7 +1448,7 @@ msgstr ""
 "**Podpoloha**: toto zaškrtávacie políčko umožňuje upraviť polohu obsahu v "
 "rámci mesta."
 
-#: ../../post_processing/metadata_editor.rst:373
+#: ../../post_processing/metadata_editor.rst:377
 msgid ""
 "**State/Province**: this checkbox allows you to edit the Province or State "
 "of content origin."
@@ -1401,16 +1456,16 @@ msgstr ""
 "**Štát/Provincia**: toto zaškrtávacie políčko umožňuje upraviť provinciu "
 "alebo štát pôvodu obsahu."
 
-#: ../../post_processing/metadata_editor.rst:380
+#: ../../post_processing/metadata_editor.rst:384
 msgid "The XMP Origin View from Edit Metadata Tool"
 msgstr "Zobrazenie pôvodu XMP v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:385
+#: ../../post_processing/metadata_editor.rst:389
 msgid "This view supports editing of copyright information about the item."
 msgstr ""
 "Toto zobrazenie podporuje úpravu informácií o autorských právach k položke."
 
-#: ../../post_processing/metadata_editor.rst:387
+#: ../../post_processing/metadata_editor.rst:391
 msgid ""
 "**Creator**: this checkbox allows you to edit the names of content creators. "
 "Multiple text entries can be appended to the list. The default creator "
@@ -1420,7 +1475,7 @@ msgstr ""
 "zoznamu možno pripojiť viacero textových záznamov. Predvolená hodnota autora "
 "v alternatívnom jazyku môže byť synchronizovaná s **umelcom Exif**."
 
-#: ../../post_processing/metadata_editor.rst:388
+#: ../../post_processing/metadata_editor.rst:392
 msgid ""
 "**Creator Title**: this checkbox allows you to edit the titles of content "
 "creators. Multiple text entries can be appended to the list."
@@ -1428,7 +1483,7 @@ msgstr ""
 "**Titul autora**: toto zaškrtávacie políčko umožňuje upraviť tituly tvorcov "
 "obsahu. K zoznamu možno pripojiť viacero textových záznamov."
 
-#: ../../post_processing/metadata_editor.rst:389
+#: ../../post_processing/metadata_editor.rst:393
 msgid ""
 "**Contact**: this options group allows you to edit the properties of the "
 "person or organization to contact. Available values are **E-mail**, **URL**, "
@@ -1440,23 +1495,23 @@ msgstr ""
 "**Telefón**, **Adresa**, **PSČ**, **Mesto**, **Štát/Provincia** a "
 "**Krajina**."
 
-#: ../../post_processing/metadata_editor.rst:390
+#: ../../post_processing/metadata_editor.rst:394
 msgid "**Credit**: this checkbox allows you to edit the content provider."
 msgstr ""
 "**Kredit**: toto zaškrtávacie políčko umožňuje upraviť poskytovateľa obsahu."
 
-#: ../../post_processing/metadata_editor.rst:391
+#: ../../post_processing/metadata_editor.rst:395
 msgid ""
 "**Source**: this checkbox allows you to edit the original owner of content."
 msgstr ""
 "**Zdroj**: toto zaškrtávacie políčko umožňuje upraviť pôvodného vlastníka "
 "obsahu."
 
-#: ../../post_processing/metadata_editor.rst:397
+#: ../../post_processing/metadata_editor.rst:401
 msgid "The XMP Credits View from Edit Metadata Tool"
 msgstr "Zobrazenie kreditov XMP v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:402
+#: ../../post_processing/metadata_editor.rst:406
 msgid ""
 "This view supports editing of subject information about the item. It's "
 "identical to the :ref:`IPTC Subjects <iptc_subjects>` section, but with no "
@@ -1466,11 +1521,11 @@ msgstr ""
 "so sekciou :ref:`Predmety IPTC <iptc_subjects>`, ale bez obmedzení veľkosti "
 "reťazca."
 
-#: ../../post_processing/metadata_editor.rst:408
+#: ../../post_processing/metadata_editor.rst:412
 msgid "The XMP Subjects View from Edit Metadata Tool"
 msgstr "Zobrazenie predmetov XMP v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:413
+#: ../../post_processing/metadata_editor.rst:417
 msgid ""
 "This view supports editing of keywords relevant to the item. It's identical "
 "to the :ref:`IPTC Keywords <iptc_keywords>` section, but with no limitations "
@@ -1480,11 +1535,11 @@ msgstr ""
 "totožné so sekciou :ref:`Kľúčové slová IPTC <iptc_keywords>`, ale bez "
 "obmedzení veľkosti reťazca."
 
-#: ../../post_processing/metadata_editor.rst:419
+#: ../../post_processing/metadata_editor.rst:423
 msgid "The XMP Keywords View from Edit Metadata Tool"
 msgstr "Zobrazenie kľúčových slov XMP v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:424
+#: ../../post_processing/metadata_editor.rst:428
 msgid ""
 "This view supports editing of categories relevant to the item. It's "
 "identical to the :ref:`IPTC Categories <iptc_categories>` section, but with "
@@ -1494,11 +1549,11 @@ msgstr ""
 "totožné so sekciou :ref:`Kategórie IPTC <iptc_categories>`, ale bez "
 "obmedzení veľkosti reťazca."
 
-#: ../../post_processing/metadata_editor.rst:430
+#: ../../post_processing/metadata_editor.rst:434
 msgid "The XMP Categories View from Edit Metadata Tool"
 msgstr "Zobrazenie kategórií XMP v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:437
+#: ../../post_processing/metadata_editor.rst:441
 msgid ""
 "**Title**: this checkbox allows you to edit the shorthand references of "
 "content."
@@ -1506,7 +1561,7 @@ msgstr ""
 "**Názov**: toto zaškrtávacie políčko umožňuje upraviť skrátené odkazy na "
 "obsah."
 
-#: ../../post_processing/metadata_editor.rst:438
+#: ../../post_processing/metadata_editor.rst:442
 msgid ""
 "**Nickname**: this checkbox allows you to edit the short informal name for "
 "the resource."
@@ -1514,7 +1569,7 @@ msgstr ""
 "**Prezývka**: toto zaškrtávacie políčko umožňuje upraviť krátky neformálny "
 "názov zdroja."
 
-#: ../../post_processing/metadata_editor.rst:439
+#: ../../post_processing/metadata_editor.rst:443
 msgid ""
 "**Identifiers**: this checkbox allows you to edit the strings that identify "
 "content that recurs. Multiple text entries can be appended to the list."
@@ -1523,7 +1578,7 @@ msgstr ""
 "ktoré identifikujú obsah, ktorý sa opakuje. K zoznamu možno pripojiť viacero "
 "textových záznamov."
 
-#: ../../post_processing/metadata_editor.rst:440
+#: ../../post_processing/metadata_editor.rst:444
 msgid ""
 "**Special Instructions**: this checkbox allows you to edit the editorial "
 "usage instructions."
@@ -1531,11 +1586,11 @@ msgstr ""
 "**Špeciálne pokyny**: toto zaškrtávacie políčko umožňuje upraviť redakčné "
 "pokyny na použitie."
 
-#: ../../post_processing/metadata_editor.rst:446
+#: ../../post_processing/metadata_editor.rst:450
 msgid "The XMP Status View from Edit Metadata Tool"
 msgstr "Zobrazenie stavu XMP v nástroji Upraviť metadáta"
 
-#: ../../post_processing/metadata_editor.rst:453
+#: ../../post_processing/metadata_editor.rst:457
 msgid ""
 "**Language**: this checkbox allows you to select the languages used by the "
 "content. Multiple text entries can be appended to the list."
@@ -1543,7 +1598,7 @@ msgstr ""
 "**Jazyk**: toto zaškrtávacie políčko umožňuje vybrať jazyky, ktoré obsah "
 "používa. K zoznamu možno pripojiť viacero textových záznamov."
 
-#: ../../post_processing/metadata_editor.rst:455
+#: ../../post_processing/metadata_editor.rst:459
 msgid ""
 "**Scene**: this checkbox allows you to select the scenes type of the "
 "content. Multiple values can be appended to the list."
@@ -1551,7 +1606,7 @@ msgstr ""
 "**Scéna**: toto zaškrtávacie políčko umožňuje vybrať typ scén obsahu. K "
 "zoznamu možno pripojiť viacero hodnôt."
 
-#: ../../post_processing/metadata_editor.rst:456
+#: ../../post_processing/metadata_editor.rst:460
 msgid ""
 "**Type**: this checkbox allows you to select the content types. Multiple "
 "values can be appended to the list."
@@ -1559,7 +1614,7 @@ msgstr ""
 "**Typ**: toto zaškrtávacie políčko umožňuje vybrať typy obsahu. K zoznamu "
 "možno pripojiť viacero hodnôt."
 
-#: ../../post_processing/metadata_editor.rst:457
+#: ../../post_processing/metadata_editor.rst:461
 msgid ""
 "**Attribute**: this checkbox allows you to select the editorial attributes "
 "of content and to edit the editorial attribute descriptions. Multiple "
@@ -1569,7 +1624,7 @@ msgstr ""
 "obsahu a upraviť popisy redakčných atribútov. K zoznamu možno pripojiť "
 "viacero záznamov."
 
-#: ../../post_processing/metadata_editor.rst:458
+#: ../../post_processing/metadata_editor.rst:462
 msgid ""
 "**Reference**: this checkbox allows you to edit the original content "
 "transmission reference."
@@ -1577,6 +1632,18 @@ msgstr ""
 "**Referencia**: toto zaškrtávacie políčko umožňuje upraviť pôvodnú "
 "referenciu prenosu obsahu."
 
-#: ../../post_processing/metadata_editor.rst:464
+#: ../../post_processing/metadata_editor.rst:468
 msgid "The XMP Properties View from Edit Metadata Tool"
 msgstr "Zobrazenie vlastností XMP v nástroji Upraviť metadáta"
+
+#~ msgid ""
+#~ "digiKam allows you to synchronize some specific metadata entries from one "
+#~ "chunk to another. For example, comments are available in Exif, IPTC, and "
+#~ "XMP as separate entries. Mark the **Sync...** check boxes corresponding "
+#~ "to the entries you wish to copy from one format to another."
+#~ msgstr ""
+#~ "digiKam umožňuje synchronizovať niektoré konkrétne záznamy metadát z "
+#~ "jedného bloku do druhého. Napríklad komentáre sú dostupné v Exif, IPTC a "
+#~ "XMP ako samostatné záznamy. Zaškrtnite zaškrtávacie políčka "
+#~ "**Synchronizovať...** zodpovedajúce záznamom, ktoré chcete skopírovať z "
+#~ "jedného formátu do druhého."
