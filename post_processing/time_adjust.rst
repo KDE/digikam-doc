@@ -57,6 +57,10 @@ The **Timestamp updated** group allows you to define the target entries to updat
 
     Even if you have activated the checkbox to **Update only existing timestamps**, you must still select which timestamps (Exif, XMP, etc.) should be updated. This only prevents the creation of selected, non-existent timestamps.
 
+.. note::
+
+    The **File last modified** target is limited by the file system time-stamp support, which does not cover the same date range as the metadata: the earliest date that can be set is December 13, 1901 on Linux and September 14, 1752 on Windows. Older dates cannot be applied to the file last modified time-stamp, while the Exif, IPTC, and XMP metadata entries accept much older dates. For digitized contents, prefer storing the digitization date in the metadata and leaving the file last modified time-stamp unchanged: this time-stamp should reflect when the file was created on the disk.
+
 .. figure:: images/time_adjust.webp
     :alt:
     :align: center
