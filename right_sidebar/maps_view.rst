@@ -41,7 +41,7 @@ There are four tools involving geolocation in digiKam and two in Showfoto:
 
     The Map View From Right Sidebar
 
-The map is navigated in the same manner as described in :ref:`Map Search section <mapsearch_view>`. Clicking on the navigation control's arrow buttons moves the map frame north/south or east/west. You can also move the map frame by using the keyboard arrow keys, or by clicking and dragging on the map.
+The map is navigated in the same manner as described in :ref:`Map Search section <mapsearch_view>`. Clicking on the navigation control's arrow buttons moves the map frame north/south or east/west. You can also move the map frame by using the keyboard arrow keys, or by clicking and dragging on the map. The available map backends and map styles, and their different maximum zoom levels, are described in the :ref:`Geolocation Map <geoeditor_map>` section: if the map cannot be zoomed in any further, switch the map style, for example to OpenStreetMap, with the **Map Settings** button at the left end of the row of buttons under the map.
 
 Zoom in and out by moving the navigation control's vertical slider up and down, by clicking on the navigation control's + and - buttons, by using the Zoom in |zoom_in| and Zoom out |zoom_out| buttons just below the map, by scrolling the mouse wheel, or by using the :kbd:`+` and :kbd:`-` keys on the keyboard.
 

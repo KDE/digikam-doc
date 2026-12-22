@@ -86,7 +86,15 @@ Drag to move any displayed map, and use the zoom control to zoom in or out. More
 
 Right under the map you find a row of buttons. From left to right we have:
 
-    - The **Map Settings** button |map_settings| opens a small menu which allows you to choose between OpenStreeMap and Off-line Maps, and depending on that choice to choose the kind of map you want to use. Furthermore, you can select the projection (**Spherical**, **Mercator**, **Equi-Rectangular**) and you can display a few additional tools like compass and scale on the map.
+    - The **Map Settings** button |map_settings|, the first button at the left of the row, opens the map configuration menu. The menu is organized in the following sections: the **map backend**, the **map style** and the **projection** used to render the globe on the screen (**Spherical**, **Mercator**, **Equi-Rectangular**), plus a few display options like the compass and the scale on the map. The selected backend, map style and projection are remembered for the next sessions.
+
+        - The **map backend** is the engine that renders the map. **Marble Virtual Globe** is the default: the map is rendered locally on your computer by the Marble library and works without an internet connection. **Google Maps** uses the online Google Maps service and requires an internet connection.
+
+        - The **map style**, available with the Marble Virtual Globe backend, is the kind of map that is drawn: **Atlas map** is a topographic relief map of the Earth, **Satellite map** is a satellite imagery map, and **OpenStreetMap** and **OpenStreetMap (Vector)** are street-level maps rendered from the OpenStreetMap data. Additional themes provided by Marble are listed in the **Other Marble Themes** sub-menu.
+
+        .. note::
+
+            Each map style covers the Earth with its own level of detail and has its own maximum zoom level. The Atlas map and the Satellite map are global maps which stop at a regional scale: they cannot be zoomed in to city or street level. The OpenStreetMap styles provide the highest level of detail and can be zoomed in until individual streets and buildings are visible. If zooming in does not show any more detail, the current map style has reached its maximum level of detail: switch to another style, for example OpenStreetMap, with the **Map Settings** button |map_settings|.
 
     - The **Zoom In** button |zoom_in|.
 

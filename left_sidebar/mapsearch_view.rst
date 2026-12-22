@@ -65,6 +65,10 @@ The map can be rotated from its center by click and dragging on the map while ho
 
 Depending on the map's resolution, zooming in will provide you with more detail. Smaller cities will appear and using the topographic map you might notice that coastlines are provided as vector graphics.
 
+.. note::
+
+    Each map style has its own maximum zoom level. If the map cannot be zoomed in any further, the current style has reached its maximum level of detail. The **Atlas map** and the **Satellite map** styles are global maps which stop at a regional scale, while the **OpenStreetMap** styles can be zoomed in until individual streets are visible. Switch the map style with the **Map Settings** button, the first button at the left end of the row of buttons under the map, and see the :ref:`Geolocation Map <geoeditor_map>` section for the description of the available map backends and styles.
+
 In case you should get lost you can always reset the viewing angle and zoom level back to the point where we started off: Just press the **Home** button (or the :kbd:`Home` key). To set the home location to the current position (center of the map) select the :menuselection:`Bookmarks --> Set Home Location` menu item.
 
 The meaning of “GPS”, as well as the detailed descriptions of the functions and buttons that apply to all three geolocation maps, are described in the :ref:`Geolocation Editor <geolocation_editor>` chapter of this manual. This applies to the context menu on the map and the first line of buttons under the map except for the last three on the right, which are related to filtering and selecting images based on location.
