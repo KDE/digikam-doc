@@ -54,6 +54,10 @@ Managing Tags
 
 You can add new tags by clicking with the right mouse button on either the Tags label or an existing tag and selecting **New Tag...**. A dialog will open where you can type in the tag name (or even a whole hierarchy branch), and assign an icon and/or a shortcut to the tag. If you add a new tag by clicking with the right mouse button on an existing tag, your new tag will be created as a sub-tag.
 
+.. note::
+
+    If the digiKam database is hosted by MariaDB (internal or remote server), two tags whose names differ only by letter case or by an accented letter, for example *Acht* and *Ächt*, are considered identical by the database: the existing tag is used and the new one is not created. See the :ref:`MariaDB Database <mariadb_database>` section for the details and the possible workarounds.
+
 You can delete a tag by clicking with the right mouse button on the tag you want to delete and selecting **Delete Tag**. When you delete a tag, the photographs themselves are not deleted. The tag is simply removed from those photographs.
 
 You can move the position of a tag within the tree by dragging and dropping it into the desired position. A menu will appear giving you the option to **Move** the tag. This works in both the left and right sidebars. A tag can only be in one place in the tree at a time.

@@ -101,6 +101,10 @@ To switch from SQLite to MariaDB database, go to :menuselection:`Settings --> Co
 
     - **MariaDB Server**: Use this if your data is on a remote server and you’re on a different machine trying to access the collection.
 
+.. note::
+
+    The digiKam MariaDB schema stores the tag names with the case-insensitive ``utf8_general_ci`` collation. This collation does not distinguish upper/lower case letters and considers accented letters equal to their base letters (for example **a=ä**, **o=ö**, **u=ü**, **e=é**). Two tags whose names differ only by case or by an accented letter are therefore treated as identical by the database and cannot coexist under the same parent tag: when you create such a tag, the existing tag is used instead (before digiKam 8.3.0, an error was reported). SQLite does not have this limitation: tag names are compared case-sensitively and accented letters are distinct. If you need tags that differ only by an umlaut or an accent, consider using SQLite as database back-end (see the note about the WAL option above), or use the usual transcription of the umlauts (**AE**, **OE**, **UE**).
+
 .. _mariadb_internal:
 
 The MariaDB Internal Server
