@@ -32,7 +32,9 @@ The application offers metadata editing tools available through the :menuselecti
 
 Exif data is primarily used to store information about the camera and its configuration when the image was taken. So while it is usually not recommended to edit the metadata injected by the camera that took the photograph, you can edit Exif data in digiKam. The IPTC and XMP data are primarily used to store post-process text information such as author, copyright and such. So you are far more likely to be editing these data with digiKam. A description of supported text entries in given in the :ref:`DAM Section <authorship_copyright>` of this manual.
 
-digiKam allows you to synchronize some specific metadata entries from one chunk to another. For example, comments are available in Exif, IPTC, and XMP as separate entries. Mark the **Sync...** check boxes corresponding to the entries you wish to copy from one format to another.
+digiKam allows you to copy some specific metadata entries from one chunk to another. For example, the creation date is available in Exif, IPTC, and XMP as separate entries. The **Sync...** check boxes copy the entry edited in the current tab to the corresponding entries of another format. The copy is always performed from the tab you edit to the target format, at the time you apply the dialog: for example, with the Exif tab, the **Sync XMP creation date** check box copies the Exif creation date to the XMP creation date entries, while with the XMP tab, the **Sync Exif creation date** check box copies the XMP creation date to the Exif creation date. Nothing is copied in the opposite direction.
+
+When you apply the dialog, the tabs are processed in the order Exif, IPTC, then XMP, and each modified tab writes its entries to the file. If the same tag is written by more than one tab, the value written by the last processed tab wins. To prevent unexpected overwrites, edit a given entry on one tab only and use the sync check boxes to propagate it, leaving the corresponding entries untouched on the other tabs.
 
 If you select many items from the icon-view, the metadata editor dialog allows you to process the selection. You can navigate between items with the **Previous** and **Next** buttons. The current filename and the index in the selection are given on the dialog title. A preview of the current item is visible in the dialog header at the top.
 
@@ -69,7 +71,7 @@ Date and Time
 
 This view supports editing of camera time-stamp properties.
 
-    - **Creation date and time**: this checkbox allows you to edit the date and time of image creation. It is the date and time corresponding to the time-stamp when the file was changed. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset the time-stamp to your computer's current date. This last one can be synchronized with the **XMP creation date** and **IPTC creation date**.
+    - **Creation date and time**: this checkbox allows you to edit the date and time of image creation. It is the date and time corresponding to the time-stamp when the file was changed. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset the time-stamp to your computer's current date. When this checkbox is checked, the **Sync XMP creation date** and **Sync IPTC creation date** check boxes below copy this date and time to the other formats, as described at the end of this section.
     - **Creation sub-second**: this checkbox allows you to edit the fractions of seconds for the date and time of image creation.
     - **Original date and time**: this checkbox allows you to edit the date and time when the original image data was generated. For a digital still camera the date and time corresponding to the time-stamp when the picture was taken are recorded. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date.
     - **Original sub-second**: this checkbox allows you to edit the fractions of seconds for the date and time when the original image data was generated.
@@ -77,6 +79,8 @@ This view supports editing of camera time-stamp properties.
     - **Digitization sub-second**: this checkbox allows you to edit the fractions of seconds for the date and time when the image was stored as digital data.
 
 The sub-second fields accept only digits, which represent the decimal part of the seconds. Leading zeros are significant: ``05`` means 0.05 seconds, while ``5`` means 0.5 seconds. If a sub-second checkbox is enabled but its field is left empty, no value is stored in the file.
+
+The **Sync XMP creation date** and **Sync IPTC creation date** check boxes are enabled when the **Creation date and time** checkbox is checked. They copy the creation date and time entered above to the other formats: the XMP creation date entries (``Xmp.xmp.CreateDate``, ``Xmp.photoshop.DateCreated``, ``Xmp.tiff.DateTime``, ``Xmp.exif.DateTimeOriginal``, ``Xmp.xmp.MetadataDate``, and ``Xmp.xmp.ModifyDate``) and the IPTC entries ``Iptc.Application2.DateCreated`` and ``Iptc.Application2.TimeCreated``. Exif does not store a time zone, so the values are copied without one, replacing any time zone previously stored in these entries. Both check boxes apply only to the creation date: the **Original** and **Digitization** dates are never copied to the other formats. The check box states are remembered between sessions.
 
 .. figure:: images/metadata_editor_exif_date.webp
     :alt:
@@ -193,7 +197,7 @@ Origin
 This view groups formal descriptive information about the item.
 
     - **Digitization date** and **Digitization time**: these checkboxes allow you to edit the date, time, and zone of the digital representation. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date.
-    - **Creation date** and **Creation time**: these checkboxes allow you to edit the date, time, and zone of the intellectual content. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date. These values can be synchronized with the **Exif Creation date**.
+    - **Creation date** and **Creation time**: these checkboxes allow you to edit the date, time, and zone of the intellectual content. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date. When the **Sync Exif creation date** check box is checked, the IPTC creation date and time are also copied to the Exif creation date (``Exif.Image.DateTime``), without the time zone.
     - **Location**: this checkbox allows you to edit the full country names referenced by the content. Multiple pre-configured entries can be appended to the list.
     - **City**: this checkbox allows you to edit the city of content origin. This field is limited to 32 characters.
     - **Sublocation**: this checkbox allows you to edit the content location within city. This field is limited to 32 characters.
@@ -366,7 +370,7 @@ Origin
 This view groups formal descriptive information about the item.
 
     - **Digitization date**: this checkbox allows you to edit the date and zone of the digital representation. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date.
-    - **Creation date**: this checkbox allows you to edit the date and zone of the intellectual content. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date. These values can be synchronized with the **Exif Creation date**.
+    - **Creation date**: this checkbox allows you to edit the date and zone of the intellectual content. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date. When the **Sync Exif creation date** check box is checked, this date is also copied to the Exif creation date (``Exif.Image.DateTime``), without the time zone.
     - **Video date**: this checkbox allows you to edit the date and zone of the video intellectual content. Use the calendar editor widget on the bottom to select the time-stamp and the button on the right side to reset time-stamp to the current computer date.
     - **City**: this checkbox allows you to edit the city of content origin.
     - **Sublocation**: this checkbox allows you to edit the content location within city.
