@@ -1,0 +1,129 @@
+# German translations for Digikam Manual package
+# German translation for Digikam Manual.
+# Copyright (C) Licensed under the terms of the <a href="https://spdx.org/licenses/GFDL-1.2-or-later.html">GNU Free Documentation License 1.2+</a> unless stated otherwise
+# This file is distributed under the same license as the Digikam Manual package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Digikam Manual 9.3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-21 02:29+0000\n"
+"PO-Revision-Date: 2026-12-21 08:08+0100\n"
+"Last-Translator: Automatically generated\n"
+"Language-Team: German <kde-i18n-de@kde.org>\n"
+"Language: de\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: ../../export_tools/facebook_export.rst:-1
+msgid "digiKam Export to Facebook Web-Service"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:-1
+msgid "digiKam, documentation, user manual, photo management, open source, free, learn, easy, facebook, export"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:14
+msgid ":ref:`Export To Facebook <export_tools>`"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:16
+msgid "Contents"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:19
+msgid "Overview"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:21
+msgid "This tool allows the user to upload photos to the `Facebook <https://en.wikipedia.org/wiki/Facebook>`_ social network."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:23
+msgid "Facebook is an online social media service where users can share photos and messages with their friends, and organize the images in online photo albums."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:25
+msgid "The tool can be used to upload a selection of images from your collections to a Facebook photo album using the Internet. Use the :menuselection:`Export --> Export to Facebook` :kbd:`Ctrl+Alt+Shift+F` (Linux), :kbd:`Ctrl+Alt+Shift+F` (Windows), :kbd:`⌘⌥⇧F` (macOS) menu entry to access this tool."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:29
+msgid "Facebook recompresses the uploaded images and changes or removes image metadata, such as GPS. The tool is only suitable for showing images on the web, not as a backup solution."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:32
+msgid "Setup your Own Facebook Application Credentials"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:34
+msgid "Since digiKam 9.3.0, the Facebook tool no longer uses the shared digiKam application, which has been blocked by Facebook for a long time without any way to fix this on our side (see the `bug report <https://bugs.kde.org/show_bug.cgi?id=182838>`_). You must provide your own **Facebook application credentials** instead. These credentials are created online for free with any Facebook account, and are used only by you: as the tool authenticates against your own application, there is nothing left for Facebook to block."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:36
+msgid "Open the tool settings and fill the **Facebook** section with the **App ID** and the **App Secret** obtained as follows:"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:38
+msgid "Create an application at the `Facebook developers portal <https://developers.facebook.com/apps>`_ (use the **None** or the **Business** application type, no special product is required)."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:40
+msgid "Add the **Facebook Login** product to this application. In its **Settings** section, add ``http://localhost:8000/`` to the **Valid OAuth Redirect URIs**."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:42
+msgid "In **Settings -> Basic**, copy the **App ID** and the **App Secret** into the **Facebook** section of the tool settings, and log-in again."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:47
+msgid "While your application stays in the **Development** mode, the login only works with the Facebook accounts registered as application roles (administrators, developers or testers). This is enough to export photos to your own account: no App Review by Facebook is required."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:51
+msgid "The credentials are stored locally on your computer, and are shared with all your digiKam installations using the same configuration."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:54
+msgid "Login to your Account"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:56
+msgid "Before the first login, you must set your own Facebook application credentials as described in the previous section. When you access the tool for the first time, digiKam launches your default web browser so you can log into Facebook. The tool waits for the login result on the local loopback network address of your computer, and the browser page can be closed as soon as the login is completed."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:58
+msgid "After a successful login, the tool displays your Facebook account name at the top of the dialog and the list of your online albums. The **Change Account** button can be used to disconnect and log with another Facebook account."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:62
+msgid "Facebook does not provide renewable tokens for this kind of application: the login is valid for about 60 days. After this delay, the tool asks you to log into Facebook again."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:65
+msgid "Using the Export Tool"
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:67
+msgid "The tool proposes to export the currently selected items from the icon-view. The **+** Photos button can be used to append more items to the list."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:69
+msgid "With the **Album** options, you can select the online album to store the files to upload. You can create a **New Album** with a **Title**, a **Description**, a **Location** and a **Privacy** setting, or **Reload** the list in the combo-box if the online contents have changed in the Facebook web interface."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:71
+msgid "The photo caption sent to Facebook is built from the image **Title** and **Comment** properties of your collection items."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:73
+msgid "If the **Resize photos before uploading** option is selected, the photos will be resized before transferring to Facebook. The values will be read from the **JPEG quality** and **Maximum Dimension** settings, which can be used to adjust the maximum height and the compression. The width calculation will be done so as to maintain the aspect ratio."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:75
+msgid "Press the **Start Upload** button to transfer the items. You can click on the **Close** button to abort the uploading of the photos."
+msgstr ""
+
+#: ../../export_tools/facebook_export.rst:77
+msgid "Finally, you can view the uploaded photos by visiting the Facebook website."
+msgstr ""
