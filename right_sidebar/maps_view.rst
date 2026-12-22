@@ -33,7 +33,7 @@ There are four tools involving geolocation in digiKam and two in Showfoto:
 
     - The :ref:`Geolocation Editor <geoeditor_overview>`, accessible via :menuselection:`Item --> Edit Geolocation...` :kbd:`Ctrl+Shift+G` (Linux), :kbd:`Ctrl+Shift+G` (Windows), :kbd:`⌘⇧G` (macOS) (:menuselection:`File --> Edit Geolocation...` in Showfoto), is the tool to set and to edit GPS data.
 
-    - The **Map** tab on the Right Sidebar, described in this section, shows a map with a marker or a thumbnail to indicate the GPS location of the selected image. The map display is purely informative. The GPS coordinates are displayed below the map, along with the time the image was taken.
+    - The **Map** tab on the Right Sidebar, described in this section, shows a map with a marker or a thumbnail to indicate the GPS location of the selected image. The map display is purely informative. The GPS coordinates are displayed below the map, along with the time the image was taken, when a single image is selected.
 
 .. figure:: images/right_sidebar_metadatagps.webp
     :alt:
@@ -49,9 +49,11 @@ The map can be rotated from its center by click and dragging on the map while ho
 
 The meaning of “GPS”, as well as the detailed descriptions of the functions and buttons that apply to all three geolocation maps, are described in the :ref:`Geolocation Editor <geolocation_editor>` chapter of this manual. This applies to the context menu on the map and the line of buttons under the map except the last one.
 
-The lock icon |lock_map| will freeze the map. The map will no longer automatically be moved when a photo is selected, and so may not be focused on the GPS points of the selected images.
+The lock icon |lock_map| will freeze the map. While the map is unlocked, it automatically recenters on the GPS position of the images when the selection changes. Once locked, the map will no longer automatically be moved when a photo is selected, and so may not be focused on the GPS points of the selected images.
 
-The copy icon |copy|, on the next line, will copy the coordinates of the current image position in the map to the clipboard as plain text.
+The copy icon |copy|, on the next line, copies the GPS coordinates of the current image to the clipboard as plain text, as decimal latitude and longitude separated by a comma, for example ``48.858370, 2.294481``.
+
+The coordinates below the map and the copy icon are only available when a single image with GPS data is selected (for a grouped image, the coordinates of the group leader are used). When several images are selected, no coordinates are displayed and the copy icon is disabled.
 
 Different map services can be selected from the drop-down field under the line of buttons. Choose a map service and then click the **See more information on the Internet** button to the right.
 
