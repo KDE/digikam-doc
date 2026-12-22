@@ -47,6 +47,10 @@ For normal operation, use the first option, which is set as the default. This is
 
 Depending on the scope of your selection, it may take a little while for the results to appear in the Image Area. In the Tags list on the Left Sidebar, you’ll see the **People** branch of your tag tree. To view the entire set of identified faces, ensure the topmost tag **People** is selected. You’ll also notice a new virtual tag called **Unknown**, which includes all images where faces have been detected but not yet assigned to a person. If this is your first scan, you’ll find the entire set of identified faces here as well.
 
+.. note::
+
+    The special tags used by the face management (**People**, **Unknown**, **Unconfirmed**, **Ignored**) are created in the database with the interface language active at the time of their creation, generally the language of the first face scan. They are regular tags, like the names you assign to people: changing the application language later does not translate them. You can rename them manually: the face management identifies them by internal properties, not by their names, so renaming is safe. As these tags can be written to the image metadata as keywords, including the tag path starting with the **People** tag, choose the language variant you want for them deliberately.
+
 .. figure:: videos/left_sidebar_faces_detection.webp
     :width: 600px
     :alt:

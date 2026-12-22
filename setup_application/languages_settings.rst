@@ -41,4 +41,8 @@ The drop-down menu used for selecting a language contains a long list of entries
 
     A language setting change requires the application be restarted before the change takes effect.
 
+.. note::
+
+    Some data created by digiKam in the database is not translated when you change the application language: it keeps the interface language active at the time of its creation. This is the case for the special tags of the face management (**People**, **Unknown**, **Unconfirmed**, **Ignored**). See the :ref:`People View <people_view>` section for the details and the manual renaming.
+
 If you want to help with the application translations, please consult the :ref:`Contribute  <project_contribute>` section of this manual.
