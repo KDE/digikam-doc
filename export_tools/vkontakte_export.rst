@@ -35,7 +35,7 @@ When accessing the tool for the first time, the **Change Account** button in the
 
 .. note::
 
-    digiKam uses the VKontakte application programming interface for standalone applications. If the service asks to review the application, or if the login fails with an application error, the digiKam application needs to be re-approved by VKontakte.
+    digiKam uses the VKontakte application programming interface for standalone applications. The application identifier bundled with digiKam is being renewed with VKontakte: if the login fails with an application error, use your own application identifier created on the VKontakte developers platform (a standalone application with the Photos permission), by setting the VkAppId key in the VKontakte Settings group of the digiKam configuration file.
 
 After a successful login, the tool displays your name at the top of the dialog, and the **Change Account** button can be used to disconnect and log with another VKontakte account.
 
