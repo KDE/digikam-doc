@@ -30,6 +30,10 @@ Icon Settings
 
 The first series of settings on the left side of this view allow you to select the technical information shown below the icon thumbnail, such as filename, file size, creation date, image dimensions, and aspect ratio.
 
+.. note::
+
+    The information below the thumbnails is only displayed when the thumbnails are large enough. At the smallest sizes of the thumbnail slider at the bottom right of the main window, with thumbnails smaller than about 100 pixels, digiKam hides the caption, the dates, the file size, the image dimensions, the aspect ratio and the tags rows to leave as much room as possible for the thumbnails. Only the file name, the title and the rating remain displayed. Increase the thumbnail size with the slider, or with :menuselection:`View --> Zoom in` :kbd:`Ctrl++`, to display the information rows again.
+
 The **Show file modification date** option shows the file modification date only if it's different from the creation date. This function is useful to quickly identify which items have been modified.
 
 The **Show Geolocation Indicator** option shows an icon over the image thumbnail if the item has geolocation information.

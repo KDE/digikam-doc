@@ -18,7 +18,7 @@
 General Information
 -------------------
 
-Image thumbnails are shown in the Icon Area of the Image View for all images selected from either the Left or Right Sidebar. You can alter the size of the thumbnails using the magnifier slider close to the right end of the status bar. All eight areas are updated based on any selection of thumbnails within the Icon Area.
+Image thumbnails are shown in the Icon Area of the Image View for all images selected from either the Left or Right Sidebar. You can alter the size of the thumbnails using the magnifier slider close to the right end of the status bar. All eight areas are updated based on any selection of thumbnails within the Icon Area. Note that at the smallest thumbnail sizes, smaller than about 100 pixels, the information rows below the thumbnails are hidden to leave as much room as possible for the thumbnails. See the note in the :ref:`Icon Settings <iconview_settings>` section for the details.
 
 .. figure:: images/mainwindow_zoombuttons.webp
     :alt:
