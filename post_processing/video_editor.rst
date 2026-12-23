@@ -67,6 +67,7 @@ The **Output** tab defines the target file:
 - **File name suffix**: the suffix appended to the file name to build the target file name, `_trimmed` by default.
 - **Output format**: the output container and codec. **Same as original (loss-less stream copy)** copies the streams without re-encoding: this is the fastest and the best quality option, but the orientation change is limited to the metadata support of the container, and the adjustments are not available. The re-encoding formats are **MP4 - H.264 video**, **MP4 - H.265 video**, and **WebM - VP9 video**.
 - **Quality**: the video quality of the re-encoded target file. **High quality** produces larger files, **Small files** produces a lower quality, and **Balanced** is a good default.
+- **Resolution**: the size of the re-encoded video. **Same as original** keeps the source size, and the other entries scale the video down to the selected height (2160p, 1080p, 720p, or 480p). The aspect ratio is preserved, and a video is never scaled up: a height larger than the source one is ignored. The adjustments preview shows the re-scaled frame.
 - **Keep the original file date**: copy the file date of the source video to the target file.
 
 .. note::
