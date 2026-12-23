@@ -24,7 +24,9 @@ The tool processes a single file at a time: select a video item in your collecti
 The dialog is organized in two views separated by a movable splitter:
 
 - On the left, the media view: the frame previews at the selection bounds, the player, the timeline with the filmstrip of the media, and the trim selection buttons.
-- On the right, the settings in three tabs: **Orientation**, **Adjustments**, and **Output**.
+- On the right, the settings in four tabs: **Metadata**, **Orientation**, **Adjustments**, and **Output**.
+
+The **Metadata** tab lists the properties of the source media: the file name, the container, the video and audio codecs, the dimensions, the duration, and the orientation, with the portrait or landscape hint. This is the first tab: it helps you to know the context of the media quickly, and to be sure that you edit the right file.
 
 .. note::
 
