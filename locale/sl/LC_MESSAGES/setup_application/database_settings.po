@@ -6,16 +6,16 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.1.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-16 02:39+0000\n"
-"PO-Revision-Date: 2026-12-16 09:09+0100\n"
+"POT-Creation-Date: 2026-12-22 02:24+0000\n"
+"PO-Revision-Date: 2026-12-22 14:13+0100\n"
 "Last-Translator: Matjaž Jeran <matjaz.jeran@amis.net>\n"
 "Language-Team: Slovenian <lugos-slo@lugos.si>\n"
 "Language: sl\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || n"
-"%100==4 ? 3 : 0);\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0);\n"
 "X-Generator: Poedit 3.10\n"
 
 #: ../../setup_application/database_settings.rst:-1
@@ -45,13 +45,14 @@ msgid ""
 "The **Database** options for digiKam are set from :menuselection:`Settings --"
 "> Configure digiKam... --> Database page`."
 msgstr ""
-"Možnosti **Baze podatkov** za digiKam se nastavijo na :menuselection:"
-"`Nastavitve --> Konfiguriraj digiKam... --> Stran baze podatkov`."
+"Možnosti **Baze podatkov** za digiKam se nastavijo "
+"na :menuselection:`Nastavitve --> Konfiguriraj digiKam... --> Stran baze "
+"podatkov`."
 
 #: ../../setup_application/database_settings.rst:22
 msgid ""
-"For an introduction to internal data storage, please refer to the :ref:"
-"`Database <database_intro>` section of the Getting Started chapter."
+"For an introduction to internal data storage, please refer to "
+"the :ref:`Database <database_intro>` section of the Getting Started chapter."
 msgstr ""
 "Za uvod v notranjo shrambo podatkov si oglejte razdelek :ref:`Baza podatkov "
 "<database_intro>` v poglavju Kako začeti."
@@ -133,9 +134,9 @@ msgstr ":file:`recognition.db`"
 msgid ""
 "To keep your application running fast and smooth, you should periodically "
 "check and optimize your databases: select :menuselection:`Tools --> "
-"Maintenance...` and then **Perform Database Cleaning**. See the :ref:"
-"`Database Cleaning <maintenance_database>` section of the Maintenance Tools "
-"chapter for details."
+"Maintenance...` and then **Perform Database Cleaning**. See "
+"the :ref:`Database Cleaning <maintenance_database>` section of the "
+"Maintenance Tools chapter for details."
 msgstr ""
 "Da bo vaša aplikacija delovala hitro in gladko, občasno preverite in "
 "optimizirajte svoje baze podatkov: izberite :menuselection:`Orodja --> "
@@ -383,16 +384,17 @@ msgstr ""
 
 #: ../../setup_application/database_settings.rst:123
 msgid ""
-"The internal server uses three MariaDB Binary Tools: :file:"
-"`mariadb_install_db`, :file:`mariadbadmin`, and :file:`mariadbd`. You can "
-"configure their locations in the configuration dialog. digiKam will try to "
-"find these binaries automatically if they’re installed on your system."
+"The internal server uses three MariaDB Binary "
+"Tools: :file:`mariadb_install_db`, :file:`mariadbadmin`, "
+"and :file:`mariadbd`. You can configure their locations in the configuration "
+"dialog. digiKam will try to find these binaries automatically if they’re "
+"installed on your system."
 msgstr ""
-"Notranji strežnik uporablja tri binarna orodja MariaDB: :file:"
-"`mariadb_install_db`, :file:`mariadbadmin` in :file:`mariadbd`. Njihove "
-"lokacije lahko konfigurirate v pogovornem oknu za konfiguracijo. digiKam bo "
-"poskušal samodejno najti te binarne datoteke, če so nameščene v vašem "
-"sistemu."
+"Notranji strežnik uporablja tri binarna orodja "
+"MariaDB: :file:`mariadb_install_db`, :file:`mariadbadmin` "
+"in :file:`mariadbd`. Njihove lokacije lahko konfigurirate v pogovornem oknu "
+"za konfiguracijo. digiKam bo poskušal samodejno najti te binarne datoteke, "
+"če so nameščene v vašem sistemu."
 
 #: ../../setup_application/database_settings.rst:129
 msgid "The digiKam MariaDB Internal Configuration Page"
@@ -405,8 +407,8 @@ msgstr "Oddaljeni strežnik MariaDB"
 #: ../../setup_application/database_settings.rst:136
 msgid ""
 "Obviously, access to a MariaDB server is required to use digiKam with a "
-"remote MariaDB. You can install MariaDB easily using `this link <https://www."
-"cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-"
+"remote MariaDB. You can install MariaDB easily using `this link <https://"
+"www.cherryservers.com/blog/how-to-install-and-start-using-mariadb-on-"
 "ubuntu-20-04>`_."
 msgstr ""
 "Očitno je za uporabo digiKama z oddaljenim strežnikom MariaDB potreben "
@@ -417,24 +419,51 @@ msgstr ""
 #: ../../setup_application/database_settings.rst:138
 msgid ""
 "Follow the instructions below, if you don’t have a dedicated user account "
-"and a digiKam database already set up. Run the commands in MariaDB server, "
-"after replacing *password* with the correct one."
+"and a digiKam database already set up. Run the commands in the MariaDB "
+"server prompt, after replacing *password* with a strong one of your choice. "
+"The account only needs full privileges inside the digiKam databases, where "
+"digiKam creates and updates its tables, indexes, and triggers. No privileges "
+"on other databases and no global server privileges are required."
 msgstr ""
-"Sledite spodnjim navodilom, če še nimate namenskega uporabniškega računa in "
-"baze podatkov digiKam. Zaženite ukaze v strežniku MariaDB, potem ko "
-"zamenjate *geslo* s pravilnim."
+"Sledite spodnjim navodilom, če še nimate ustvarjenega namenskega "
+"uporabniškega računa in nastavljene zbirke podatkov za digiKam. Izvedite "
+"ukaze v ukazni vrstici strežnika MariaDB, pri čemer *password* (geslo) "
+"nadomestite z močnim geslom po lastni izbiri. Uporabniški račun potrebuje "
+"polne pravice le znotraj zbirk podatkov za digiKam, kjer program ustvarja in "
+"posodablja svoje tabele, indekse ter prožilnike. Pravice za druge zbirke "
+"podatkov ali splošne pravice na ravni strežnika niso potrebne."
 
 #: ../../setup_application/database_settings.rst:142
 msgid ""
 "You can select any database name. (Here it is, *digikam*). Just remember to "
 "fill in the database name correctly in Core, Thumbs, Similarity, and Face "
-"database names from the dialog box shown below."
+"database names from the dialog box shown below. If you use separate database "
+"names for the thumbnails, face recognition, or similarity data, repeat the "
+"``CREATE DATABASE`` and ``GRANT`` lines for each name."
 msgstr ""
-"Izberete lahko poljubno ime baze podatkov. (Tukaj je, *digikam*). Samo "
-"zapomnite sipravilno izpolniti ime baze podatkov v imenih zbirk Core, "
-"Thumbs, Similarity in Facev pogovornem oknu, prikazanem spodaj."
+"Izberete lahko poljubno ime zbirke podatkov. (V tem primeru je to "
+"*digikam*). Pazite le, da v pogovornem oknu, prikazanem spodaj, pravilno "
+"vnesete ime zbirke podatkov v polja za zbirke podatkov Core, Thumbs, "
+"Similarity in Face. Če za sličice (thumbnails), prepoznavanje obrazov ali "
+"podatke o podobnosti uporabljate ločena imena zbirk podatkov, za vsako ime "
+"ponovite ukaza ``CREATE DATABASE`` in ``GRANT``."
 
-#: ../../setup_application/database_settings.rst:154
+#: ../../setup_application/database_settings.rst:153
+msgid ""
+"The host part of the account (here ``localhost``) must match the computer "
+"where digiKam runs, as seen by the server. If digiKam connects from another "
+"computer on your local network, replace it with that computer's host name or "
+"IP address, or with a restricted network pattern such as ``'192.168.1.%'``. "
+"Do not use ``'%'``, which would allow connections from anywhere."
+msgstr ""
+"Del računa, ki se nanaša na gostitelja (tukaj »localhost«), se mora ujemati "
+"z računalnikom, na katerem teče digiKam, gledano z vidika strežnika. Če se "
+"digiKam povezuje z drugega računalnika v vašem lokalnem omrežju, to vrednost "
+"zamenjajte z imenom gostitelja ali naslovom IP tega računalnika oziroma z "
+"omejenim omrežnim vzorcem, kot je na primer »'192.168.1.%'«. Ne uporabljajte "
+"znaka »%«, saj bi to omogočilo povezave od koder koli."
+
+#: ../../setup_application/database_settings.rst:157
 msgid ""
 "If you have an enormous collection, it's recommended to start the MariaDB "
 "server with `mariadb --max_allowed_packet = 128M`"
@@ -442,7 +471,7 @@ msgstr ""
 "Če imate ogromno zbirko, je priporočljivo, da strežnik MariaDB zaženete z "
 "`mariadb --max_allowed_packet = 128M`"
 
-#: ../../setup_application/database_settings.rst:158
+#: ../../setup_application/database_settings.rst:161
 msgid ""
 "If you have problems with a MariaDB server on a Ubuntu based Linux system, "
 "execute this additional command in the MariaDB prompt to enable the creation "
@@ -452,28 +481,28 @@ msgstr ""
 "izvedite ta dodatni ukaz v pozivu MariaDB, da omogočite ustvarjanje "
 "prožilnikov SQL."
 
-#: ../../setup_application/database_settings.rst:166
+#: ../../setup_application/database_settings.rst:169
 msgid ""
 "If you want to run MariaDB server in a `docker <https://en.wikipedia.org/"
 "wiki/Docker_(software)>`_ image, you can set the necessary environment "
 "variables by opening a shell into the container using"
 msgstr ""
-"Če želite strežnik MariaDB zagnati v dockerju `docker <https://en.wikipedia."
-"org/wiki/Docker_(software)>`_, lahko nastavite potrebne okoljske "
-"spremenljivke tako, da odprete lupino v vsebniku z uporabo"
+"Če želite strežnik MariaDB zagnati v dockerju `docker <https://"
+"en.wikipedia.org/wiki/Docker_(software)>`_, lahko nastavite potrebne "
+"okoljske spremenljivke tako, da odprete lupino v vsebniku z uporabo"
 
-#: ../../setup_application/database_settings.rst:172
+#: ../../setup_application/database_settings.rst:175
 msgid "and then set the variables required as needed, eg:"
 msgstr "in nato po potrebi nastavite zahtevane spremenljivke, npr.:"
 
-#: ../../setup_application/database_settings.rst:183
+#: ../../setup_application/database_settings.rst:186
 msgid ""
 "Restart the container and check to see if the variables have been set using"
 msgstr ""
 "Ponovno zaženite vsebnik in preverite, ali so bile spremenljivke nastavljene "
 "z uporabo"
 
-#: ../../setup_application/database_settings.rst:189
+#: ../../setup_application/database_settings.rst:192
 msgid ""
 "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
 "and then under the **Database** section, select MariaDB Server from the drop "
@@ -483,11 +512,11 @@ msgstr ""
 "digiKam...` in nato pod razdelkom **Baza podatkov** na spustnem seznamu "
 "izberite MariaDB Server."
 
-#: ../../setup_application/database_settings.rst:195
+#: ../../setup_application/database_settings.rst:198
 msgid "The digiKam Remote MariaDB Configuration Page"
 msgstr "digiKam stran za konfiguracijo oddaljenega strežnika MariaDB"
 
-#: ../../setup_application/database_settings.rst:197
+#: ../../setup_application/database_settings.rst:200
 msgid ""
 "Enter the IP address of your MariaDB server in the **Host Name** field and "
 "specify the correct port in the **Host Port** field (the default port is "
@@ -497,7 +526,7 @@ msgstr ""
 "in v polje **Host Port (Vrata gostitelja)** navedite pravilna vrata "
 "(privzeta vrata so 3306)."
 
-#: ../../setup_application/database_settings.rst:199
+#: ../../setup_application/database_settings.rst:202
 msgid ""
 "Set the **Core Db Name** field to the name of the first database that is "
 "used to store photo metadata."
@@ -505,7 +534,7 @@ msgstr ""
 "Nastavite polje **Core Db Name** na ime prve zbirke podatkov, ki se "
 "uporablja za shranjevanje metapodatkov fotografij."
 
-#: ../../setup_application/database_settings.rst:201
+#: ../../setup_application/database_settings.rst:204
 msgid ""
 "Set the **Thumbs Db Name** field to the name of the second database that is "
 "used to store the wavelet-compressed thumbnails. The path to store the "
@@ -524,7 +553,7 @@ msgstr ""
 "Sprememba te vrednosti (z lokalnega pogona na oddaljenega ali obratno) bo "
 "sprožila popoln pregled zbirke."
 
-#: ../../setup_application/database_settings.rst:203
+#: ../../setup_application/database_settings.rst:206
 msgid ""
 "Set the **Similarity Db Name** field to the name of the third database that "
 "is used to store the similarity finger-prints produced by the fuzzy search "
@@ -534,7 +563,7 @@ msgstr ""
 "uporablja za shranjevanje prstnih odtisov podobnosti, ki jih ustvari mehki "
 "iskalnik."
 
-#: ../../setup_application/database_settings.rst:205
+#: ../../setup_application/database_settings.rst:208
 msgid ""
 "Set the **Face Db Name** field to the name of the last database that is used "
 "to store the face histograms for facial recognition."
@@ -542,7 +571,7 @@ msgstr ""
 "Nastavite polje **Face Db Name** na ime zadnje zbirke podatkov, ki se "
 "uporablja za shranjevanje obraznih histogramov za prepoznavanje obraza."
 
-#: ../../setup_application/database_settings.rst:207
+#: ../../setup_application/database_settings.rst:210
 msgid ""
 "To safely connect to the remote server, enter your MariaDB identification "
 "using the **User** and **Password** fields."
@@ -550,7 +579,7 @@ msgstr ""
 "Za varno povezavo z oddaljenim strežnikom vnesite svojo identifikacijo "
 "MariaDB v polji **User** in **Password** ."
 
-#: ../../setup_application/database_settings.rst:209
+#: ../../setup_application/database_settings.rst:212
 msgid ""
 "To check whether the database connection works properly, press the **Check "
 "Connection** button. If everything works as it’s supposed to, switch to the "
@@ -566,7 +595,7 @@ msgstr ""
 "podatki iz fotografij. To lahko traja nekaj časa, če imate veliko elementov "
 "za registracijo v zbirko podatkov."
 
-#: ../../setup_application/database_settings.rst:211
+#: ../../setup_application/database_settings.rst:214
 msgid ""
 "There are some tips and recommendation to obtain the best results with a "
 "remote MariaDB database server."
@@ -574,7 +603,7 @@ msgstr ""
 "Obstaja nekaj nasvetov in priporočil za doseganje najboljših rezultatov z "
 "oddaljenim strežnikom baze podatkov MariaDB."
 
-#: ../../setup_application/database_settings.rst:213
+#: ../../setup_application/database_settings.rst:216
 msgid ""
 "With a slow network, digiKam hangs a lot of the time, especially when the "
 "album contains many items **(>1,000)**. This issue depends on network "
@@ -586,7 +615,7 @@ msgstr ""
 "primer, težavo je bilo mogoče ponoviti z uporabo povezav Wifi. Preklop na "
 "Ethernet za rešitev težave."
 
-#: ../../setup_application/database_settings.rst:215
+#: ../../setup_application/database_settings.rst:218
 msgid ""
 "Storing the thumbnail database on your local drive increases speed "
 "significantly, especially with large collections."
@@ -594,7 +623,7 @@ msgstr ""
 "Shranjevanje zbirke podatkov o sličicah na lokalnem pogonu znatno poveča "
 "hitrost, zlasti pri velikih zbirkah."
 
-#: ../../setup_application/database_settings.rst:217
+#: ../../setup_application/database_settings.rst:220
 msgid ""
 "Also, if you have an enormous collection, you should start the MariaDB "
 "server with `mariadb --max_allowed_packet = 128M`. If you’re well acquainted "
@@ -605,7 +634,7 @@ msgstr ""
 "max_allowed_packet = 128M`. Če ste dobro seznanjeni z uporabo MariaDB, lahko "
 "nastavitve spremenite tudi v datotekah :file:`my.ini` ali :file:`~/.my.cnf`."
 
-#: ../../setup_application/database_settings.rst:221
+#: ../../setup_application/database_settings.rst:224
 msgid ""
 "The locale used in the MariaDB server must be the same as the locale from "
 "the computer used to run digiKam to prevent problems with the common values "
@@ -616,7 +645,7 @@ msgstr ""
 "preprečijo težave s pogostimi vrednostmi, shranjenimi v tabelah baze "
 "podatkov."
 
-#: ../../setup_application/database_settings.rst:225
+#: ../../setup_application/database_settings.rst:228
 msgid ""
 "When you run a connection test with the **Check Connection** button, if you "
 "receive a TLS/SSL relevant error message as **SSL is required, but the "
@@ -633,19 +662,20 @@ msgstr ""
 "digiKam: gonilnik za MariaDB privzeto poskuša vzpostaviti povezavo SSL, ta "
 "možnost pa to onemogoči."
 
-#: ../../setup_application/database_settings.rst:231
+#: ../../setup_application/database_settings.rst:234
 msgid ""
 "Alternatively, on the server side, you can set the `use_ssl=false` option in "
 "the :file:`my.ini` or :file:`~/.my.cnf` configuration files."
 msgstr ""
-"Druga možnost je, da na strani strežnika v konfiguracijskih datotekah :file:"
-"`my.ini` ali :file:`~/.my.cnf` nastavite možnost `use_ssl=false`."
+"Druga možnost je, da na strani strežnika v konfiguracijskih "
+"datotekah :file:`my.ini` ali :file:`~/.my.cnf` nastavite možnost "
+"`use_ssl=false`."
 
-#: ../../setup_application/database_settings.rst:237
+#: ../../setup_application/database_settings.rst:240
 msgid "The PostgreSQL Database"
 msgstr "Baza podatkov PostgreSQL"
 
-#: ../../setup_application/database_settings.rst:241
+#: ../../setup_application/database_settings.rst:244
 msgid ""
 "Starting with **digiKam 9.3.0**, digiKam also supports `PostgreSQL <https://"
 "en.wikipedia.org/wiki/PostgreSQL>`_ (version **13 or newer**) as a client-"
@@ -660,7 +690,7 @@ msgstr ""
 "zbirke, shranjene na namenskem strežniku, ter za okolja, v katerih si več "
 "namestitev programa digiKam deli isti podatkovni strežnik."
 
-#: ../../setup_application/database_settings.rst:243
+#: ../../setup_application/database_settings.rst:246
 msgid ""
 "Unlike MariaDB, digiKam supports PostgreSQL as an external server only: "
 "there is no \"internal\" bundled PostgreSQL server mode. The server must be "
@@ -672,7 +702,7 @@ msgstr ""
 "Strežnik mora biti nameščen in dosegljiv prek omrežja (delujejo tudi lokalna "
 "vtičnica Unix ali povezava TCP na gostitelju localhost)."
 
-#: ../../setup_application/database_settings.rst:245
+#: ../../setup_application/database_settings.rst:248
 msgid ""
 "digiKam stores its four logical databases (Core, Thumbs, Similarity, Face) "
 "on the server. They can be four separate physical databases, or one shared "
@@ -685,7 +715,7 @@ msgstr ""
 "svojo shemo v sistemu PostgreSQL. digiKam manjkajoče sheme ob vzpostavitvi "
 "povezave ustvari samodejno, zato njihovo predhodno ustvarjanje ni obvezno."
 
-#: ../../setup_application/database_settings.rst:247
+#: ../../setup_application/database_settings.rst:250
 msgid ""
 "The PostgreSQL role used by digiKam needs the **CREATE** privilege on the "
 "database, plus normal read/write rights: digiKam uses this privilege to "
@@ -701,7 +731,7 @@ msgstr ""
 "velja za zaupanja vredno, zato mora skrbnik zbirke podatkov enkrat izvesti "
 "ukaz ``CREATE EXTENSION citext;``."
 
-#: ../../setup_application/database_settings.rst:249
+#: ../../setup_application/database_settings.rst:252
 msgid ""
 "Follow the instructions below if you do not have a dedicated role and "
 "database set up yet. Run the commands on the PostgreSQL server as an "
@@ -711,7 +741,7 @@ msgstr ""
 "navodilom. Ukaze na strežniku PostgreSQL izvedite kot skrbnik, potem ko "
 "zamenjate vrednosti v oglatih oklepajih:"
 
-#: ../../setup_application/database_settings.rst:256
+#: ../../setup_application/database_settings.rst:259
 msgid ""
 "If you prefer one physical database per logical storage, repeat the ``CREATE "
 "DATABASE`` step for the thumbnails, similarity, and face databases. "
@@ -723,7 +753,7 @@ msgstr ""
 "obrazi. V nasprotnem primeru zadostuje ena sama zbirka podatkov: digiKam "
 "vsako logično zbirko podatkov hrani v svoji shemi."
 
-#: ../../setup_application/database_settings.rst:258
+#: ../../setup_application/database_settings.rst:261
 msgid ""
 "Now, in digiKam, go to :menuselection:`Settings --> Configure digiKam...` "
 "and then under the **Database** section, select PostgreSQL Server from the "
@@ -733,7 +763,7 @@ msgstr ""
 "digiKam...` in nato pod razdelkom **Baza podatkov** na spustnem seznamu "
 "izberite PostgreSQL Server."
 
-#: ../../setup_application/database_settings.rst:260
+#: ../../setup_application/database_settings.rst:263
 msgid ""
 "Enter the host name of your PostgreSQL server in the **Host Name** field and "
 "specify the correct port in the **Host Port** field (the default port is "
@@ -743,7 +773,7 @@ msgstr ""
 "gostitelja)** in v polje **Host Port (Vrata gostitelja)** navedite pravilna "
 "vrata (privzeta vrata so 5432)."
 
-#: ../../setup_application/database_settings.rst:262
+#: ../../setup_application/database_settings.rst:265
 msgid ""
 "Set the database and schema names for the four logical databases in the "
 "expert settings. By default all four share one database named *digikam*, "
@@ -755,7 +785,7 @@ msgstr ""
 "imenom *digikam* ter sheme *digikam_core*, *digikam_thumbs*, *digikam_face* "
 "in *digikam_similarity*."
 
-#: ../../setup_application/database_settings.rst:264
+#: ../../setup_application/database_settings.rst:267
 msgid ""
 "To check whether the database connection works properly, press the **Check "
 "Connection** button."
@@ -763,7 +793,7 @@ msgstr ""
 "Če želite preveriti, ali povezava s podatkovno zbirko deluje pravilno, "
 "pritisnite gumb **Preveri povezavo**."
 
-#: ../../setup_application/database_settings.rst:266
+#: ../../setup_application/database_settings.rst:269
 msgid ""
 "To migrate an existing collection from SQLite or MariaDB to PostgreSQL, use "
 "the :ref:`Database Migration <database_migration>` tool: it copies the core, "
@@ -775,11 +805,11 @@ msgstr ""
 "osnovne podatke, sličice, podatke o obrazih in podobnosti na strežnik "
 "PostgreSQL, vključno s podatki za učenje prepoznavanja obrazov."
 
-#: ../../setup_application/database_settings.rst:269
+#: ../../setup_application/database_settings.rst:272
 msgid "Database Type Criteria"
 msgstr "Kriteriji tipa baze podatkov"
 
-#: ../../setup_application/database_settings.rst:271
+#: ../../setup_application/database_settings.rst:274
 msgid ""
 "See the summary below to choose the right database type depending on your "
 "use case."
@@ -787,167 +817,167 @@ msgstr ""
 "Glejte spodnji povzetek, da izberete pravo vrsto baze podatkov glede na "
 "primere uporabe."
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Storage"
 msgstr "Shranjevanje"
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Type"
 msgstr "Vrsta"
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Items"
 msgstr "Predmeti"
 
-#: ../../setup_application/database_settings.rst:274
+#: ../../setup_application/database_settings.rst:277
 msgid "Remarks"
 msgstr "Opombe"
 
-#: ../../setup_application/database_settings.rst:276
-#: ../../setup_application/database_settings.rst:277
-#: ../../setup_application/database_settings.rst:291
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:294
 msgid "HDD"
 msgstr "HDD"
 
-#: ../../setup_application/database_settings.rst:276
-#: ../../setup_application/database_settings.rst:278
-#: ../../setup_application/database_settings.rst:280
-#: ../../setup_application/database_settings.rst:282
-#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:287
 msgid "SQLite"
 msgstr "SQLite"
 
-#: ../../setup_application/database_settings.rst:276
-#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:279
+#: ../../setup_application/database_settings.rst:285
 msgid "< 500K"
 msgstr "< 500K"
 
-#: ../../setup_application/database_settings.rst:276
+#: ../../setup_application/database_settings.rst:279
 msgid "**Warning: WAL is mandatory.**"
 msgstr "**Opozorilo: WAL je obvezen.**"
 
-#: ../../setup_application/database_settings.rst:277
-#: ../../setup_application/database_settings.rst:279
-#: ../../setup_application/database_settings.rst:281
-#: ../../setup_application/database_settings.rst:283
-#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:288
 msgid "MariaDB-Internal"
 msgstr "MariaDB-Internal"
 
-#: ../../setup_application/database_settings.rst:277
-#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:286
 msgid "> 500K"
 msgstr "> 500K"
 
-#: ../../setup_application/database_settings.rst:278
-#: ../../setup_application/database_settings.rst:279
-#: ../../setup_application/database_settings.rst:294
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:297
 msgid "SSD"
 msgstr "SSD"
 
-#: ../../setup_application/database_settings.rst:278
-#: ../../setup_application/database_settings.rst:280
+#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
 msgid "WAL is optional."
 msgstr "WAL ni obvezen."
 
-#: ../../setup_application/database_settings.rst:280
-#: ../../setup_application/database_settings.rst:281
+#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:284
 msgid "NVME"
 msgstr "NVME"
 
-#: ../../setup_application/database_settings.rst:282
-#: ../../setup_application/database_settings.rst:283
-#: ../../setup_application/database_settings.rst:300
+#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:303
 msgid "Removable"
 msgstr "Odstranljivo"
 
-#: ../../setup_application/database_settings.rst:282
+#: ../../setup_application/database_settings.rst:285
 msgid "**Warning: WAL is mandatory. USB 3.1 minimum with NVMe drive.**"
 msgstr "**Opozorilo: WAL je obvezen. Najmanj USB 3.1 s pogonom NVMe.**"
 
-#: ../../setup_application/database_settings.rst:283
+#: ../../setup_application/database_settings.rst:286
 msgid "**Warning: USB 3.1 minimum with NVMe drive.**"
 msgstr "**Opozorilo: najmanj USB 3.1 s pogonom NVMe.**"
 
-#: ../../setup_application/database_settings.rst:284
-#: ../../setup_application/database_settings.rst:285
-#: ../../setup_application/database_settings.rst:303
+#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:288
+#: ../../setup_application/database_settings.rst:306
 msgid "Network FS"
 msgstr "Omrežni FS"
 
-#: ../../setup_application/database_settings.rst:284
+#: ../../setup_application/database_settings.rst:287
 msgid "**Prohibited: SQLite databases must be stored on local file system.**"
 msgstr ""
 "**Prepovedano: baze podatkov SQLite morajo biti shranjene v lokalnem "
 "datotečnem sistemu.**"
 
-#: ../../setup_application/database_settings.rst:285
+#: ../../setup_application/database_settings.rst:288
 msgid "**Prohibited: MariaDB databases must be stored on local file system.**"
 msgstr ""
 "**Prepovedano: baze podatkov MariaDB morajo biti shranjene v lokalnem "
 "datotečnem sistemu.**"
 
-#: ../../setup_application/database_settings.rst:286
-#: ../../setup_application/database_settings.rst:287
-#: ../../setup_application/database_settings.rst:306
+#: ../../setup_application/database_settings.rst:289
+#: ../../setup_application/database_settings.rst:290
+#: ../../setup_application/database_settings.rst:309
 msgid "Remote"
 msgstr "Oddaljeno"
 
-#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:289
 msgid "MariaDB-Server"
 msgstr "Server MariaDB"
 
-#: ../../setup_application/database_settings.rst:286
+#: ../../setup_application/database_settings.rst:289
 msgid "Gigabit Ethernet or higher is recommended."
 msgstr "Priporočen je Gigabit Ethernet ali hitrejši."
 
-#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:290
 msgid "PostgreSQL-Server"
 msgstr "PostgreSQL-Server"
 
-#: ../../setup_application/database_settings.rst:287
+#: ../../setup_application/database_settings.rst:290
 msgid "Gigabit Ethernet or higher is recommended. PostgreSQL 13+ required."
 msgstr ""
 "Priporočljiv je Gigabit Ethernet ali hitrejši. Zahtevan je PostgreSQL 13 ali "
 "novejši."
 
-#: ../../setup_application/database_settings.rst:293
+#: ../../setup_application/database_settings.rst:296
 msgid "Hard Disk Drive."
 msgstr "Trdi disk."
 
-#: ../../setup_application/database_settings.rst:296
+#: ../../setup_application/database_settings.rst:299
 msgid "Solid State Drive."
 msgstr "Solid State Drive."
 
-#: ../../setup_application/database_settings.rst:297
+#: ../../setup_application/database_settings.rst:300
 msgid "NVMe"
 msgstr "NVMe"
 
-#: ../../setup_application/database_settings.rst:299
+#: ../../setup_application/database_settings.rst:302
 msgid "Non-Volatile Memory."
 msgstr "Trajni pomnilnik."
 
-#: ../../setup_application/database_settings.rst:302
+#: ../../setup_application/database_settings.rst:305
 msgid "External USB HDD/SSD/NVMe drive."
 msgstr "Zunanji pogon USB HDD/SDD/NVMe."
 
-#: ../../setup_application/database_settings.rst:305
+#: ../../setup_application/database_settings.rst:308
 msgid "Network File System mounted locally."
 msgstr "Omrežni datotečni sistem nameščen lokalno."
 
-#: ../../setup_application/database_settings.rst:308
+#: ../../setup_application/database_settings.rst:311
 msgid "Network server as NAS (Network Attached Storage)."
 msgstr "Omrežni strežnik kot NAS (Network Attached Storage)."
 
-#: ../../setup_application/database_settings.rst:309
+#: ../../setup_application/database_settings.rst:312
 msgid "WAL"
 msgstr "WAL"
 
-#: ../../setup_application/database_settings.rst:311
+#: ../../setup_application/database_settings.rst:314
 msgid "Write-Ahead Lock (SQLite database only)."
 msgstr "Zaklepanje vnaprejšnjega pisanja (samo baza podatkov SQLite)."
 
-#: ../../setup_application/database_settings.rst:315
+#: ../../setup_application/database_settings.rst:318
 msgid ""
 "Refer the :ref:`Digital Asset Management <storage_deterioration>` chapter "
 "for more details about media and data protection."
@@ -955,7 +985,7 @@ msgstr ""
 "Glejte to :ref:`poglavje o digitalnem upravljanju imetij "
 "<storage_deterioration>` za več podrobnosti o zaščiti medijev in podatkov."
 
-#: ../../setup_application/database_settings.rst:317
+#: ../../setup_application/database_settings.rst:320
 msgid ""
 "Also refer to the :ref:`Collection Settings <collections_settings>` chapter "
 "for more details about how to configure your collections depending on your "
@@ -965,7 +995,7 @@ msgstr ""
 "podrobnosti o tem, kako konfigurirati svoje zbirke glede na vašo politiko "
 "shranjevanja."
 
-#: ../../setup_application/database_settings.rst:321
+#: ../../setup_application/database_settings.rst:324
 msgid ""
 "If you share the same **Removable** media for host databases and/or "
 "collections between different computers, you must have the same kind of "
@@ -979,7 +1009,7 @@ msgstr ""
 "razrešitev poti) in isto različico digiKama povsod, da preprečite konflikte "
 "s shemo baze podatkov."
 
-#: ../../setup_application/database_settings.rst:323
+#: ../../setup_application/database_settings.rst:326
 msgid ""
 "If you use a common **Remote** server to host *databases and collections*, "
 "you must use the same digiKam version everywhere to prevent conflicts with "
@@ -991,7 +1021,7 @@ msgstr ""
 "konflikte s shemo baze podatkov. Računalniki, ki izvajajo različne primerke "
 "digiKama, ne morejo dostopati do skupne podatkovne baze in zbirke hkrati."
 
-#: ../../setup_application/database_settings.rst:325
+#: ../../setup_application/database_settings.rst:328
 msgid ""
 "If you use a common **Remote** server to host collections, with the "
 "databases stored on individual computers, then different versions of digiKam "
@@ -1007,11 +1037,11 @@ msgstr ""
 "metapodatkov datoteke, če ste vklopili to možnost na strani **Nastavitev "
 "metapodatkov**."
 
-#: ../../setup_application/database_settings.rst:330
+#: ../../setup_application/database_settings.rst:333
 msgid "Database Migration"
 msgstr "Migracija baze podatkov"
 
-#: ../../setup_application/database_settings.rst:332
+#: ../../setup_application/database_settings.rst:335
 msgid ""
 "digiKam comes up with an exclusive tool named **Database Migration**, that "
 "allows users to migrate their data. For example, the migration tool can help "
@@ -1025,7 +1055,7 @@ msgstr ""
 "podatkovno zbirko MariaDB ali obratno. Od različice digiKam 9.3.0 naprej "
 "orodje omogoča tudi prenos podatkov v sistem PostgreSQL in iz njega."
 
-#: ../../setup_application/database_settings.rst:334
+#: ../../setup_application/database_settings.rst:337
 msgid ""
 "To migrate to another database, go to :menuselection:`Settings --> Database "
 "Migration...`. A dialog box appears:"
@@ -1033,11 +1063,11 @@ msgstr ""
 "Za selitev v drugo bazo podatkov pojdite na :menuselection:`Nastavitve --> "
 "Selitev baze podatkov...`. Prikaže se pogovorno okno:"
 
-#: ../../setup_application/database_settings.rst:340
+#: ../../setup_application/database_settings.rst:343
 msgid "The digiKam Database Migration Tool"
 msgstr "Orodje za selitev baze podatkov digiKam"
 
-#: ../../setup_application/database_settings.rst:342
+#: ../../setup_application/database_settings.rst:345
 msgid ""
 "Now choose the appropriate database types you want to convert to. Finally, "
 "click on **Migrate** button to convert the database from SQLite to MariaDB "
@@ -1049,7 +1079,7 @@ msgstr ""
 "MariaDB (ali obratno). Ta operacija lahko traja nekaj časa, odvisno od "
 "velikosti baze podatkov."
 
-#: ../../setup_application/database_settings.rst:346
+#: ../../setup_application/database_settings.rst:349
 msgid ""
 "Only the digiKam **Core** database will be migrated by this conversion "
 "process. All of the other databases needs to be rebuilt using post-"
@@ -1065,11 +1095,11 @@ msgstr ""
 "ustvariti od začetka, baza podatkov obrazov **Face** pa vključuje možnost "
 "**Ponovno izgradi učne podatke**."
 
-#: ../../setup_application/database_settings.rst:351
+#: ../../setup_application/database_settings.rst:354
 msgid "Database Backup Recommendation"
 msgstr "Priporočilo za varnostno kopiranje baze podatkov"
 
-#: ../../setup_application/database_settings.rst:353
+#: ../../setup_application/database_settings.rst:356
 msgid ""
 "For security reasons, planning a database backup using crontab over the "
 "network can help against device failures. A NAS or an external drive can "
@@ -1079,7 +1109,7 @@ msgstr ""
 "programom crontab prek omrežja pomaga pri odpovedi naprave. Za varnostno "
 "kopiranje lahko uporabite tudi NAS ali zunanji pogon."
 
-#: ../../setup_application/database_settings.rst:355
+#: ../../setup_application/database_settings.rst:358
 msgid ""
 "Each database can be renamed with a different, unique name. This allows "
 "users to backup only what is needed. For instance, renaming **Core** "
@@ -1094,7 +1124,7 @@ msgstr ""
 "najpomembnejša datoteka. Baze podatkov **Thumbnails**, **Similarity** in "
 "**Face Recognition** je mogoče vedno znova ustvariti od začetka iz slik."
 
-#: ../../setup_application/database_settings.rst:357
+#: ../../setup_application/database_settings.rst:360
 msgid ""
 "The chapter about digiKam :ref:`Maintenance Tools <maintenance_tools>` will "
 "explain how to maintain the database contents and how to synchronize the "
@@ -1104,11 +1134,11 @@ msgstr ""
 "razloženo, kako vzdrževati vsebino baze podatkov in kako sinhronizirati "
 "zbirke z informacijami v bazah podatkov (in obratno)."
 
-#: ../../setup_application/database_settings.rst:362
+#: ../../setup_application/database_settings.rst:365
 msgid "Database Statistics"
 msgstr "Statistika zbirke podatkov"
 
-#: ../../setup_application/database_settings.rst:364
+#: ../../setup_application/database_settings.rst:367
 msgid ""
 "digiKam provides a unique tool to show the statistics from your collections. "
 "It includes count of images, videos (including individual count by image "
@@ -1122,7 +1152,7 @@ msgstr ""
 "podatkov** (Sqlite, MariaDB ali PostgreSQL) in **poti do zbirke podatkov** "
 "(kjer se vaša zbirka nahaja)."
 
-#: ../../setup_application/database_settings.rst:366
+#: ../../setup_application/database_settings.rst:369
 msgid ""
 "You can view your statistics by going to :menuselection:`Help --> Database "
 "Statistics...`. A dialog box like this will appear:"
@@ -1130,7 +1160,7 @@ msgstr ""
 "Statistiko si lahko ogledate tako, da obiščete :menuselection:`Pomoč --> "
 "Statistika podatkovne baze...`. Prikaže se pogovorno okno, kot je to:"
 
-#: ../../setup_application/database_settings.rst:373
+#: ../../setup_application/database_settings.rst:376
 msgid "The digiKam Database Statistics Dialog"
 msgstr "digiKam pogovorno okno statistike baze podatkov"
 
@@ -1180,14 +1210,14 @@ msgstr "digiKam pogovorno okno statistike baze podatkov"
 #~ "Da bo vaša aplikacija delovala hitro in gladko, je priporočljivo "
 #~ "preveriti in občasno optimizirati svoje zbirke podatkov. To lahko "
 #~ "dosežemo z možnostjo menija :menuselection:`Orodja --> Vzdrževanje...` in "
-#~ "korakom **Izvedi čiščenje baze podatkov**. Oglejte si ta razdelek :ref:"
-#~ "`Orodje za vzdrževanje <maintenance_database>` za podrobnosti. "
-#~ "Priporočeno orodje je `SQLite Browser <https://sqlitebrowser.org/>`_, "
-#~ "visokokakovostno in preprosto vizualno orodje za upravljanje objektov "
-#~ "baze podatkov. Za Ubuntu in njegove izpeljanke bi lahko bilo pridobljeno "
-#~ "z uporabo ukaza `sudo apt install sqlitebrowser`. Zdaj lahko preklopite "
-#~ "na imenik, kjer so shranjene baze podatkov in vizualizirate vsebino baze "
-#~ "podatkov."
+#~ "korakom **Izvedi čiščenje baze podatkov**. Oglejte si ta "
+#~ "razdelek :ref:`Orodje za vzdrževanje <maintenance_database>` za "
+#~ "podrobnosti. Priporočeno orodje je `SQLite Browser <https://"
+#~ "sqlitebrowser.org/>`_, visokokakovostno in preprosto vizualno orodje za "
+#~ "upravljanje objektov baze podatkov. Za Ubuntu in njegove izpeljanke bi "
+#~ "lahko bilo pridobljeno z uporabo ukaza `sudo apt install sqlitebrowser`. "
+#~ "Zdaj lahko preklopite na imenik, kjer so shranjene baze podatkov in "
+#~ "vizualizirate vsebino baze podatkov."
 
 #~ msgid ""
 #~ "Specify the name of the second database for storing wavelets compressed "
