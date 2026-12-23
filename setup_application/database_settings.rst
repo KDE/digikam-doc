@@ -270,7 +270,7 @@ Set the database and schema names for the four logical databases in the expert s
 
 To check whether the database connection works properly, press the **Check Connection** button.
 
-To migrate an existing collection from SQLite or MariaDB to PostgreSQL, use the :ref:`Database Migration <database_migration>` tool: it copies the core, thumbnails, face, and similarity data to the PostgreSQL server, including the face training data.
+To migrate an existing collection from SQLite or MariaDB to PostgreSQL, use the :ref:`Database Migration <database_migration>` tool: it copies the **Core** database to the PostgreSQL server. The **Thumbnails**, **Similarity**, and **Face** databases are not copied, but rebuilt afterwards with the :ref:`Maintenance Tools <maintenance_tools>`; see the note in the :ref:`Database Migration <database_migration>` section.
 
 Database Type Criteria
 ----------------------
@@ -350,7 +350,7 @@ Now choose the appropriate database types you want to convert to. Finally, click
 
 .. note::
 
-    Only the digiKam **Core** database will be migrated by this conversion process. All of the other databases needs to be rebuilt using post-processing with the :ref:`Maintenance Tools <maintenance_tools>`. The **Thumbs** and **Similarity** databases will need to be created from scratch, and the **Face** database includes the option **Rebuild the Training Data**.
+    Only the digiKam **Core** database is migrated by this conversion process. This is intended: the other databases contain data that can be rebuilt from the collections, so they are created empty at the new location on the next digiKam start, and it is better to rebuild them with the :ref:`Maintenance Tools <maintenance_tools>` than to copy them. The **Thumbs** and **Similarity** databases will need to be created from scratch, for example with the **Rebuild Thumbnails** maintenance tool; until then, the images are displayed with generic thumbnails. The **Face** database needs a new scan for faces, and the previous face training data can be restored with the maintenance option **Rebuild the Training Data**.
 
 .. _database_backup:
 
