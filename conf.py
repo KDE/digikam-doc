@@ -72,6 +72,7 @@ language = 'en'
 smartquotes_excludes = {'languages':[
                                     'ja',
                                     'ca',
+                                    'ca_VA',
                                     'fr'
                                     ],
                         'builders': [

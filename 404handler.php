@@ -15,6 +15,7 @@
 
 $supported_languages = array(
     "ca",
+    "ca_VA",
     "cs",
     "da",
     "de",
@@ -78,7 +79,11 @@ function determine_appropriate_language( $request, $browser_languages, $supporte
         $components = explode(";", $language);
         $language = $components[0];
 
-        if( preg_match( '/^zh(-han[ts])?(-[a-z]{2})?$/i', $language, $result, PREG_UNMATCHED_AS_NULL ) ) {
+        if( preg_match( '/^ca(-es)?-valencia$/i', $language ) || strcasecmp($language, "ca-va") === 0 ) {
+            // Handle Catalan (Valencian) as a special case.
+            // This ensures browsers reporting a Valencian locale are directed to the ca_VA translation.
+            $language = "ca_VA";
+        } else if( preg_match( '/^zh(-han[ts])?(-[a-z]{2})?$/i', $language, $result, PREG_UNMATCHED_AS_NULL ) ) {
             // Handle Chinese as a special case. Chinese lang tags may carry
             // a `Hant` or `Hans` script subtag, and/or a region subtag.
             // As long as a translation for `zh_HK` isn't available, this
@@ -116,6 +121,15 @@ $requested_languages = $_SERVER["HTTP_ACCEPT_LANGUAGE"];
 
 // Before we can do anything else we need to clean up the URL we have received to remove the leading slash
 $requested_url = substr($requested_url, 1);
+
+// Compatibility with the kde.org style ca-va language code.
+// Sphinx and Babel do not accept dashes in language codes, so the Valencian version is
+// published as ca_VA (territory style, like pt_BR) and ca-va requests are redirected to it.
+if( preg_match( '/^ca-va(\/|$)/', $requested_url ) ) {
+    header("HTTP/1.1 301 Moved Permanently");
+    header("Location: /" . preg_replace('/^ca-va(\/|$)/', 'ca_VA$1', $requested_url));
+    exit();
+}
 
 // Now determine the language we should be sending the user to
 $language = determine_appropriate_language( $requested_url, $requested_languages, $supported_languages );
