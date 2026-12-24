@@ -1,0 +1,3691 @@
+# Translation of docs_digikam_org_image_editor___enhancement_tools.po to Catalan (Valencian)
+# Copyright (C) 2023-2026 This_file_is_part_of_KDE
+# Licensed under the <a href="https://spdx.org/licenses/GFDL-1.2-or-later.html">terms of the GNU Free Documentation License 1.2</a> unless stated otherwise
+# This file is distributed under the same license as the digiKam Manual package.
+#
+# SPDX-FileCopyrightText: 2023, 2025-2026 Antoni Bella Pérez <antonibella5@yahoo.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: digikam-doc\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-22 02:24+0000\n"
+"PO-Revision-Date: 2026-12-23 20:20+0100\n"
+"Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
+"Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
+"Language: ca@valencia\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#: ../../image_editor/enhancement_tools.rst:-1
+msgid "digiKam Image Editor Enhancement Tools"
+msgstr "Eines de millora en l'editor d'imatges de digiKam"
+
+#: ../../image_editor/enhancement_tools.rst:-1
+msgid ""
+"digiKam, documentation, user manual, photo management, open source, free, "
+"learn, easy, image, editor, healing, clone, lens, distortion, sharpen, blur, "
+"red, eyes, local, contrast, noise, reduction, hot, pixels, restoration, "
+"vignetting"
+msgstr ""
+"digiKam, documentació, manual d'usuari, gestió de les fotografies, codi "
+"obert, lliure, aprenentatge, fàcil, imatge, editor, curació, clonat, lent, "
+"distorsió, aguditza, difuminar, roig, ulls, local, contrast, soroll, "
+"reducció, cremat, píxels, restauració, vinyetatge"
+
+#: ../../image_editor/enhancement_tools.rst:14
+msgid ":ref:`Enhancement Tools <image_editor>`"
+msgstr ":ref:`Eines de millora <image_editor>`"
+
+#: ../../image_editor/enhancement_tools.rst:16
+msgid "Contents"
+msgstr "Contingut"
+
+#: ../../image_editor/enhancement_tools.rst:21
+msgid "Distortion"
+msgstr "Distorsió"
+
+#: ../../image_editor/enhancement_tools.rst:23
+msgid ""
+"The digiKam **Distortion** tool corrects an image for common lens "
+"distortions."
+msgstr ""
+"L'eina **Distorsió** de digiKam corregix una imatge per a detectar les "
+"distorsions habituals de la lent."
+
+#: ../../image_editor/enhancement_tools.rst:25
+msgid ""
+"Barrel distortion is associated with wide angle, short focal length lenses. "
+"It causes the images to appear slightly spherical (curved outward) like a "
+"barrel. You can notice this when you have straight features close to the "
+"image's peripheral sides. Pincushion distortion is the opposite defect and "
+"is associated with telephoto, long focal length lenses or underwater images. "
+"The images appear pinched (bent inward) toward the center. Pincushion "
+"distortion is often less noticeable than barrel distortion but are equally "
+"visible near the edges. This tool can easily eliminate these distortions "
+"without much visible loss in quality."
+msgstr ""
+"La distorsió de barril s'associa amb lents de gran angular i de distància "
+"focal curta. Fa que les imatges apareguen lleugerament esfèriques (corbades "
+"cap a fora) com un barril. Ho notareu quan teniu trets rectes a prop dels "
+"costats perifèrics de la imatge. La distorsió de coixinet és el defecte "
+"contrari i s'associa amb els teleobjectius, les lents de distància focal "
+"llarga o les imatges submarines. Les imatges apareixen pessigades "
+"(doblegades cap a dins) cap al centre. La distorsió de coixinet sovint és "
+"menys notable que la de barril, però són igualment visibles a prop de les "
+"vores. Esta eina les pot eliminar amb facilitat sense gaire pèrdua visible "
+"de la qualitat."
+
+#: ../../image_editor/enhancement_tools.rst:29
+msgid ""
+"This tool only treats geometrical distortions. Chromatic aberrations will "
+"not be corrected by this tool. The **Lens Auto Correction** tool corrects "
+"both distortions and chromatic aberrations."
+msgstr ""
+"Esta eina només tracta les distorsions geomètriques. No corregirà les "
+"aberracions cromàtiques. L'eina **Correcció automàtica de la lent** corregix "
+"tant les distorsions com les aberracions cromàtiques."
+
+#: ../../image_editor/enhancement_tools.rst:31
+msgid ""
+"The following figures explain the main types of geometrical distortions:"
+msgstr ""
+"Les figures següents expliquen els principals tipus de distorsions "
+"geomètriques:"
+
+#: ../../image_editor/enhancement_tools.rst:33
+msgid "(1): Pincushion distortion."
+msgstr "(1): distorsió de coixinet."
+
+#: ../../image_editor/enhancement_tools.rst:35
+msgid "(2): No distortion."
+msgstr "(2): sense distorsió."
+
+#: ../../image_editor/enhancement_tools.rst:37
+msgid "(3): Barrel distortion."
+msgstr "(3): distorsió de barril."
+
+#: ../../image_editor/enhancement_tools.rst:43
+msgid "The Geometrical Distortion Types"
+msgstr "Els tipus de distorsió geomètrica"
+
+#: ../../image_editor/enhancement_tools.rst:47
+msgid "The geometrical corrections use 4th-order polynomial coefficients:"
+msgstr ""
+"Les correccions geomètriques utilitzen coeficients polinomials de quart "
+"ordre:"
+
+#: ../../image_editor/enhancement_tools.rst:49
+msgid ""
+"The 1st-order coefficient changes the size of the image. The tool calls this "
+"**Zoom**."
+msgstr ""
+"El coeficient de primer ordre canvia la mida de la imatge. L'eina l'anomena "
+"**Zoom**."
+
+#: ../../image_editor/enhancement_tools.rst:51
+msgid ""
+"The 2nd-order coefficient treats the main geometrical distortion of lenses "
+"and can correct the convex or concave shape of the image."
+msgstr ""
+"El coeficient de segon ordre tracta la distorsió geomètrica principal de les "
+"lents i pot corregir la forma convexa o còncava de la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:53
+msgid ""
+"The 3rd-order coefficient has a similar rounding effect but levels off "
+"towards the edges. This correction is not employed in the tool."
+msgstr ""
+"El coeficient de tercer ordre té un efecte d'arredoniment similar, però "
+"s'anivella cap a les vores. Esta correcció no s'utilitza en l'eina."
+
+#: ../../image_editor/enhancement_tools.rst:55
+msgid ""
+"The 4th-order coefficient corrects the far edges inversely to the 2nd-order "
+"rounding. Combining it with the 2nd-order correction can almost completely "
+"eliminate the geometrical distortions."
+msgstr ""
+"El coeficient de quart ordre corregix les vores llunyanes inversament a "
+"l'arredoniment de segon ordre. Combinat amb la correcció de segon ordre, les "
+"distorsions geomètriques es poden eliminar quasi per complet."
+
+#: ../../image_editor/enhancement_tools.rst:61
+msgid "The Image Editor Lens Distortion Tool"
+msgstr "L'eina «Distorsió de la lent» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:63
+msgid "Four sliders let you set the distortion correction filter:"
+msgstr ""
+"Quatre controls lliscants permeten establir el filtre de correcció de la "
+"distorsió:"
+
+#: ../../image_editor/enhancement_tools.rst:65
+msgid ""
+"**Main**: this value controls the amount of 2nd-order distortion. Negative "
+"values correct barrel distortions, while positive values correct pincushion "
+"distortion."
+msgstr ""
+"**Principal**: este valor controla la quantitat de distorsió del segon "
+"ordre. Els valors negatius corregixen la distorsió de barril, mentre que els "
+"positius corregixen la distorsió de coixinet."
+
+#: ../../image_editor/enhancement_tools.rst:67
+msgid ""
+"**Edge**: this value controls the amount of 4th-order distortion. The Edge "
+"control has more effect at the edges of the image than at the center. For "
+"most lenses, the **Edge** parameter has the opposite sign of the **Main** "
+"parameter."
+msgstr ""
+"**Vora**: este valor controla la quantitat de distorsió del quart ordre. "
+"Controla que té més efecte a les vores de la imatge que al centre. Per a la "
+"majoria de les lents, el paràmetre **Vora:** té el signe oposat al paràmetre "
+"**Principal:**."
+
+#: ../../image_editor/enhancement_tools.rst:69
+msgid ""
+"**Zoom**: this value rescales the overall image size (1st-order correction). "
+"Negative values zoom out of the image, while positive values zoom in."
+msgstr ""
+"**Zoom**: este valor torna a escalar la mida general de la imatge (correcció "
+"del primer ordre). Els valors negatius allunyen la imatge, mentre que els "
+"valors positius l'acosten."
+
+#: ../../image_editor/enhancement_tools.rst:71
+msgid ""
+"**Brighten**: this control adjusts the brightness in image corners "
+"(vignetting). Negative values decrease the brightness image corners, while "
+"positive values increase it."
+msgstr ""
+"**Brillantor**: este control ajusta la brillantor en els cantons de la "
+"imatge (vinyetatge). Els valors negatius disminuïxen la brillantor en els "
+"cantons de la imatge, mentre que els valors positius l'augmenten."
+
+#: ../../image_editor/enhancement_tools.rst:73
+msgid ""
+"To help you to choose the best filter settings, the tool provides a "
+"thumbnail preview of the distortion correction applied to a crossed mesh "
+"pattern. The values you apply to your image will be saved and tool will "
+"default to the same values the next time it is called."
+msgstr ""
+"Per ajudar-us a triar les millors opcions de configuració per als filtres, "
+"l'eina oferix una vista prèvia en miniatura de la correcció de la distorsió "
+"aplicada a un patró de malla creuada. Els valors que apliqueu a la imatge es "
+"guardaran i l'eina utilitzarà els mateixos valors de manera predeterminada "
+"la pròxima vegada que la crideu."
+
+#: ../../image_editor/enhancement_tools.rst:77
+msgid ""
+"The barrel-pincushion correction should be done before any crop or size "
+"changes (including perspective correction). In fact the Barrel-Pincushion "
+"corrections should be the very first step performed on the original image. "
+"If you crop the image and then use barrel correction the effect would be "
+"obviously wrong."
+msgstr ""
+"La correcció de barril i de coixinet s'ha de fer abans de qualsevol escapçat "
+"o canvi de mida (inclosa la correcció de la perspectiva). De fet, estes "
+"correccions hauran de ser el primer pas damunt de la imatge original. Si "
+"escapceu la imatge i després utilitzeu la correcció de barril, l'efecte serà "
+"òbviament incorrecte."
+
+#: ../../image_editor/enhancement_tools.rst:79
+msgid ""
+"To help you find the best correction, the tool provides a vertical and "
+"horizontal guide. Move the mouse cursor in the image preview to display the "
+"dashed lines guide. Move the cursor to an important place in the image like "
+"the level of the sea or the edge of a building and press the left mouse "
+"button to freeze the position of the dashed lines. Now, adjust the barrel/"
+"pincushion correction to align with the guide."
+msgstr ""
+"Per ajudar-us a trobar la millor correcció, l'eina proporciona una guia "
+"vertical i horitzontal. Moveu el cursor del ratolí per damunt de la vista "
+"prèvia de la imatge per a mostrar la guia de línies discontínues. Moveu el "
+"cursor cap a un lloc important de la imatge com el nivell del mar o la vora "
+"d'un edifici i premeu el botó esquerre del ratolí per a congelar la posició "
+"de les línies discontínues. Ara, ajusteu la correcció de barril i de "
+"coixinet per a alinear-la amb la guia."
+
+#: ../../image_editor/enhancement_tools.rst:81
+msgid ""
+"Applying pincushion corrections can produce a black border in the corners of "
+"the image. You will need to cut out the corners with a crop tool available "
+"in the Image Editor menu :menuselection:`Transform --> Crop` or via the zoom "
+"slider of this dialog."
+msgstr ""
+"L'aplicació de correccions de coixinet pot produir una vora negra en els "
+"cantons de la imatge. Haureu de retallar-les amb una eina d'escapçat "
+"disponible en l'element de menú :menuselection:`Transforma --> Escapça` o "
+"mitjançant el control lliscant **Zoom:** d'este diàleg."
+
+#: ../../image_editor/enhancement_tools.rst:83
+msgid ""
+"Barrel correction is enough for most images, however with some shots such as "
+"the front of buildings or paintings may also benefit from perspective "
+"correction to make all the angles 90 degrees. Note that when you hold your "
+"camera by hand you almost always introduce some kind of slight perspective "
+"distortion. See :ref:`Perspective Adjustment <transform_perspective>` for "
+"more information."
+msgstr ""
+"La correcció de barril és suficient per a la majoria de les imatges, però "
+"amb algunes captures, com ara els frontals d'edificis o de pintures, també "
+"es pot beneficiar de la correcció de la perspectiva per a fer que tots els "
+"angles siguen de 90 graus. Cal tindre en compte que quan sosteniu la vostra "
+"càmera amb la mà quasi sempre introduïu algun tipus distorsió lleu de la "
+"perspectiva. Per a obtindre més informació, vegeu :ref:`Ajustament de la "
+"perspectiva <transform_perspective>`."
+
+#: ../../image_editor/enhancement_tools.rst:89
+msgid "Vignetting Correction"
+msgstr "Corregir el vinyetatge"
+
+#: ../../image_editor/enhancement_tools.rst:92
+#: ../../image_editor/enhancement_tools.rst:203
+#: ../../image_editor/enhancement_tools.rst:261
+#: ../../image_editor/enhancement_tools.rst:1045
+msgid "Overview"
+msgstr "Vista general"
+
+#: ../../image_editor/enhancement_tools.rst:94
+msgid ""
+"The digiKam **Vignetting Correction** tool corrects image vignetting, which "
+"is the technical term for under-exposure in the corners."
+msgstr ""
+"L'eina **Correcció del vinyetatge** de digiKam corregix el vinyetatge de la "
+"imatge, el qual és el terme tècnic per a la subexposició en els cantons."
+
+#: ../../image_editor/enhancement_tools.rst:96
+msgid ""
+"Wide angle lenses, especially those used in medium and large format "
+"photography, frequently do not uniformly illuminate the entire sensor plane. "
+"Instead, they *vignette* (shade) the edges and corners of the image, "
+"substantially reducing the light reaching the corners of the sensor. Some "
+"telephoto lenses may also suffer from vignetting."
+msgstr ""
+"Les lents de gran angular, especialment les que s'utilitzen en fotografia de "
+"format mitjà i gran, sovint no il·luminen uniformement tot el pla del "
+"sensor. En canvi, *vinyeten* (ombregen) les vores i els cantons de la "
+"imatge, reduint substancialment la llum que arriba fins als cantons del "
+"sensor. Alguns teleobjectius també poden patir vinyetatge."
+
+#: ../../image_editor/enhancement_tools.rst:98
+msgid ""
+"The traditional solution for vignetting is to attach a *center filter* to "
+"the lens. This is a neutral density filter with maximum density at the "
+"optical axis of the lens, clear at the periphery, with density varying "
+"inversely to the vignetting of the lens. A center filter has many "
+"advantages: not only does it automatically correct for full-frame images "
+"but, since it's fixed to the front of the lens, it also compensates for the "
+"off-center vignetting which occurs when camera movements are employed for "
+"perspective or plane of focus adjustment."
+msgstr ""
+"La solució tradicional per a açò és adjuntar un *filtre central* a la lent. "
+"Es tracta d'un filtre de densitat neutra amb la densitat màxima en l'eix "
+"òptic de la lent, net a la perifèria, amb una densitat que varia inversament "
+"al vinyetatge de la lent. Un filtre central té molts avantatges: no només "
+"corregix automàticament les imatges en tot el marc, sinó que, com que està "
+"fixat a la part davantera de la lent, també compensa el vinyetatge "
+"descentrat que es produïx quan s'utilitzen els moviments de la càmera per a "
+"la perspectiva o el pla d'enfocament."
+
+#: ../../image_editor/enhancement_tools.rst:100
+msgid ""
+"But there are disadvantages as well. Many center filters require a 1.5 or 2 "
+"f-stop filter factor adjustment, which may in turn necessitate a slow "
+"shutter speed, especially since wide angle lenses, even with center filters, "
+"are best used at apertures of f/16 or smaller. This combination may make the "
+"shutter speed slow enough that hand-holding the camera is impossible, and "
+"motion blur becomes a problem when photographing moving objects."
+msgstr ""
+"Però també hi ha desavantatges. Molts filtres centrals requerixen un ajust "
+"del factor de filtre de parada F d'1,5 o de 2, el qual al seu torn pot "
+"requerir una velocitat d'obturació lenta, sobretot perquè les lents de gran "
+"angular, fins i tot amb filtres centrals, s'utilitzen millor amb obertures "
+"de f/16 o més xicotetes. Esta combinació pot fer que la velocitat de "
+"l'obturador siga prou lenta de manera que serà impossible sostindre la "
+"càmera amb la mà, i el difuminat per moviment es convertirà en un problema "
+"quan es fotografien objectes en moviment."
+
+#: ../../image_editor/enhancement_tools.rst:102
+msgid ""
+"With the wide exposure range of present-day film and the color (or grey-"
+"scale) depth of digital cameras or film scanners, it is possible to simulate "
+"the effect of a center filter by applying an equivalent transform to a raw "
+"image taken without the filter."
+msgstr ""
+"Amb l'interval d'exposició àmplia de les pel·lícules actuals i la "
+"profunditat de color (o escala de grisos) de les càmeres digitals o escàners "
+"de pel·lícula, és possible simular l'efecte d'un filtre central aplicant una "
+"transformació equivalent a una imatge RAW capturada sense el filtre."
+
+#: ../../image_editor/enhancement_tools.rst:105
+msgid "Using the vignetting correction tool"
+msgstr "Utilitzar l'eina «Correcció del vinyetatge»"
+
+#: ../../image_editor/enhancement_tools.rst:111
+msgid "The Vignetting Correction Types"
+msgstr "Els tipus de correcció del vinyetatge"
+
+#: ../../image_editor/enhancement_tools.rst:113
+msgid ""
+"Five sliders give you control over the vignetting correction filter, and "
+"three more over the target image exposure:"
+msgstr ""
+"Cinc controls lliscants que permeten controlar el filtre de correcció del "
+"vinyetatge, i tres més per a corregir l'exposició damunt de la imatge de "
+"destinació:"
+
+#: ../../image_editor/enhancement_tools.rst:115
+msgid ""
+"**Amount**: this option controls the degree of luminosity attenuation by the "
+"filter at its point of maximum attenuation. The default amount is 2.0, which "
+"corresponds to an optical filter with a 1 f-stop filter factor (equivalent "
+"to a factor of 2 reduction in luminosity). Increase the amount to compensate "
+"for a greater degree of vignetting; reduce it for less."
+msgstr ""
+"**Quantitat**: esta opció controla el grau d'atenuació de la lluminositat "
+"per al filtre al seu punt d'atenuació màxima. La quantitat predeterminada és "
+"de 2,0, la qual correspon a un filtre òptic amb un factor de filtre de "
+"parada F d'1 (equivalent a un factor de reducció de 2 en la lluminositat). "
+"Augmenteu la quantitat per a compensar un major grau de vinyetatge -reduïu-"
+"la per a menys-."
+
+#: ../../image_editor/enhancement_tools.rst:117
+msgid ""
+"**Feather**: this option determines the rate at which the filter intensity "
+"falls off from the point of maximum attenuation toward the edges, expressed "
+"as a power factor. The default of 1 yields a linear reduction in filter "
+"amount with distance from the center. Power factors greater than 1.0 cause a "
+"faster fall-off (for example, a power of 2 causes the amount to decrease as "
+"the square of the distance from the center) and causes the effect of the "
+"filter to be concentrated near the center. Powers less than 1 spread out the "
+"amount of the filter toward the edges; a power of 0.5 causes the amount to "
+"fall as the square root of the distance from the center."
+msgstr ""
+"**Ploma**: esta opció determina la velocitat a la qual decaurà la intensitat "
+"del filtre des del punt d'atenuació màxima cap a les vores, expressada com "
+"un factor de potència. El valor predeterminat d'1 produïx una reducció "
+"lineal a la quantitat de filtratge amb la distància des del centre. Els "
+"factors de potència superiors a 1,0 provoquen un deteriorament més ràpid "
+"(per exemple, una potència de 2 causa que la quantitat disminuïsca amb el "
+"quadrat de la distància des del centre) i fa que l'efecte del filtre es "
+"concentre a prop del centre. Les potències de menys d'1 disseminaran la "
+"quantitat del filtre cap a les vores. Una potència de 0,5 farà que la "
+"quantitat disminuïsca com l'arrel quadrada de la distància des del centre."
+
+#: ../../image_editor/enhancement_tools.rst:119
+msgid ""
+"**Radius**: this option specifies the radius, as a multiple of the half "
+"diagonal measure of the image, at which the amount of the filter falls off "
+"to zero (or, in other words, becomes transparent). The default value of 1.0 "
+"specifies a filter which is transparent at its corners. A radius "
+"specification greater than 1 extends the effect of the center filter beyond "
+"the edges of the image, while a radius less than one limits the filter's "
+"action to a region smaller than the image. When compensating for vignetting "
+"by lenses used with large format and some medium format cameras, the default "
+"radius factor of 1 is rarely correct! These lenses often \"cover\" an image "
+"circle substantially larger than the film to permit camera movements "
+"relative to the lens to control perspective and focus, and consequently have "
+"a vignetting pattern which extends well beyond the edges of the film, "
+"requiring a radius setting greater than 1 to simulate a center filter "
+"covering the entire image circle."
+msgstr ""
+"**Radi**: esta opció especifica el radi, com un múltiple de la meitat de la "
+"diagonal de la imatge, en què la quantitat del filtre cau a zero (o, en "
+"altres paraules, es torna transparent). El valor predeterminat d'1,0 "
+"especifica un filtre que és transparent en els cantons. Una especificació de "
+"ràdio més gran que 1 estendrà l'efecte del filtre central més enllà de les "
+"vores de la imatge, mentre que un radi menor que 1 limitarà l'acció del "
+"filtre a una regió més xicoteta que la imatge. Quan es compensa el "
+"vinyetatge per les lents utilitzades amb càmeres de format gran i algunes de "
+"format mitjà, el factor de ràdio predeterminat d'1 poques vegades és "
+"correcte! Estes lents sovint «cobrixen» un cercle d'imatge substancialment "
+"més gran que la pel·lícula per a permetre que el moviment de la càmera "
+"respecte a la lent controlen la perspectiva i l'enfocament i, per tant, "
+"tenen un patró de vinyetatge que s'estén molt més enllà de les vores de la "
+"pel·lícula, el qual requerix un ajustament del ràdio més gran que 1 per a "
+"simular un filtre central que cobrisca tot el cercle de la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:121
+msgid ""
+"**X offset** and **Y offset** settings: these options move the center of the "
+"filter horizontally or vertically up to the border of the image by the "
+"specified percentage. A negative value for the X offset will shift the "
+"filter to the left while a positive value will shift it to the right. A "
+"negative value for the Y offset will move the filter up, and finally a "
+"positive value will move it down."
+msgstr ""
+"Paràmetres **Desplaçament X** i **Desplaçament Y**: estes opcions mouen el "
+"centre del filtre de manera horitzontal o vertical fins a la vora de la "
+"imatge al percentatge especificat. Un valor negatiu per al desplaçament X "
+"desplaçarà el filtre cap a l'esquerra, mentre que un valor positiu el "
+"desplaçarà cap a la dreta. Un valor negatiu per al desplaçament Y mourà el "
+"filtre cap amunt, així com un valor positiu el mourà cap avall."
+
+#: ../../image_editor/enhancement_tools.rst:123
+msgid ""
+"**Add Vignetting**: many photographs look flat because of a distracting "
+"background or another composition matter. While most of time you will want "
+"to remove vignetting, it is a fact that selective vignetting can improve the "
+"look of a photograph, drawing the eyes to the intended subject. As an artist "
+"you may choose this option. Ticking it will invert the filter, thus "
+"darkening the corners of a photograph."
+msgstr ""
+"**Afig vinyetatge**: moltes fotografies es veuen planes a causa d'un fons "
+"que distrau o per un altre assumpte de composició. Si bé la majoria de les "
+"vegades voldreu eliminar el vinyetatge, és un fet que un vinyetatge selectiu "
+"podria millorar l'aspecte d'una fotografia i atraure l'atenció sobre el "
+"motiu desitjat. Com a artista podreu triar esta opció. Marcant la casella "
+"que invertirà el filtre perquè s'enfosquisquen els cantons de la fotografia."
+
+#: ../../image_editor/enhancement_tools.rst:125
+msgid ""
+"The only way to be sure which settings of **Amount**, **Feather**, and "
+"**Radius** best compensate for the actual optical characteristics of a given "
+"lens is to expose a uniformly illuminated scene (for example, a grey card "
+"lit by diffuse light) and then measure any vignetting in the resulting image "
+"(for example with Adjust Level tool histogram position bar). Without such "
+"measurements, or specifications by the lens manufacturer giving the precise "
+"degree of vignetting at one or more working apertures, you may have to "
+"experiment with different settings to find those which work best for each of "
+"your lenses. To help you in this task, the tool dialog provides a thumbnail "
+"mask rendering applied to the image. Fortunately, the response of the human "
+"eye is logarithmic, not linear like most digital imaging sensors, so you "
+"needn't precisely compensate for the actual vignetting to create images "
+"which viewers will perceive as uniformly illuminated."
+msgstr ""
+"L'única manera d'estar segur de quins paràmetres de **Quantitat:**, "
+"**Ploma:** i **Radi:** compensaran millor les característiques òptiques "
+"reals d'una lent determinada és exposar una escena il·luminada de manera "
+"uniforme (per exemple, una targeta grisa il·luminada per llum difusa) i "
+"després mesurar qualsevol vinyetatge damunt de la imatge resultant (per "
+"exemple, amb l'eina «Ajust dels nivells» i la seua barra de posició en "
+"l'histograma). Sense estos mesuraments, o les especificacions del fabricant "
+"de la lent que indiquen el grau precís de vinyetatge en una o més obertures "
+"de treball, possiblement haureu d'experimentar amb paràmetres diferents fins "
+"a trobar els que funcionen millor per a cadascuna de les lents. Per ajudar-"
+"us en esta tasca, el diàleg de l'eina proporciona una representació en "
+"miniatura d'una màscara aplicada damunt de la imatge. Afortunadament, la "
+"resposta de l'ull humà és logarítmica i no lineal, com la majoria dels "
+"sensors d'imatge digital, així que no hi ha necessitat de compensar el "
+"vinyetatge real per a crear imatges que els espectadors percebran com a "
+"il·luminades de forma uniforme."
+
+#: ../../image_editor/enhancement_tools.rst:129
+msgid ""
+"If you need to re-adjust the exposure of the target image, use the Adjust "
+"Curve tool from Image Editor available under :menuselection:`Color --> "
+"Adjust Curve` menu entry."
+msgstr ""
+"Si heu de fer un reajustament de l'exposició de la imatge de destinació, "
+"utilitzeu l'eina «Ajustament de les corbes» des de l'editor d'imatges "
+"disponible davall l'element de menú :menuselection:`Color --> Ajusta la "
+"corba`."
+
+#: ../../image_editor/enhancement_tools.rst:132
+msgid "The vignetting correction tool in action"
+msgstr "L'eina «Correcció del vinyetatge» en acció"
+
+#: ../../image_editor/enhancement_tools.rst:134
+msgid ""
+"This is an example of a vignetting correction applied to an image. The "
+"original image on the top shows vignetting in the corners, the corrected "
+"image on the bottom much less. The values used for this example are:"
+msgstr ""
+"Este és un exemple d'una correcció del vinyetatge aplicada a una imatge. La "
+"imatge original a la part superior mostra vinyetes en els cantons, la imatge "
+"corregida a la part inferior en mostra molt menys. Els valors utilitzats per "
+"a este exemple són:"
+
+#: ../../image_editor/enhancement_tools.rst:136
+msgid "Density = 2.6."
+msgstr "Densitat = 2,6."
+
+#: ../../image_editor/enhancement_tools.rst:138
+msgid "Power = 0.9."
+msgstr "Potència = 0,9."
+
+#: ../../image_editor/enhancement_tools.rst:140
+msgid "Radius = 1.1."
+msgstr "Radi = 1,1."
+
+#: ../../image_editor/enhancement_tools.rst:146
+msgid "The Image Editor Anti-Vignetting Tool"
+msgstr "L'eina «Antivinyetatge» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:152
+msgid "Lens Auto-Correction"
+msgstr "Correcció automàtica de la lent"
+
+#: ../../image_editor/enhancement_tools.rst:154
+msgid ""
+"The digiKam **Lens Auto-Correction** tool can correct lens imperfections "
+"such as **Distortion**, **Chromatic aberration**, **Vignetting**, and "
+"**Geometry**, and do so automatically for hundreds of common lenses."
+msgstr ""
+"L'eina «Correcció automàtica de la lent» de digiKam pot corregir les "
+"imperfeccions de la lent com ara la **Distorsió:**, l'**Aberració "
+"cromàtica:**, el **Vinyetatge:** i la **Geometria:**. i ho fa automàticament "
+"per a centenars de lents habituals."
+
+#: ../../image_editor/enhancement_tools.rst:156
+msgid ""
+"No lens is optically perfect. Even the most expensive lenses have their own "
+"unique imperfections. This tool corrects for those imperfections."
+msgstr ""
+"Cap lent és òpticament perfecta. Fins i tot les lents més cares tenen les "
+"seues pròpies imperfeccions úniques. Esta eina les corregix."
+
+#: ../../image_editor/enhancement_tools.rst:162
+msgid "The Lens Auto-Correction Tool from the digiKam Image Editor"
+msgstr ""
+"L'eina «Correcció automàtica de la lent» en l'editor d'imatges de digiKam"
+
+#: ../../image_editor/enhancement_tools.rst:164
+msgid ""
+"The Lens Auto-Correction tool uses lens data from the `Lensfun library "
+"<https://lensfun.github.io/>`_, an up-to-date database of hundreds of lenses "
+"and their characteristics. The tool also uses the **Metadata** from the "
+"image to find-out which lens was used for a particular image."
+msgstr ""
+"L'eina «Correcció automàtica de la lent» utilitza les dades de lents des de "
+"la `biblioteca Lensfun <https://lensfun.github.io/>`_, una base de dades "
+"molt actualitzada amb centenars de lents i les seues característiques. "
+"L'eina també utilitza les **Metadades** de la imatge per a esbrinar quina "
+"lent es va utilitzar per a una imatge en particular."
+
+#: ../../image_editor/enhancement_tools.rst:166
+msgid ""
+"If the exact lens used to take the picture is available in the LensFun "
+"library, the tool will display **(exact match found)** in green. However if "
+"an exact match is not available, the tool will choose settings based on the "
+"closest match and display **(partial match found)** in orange. In this case, "
+"the user is allowed to select a different lens. If no match is found, the "
+"tool displays **(no match found)** in red."
+msgstr ""
+"Si hi ha disponible la lent exacta utilitzada per a prendre la imatge en la "
+"biblioteca LensFun, l'eina mostrarà **(coincidència exacta)** en verd. No "
+"obstant açò, si no hi ha una coincidència exacta disponible, l'eina triarà "
+"la configuració basada en la coincidència més propera i mostrarà "
+"**(coincidència parcial)** en taronja. En este cas, l'usuari podrà "
+"seleccionar una lent diferent. Si no hi ha cap coincidència, l'eina mostrarà "
+"**(cap coincidència)** en roig."
+
+#: ../../image_editor/enhancement_tools.rst:172
+msgid "Metadata with Match in the LensFun Database"
+msgstr "Les metadades coincidixen amb la base de dades de LensFun"
+
+#: ../../image_editor/enhancement_tools.rst:178
+msgid "Metadata with a Partial Match in the LensFun Database"
+msgstr "Les metadades coincidixen parcialment amb la base de dades de LensFun"
+
+#: ../../image_editor/enhancement_tools.rst:184
+msgid "Metadata with no Match in the LensFun Database"
+msgstr "Les metadades no coincidixen amb la base de dades de LensFun"
+
+#: ../../image_editor/enhancement_tools.rst:186
+msgid ""
+"You can either enable or disable the helper **Grid** lines to visualize how "
+"the geometrical distortions are corrected on image."
+msgstr ""
+"Podeu activar o desactivar les línies auxiliars de **Quadrícula** per a "
+"visualitzar com es corregiran les distorsions geomètriques damunt de la "
+"imatge."
+
+#: ../../image_editor/enhancement_tools.rst:192
+msgid ""
+"The Lens Auto-Correction Tool Displaying the Helper Grid over the Canvas"
+msgstr ""
+"L'eina «Correcció automàtica de la lent» mostrant la quadrícula auxiliar "
+"sobre el llenç"
+
+#: ../../image_editor/enhancement_tools.rst:194
+msgid ""
+"Select the corrections you want to apply. The corrections are immediately "
+"displayed in the image preview area to the left. As for all tools, the "
+"preview area can be configured by clicking on the preview comparison style "
+"icons in the status bar. When you are satisfied with the result press **OK**."
+msgstr ""
+"Trieu les correccions que voleu aplicar. Les correccions es mostraran "
+"immediatament a l'àrea de vista prèvia de la imatge a l'esquerra. Com passa "
+"amb totes les eines, l'àrea de vista prèvia es pot configurar clicant damunt "
+"de les icones d'estil de comparació de vista prèvia en la barra d'estat. "
+"Quan esteu satisfet amb el resultat, premeu **D'acord**."
+
+#: ../../image_editor/enhancement_tools.rst:200
+msgid "Hot Pixels"
+msgstr "Píxels cremats"
+
+#: ../../image_editor/enhancement_tools.rst:205
+msgid ""
+"The digiKam **Hot Pixels** tool facilitates removing hot pixels from "
+"photographs taken with a digital camera."
+msgstr ""
+"L'eina **Píxels cremats** de digiKam facilita la seua eliminació de les "
+"fotografies fetes amb una càmera digital."
+
+#: ../../image_editor/enhancement_tools.rst:207
+msgid ""
+"Most current digital cameras produce images with several brightly colored "
+"**Bad Pixels** when using slow shutter speeds. Night images can be ruined by "
+"these Bad Pixels. There are three different types of Bad Pixels:"
+msgstr ""
+"La majoria de les càmeres digitals actuals produïxen imatges amb diversos "
+"**Píxels defectuosos** de colors brillants quan s'utilitzen velocitats "
+"d'obturació lentes. Les imatges nocturnes es poden veure arruïnades per "
+"estos píxels defectuosos. Hi ha tres tipus diferents de píxels defectuosos:"
+
+#: ../../image_editor/enhancement_tools.rst:209
+msgid ""
+"**Stuck pixels**: are pixels that always reads high or are always set to a "
+"maximum value on all exposures. This produces a bright pixel usually of red, "
+"blue or green color in the final image. A stuck pixel will occur regardless "
+"of shutter speed, aperture size or any other user settings. It will occur on "
+"a normal exposure and tends to be more obvious under bright conditions."
+msgstr ""
+"**Píxels blocats**: són píxels que sempre es lligen alts o que sempre estan "
+"establits a un valor màxim en totes les exposicions. Açò produïx un píxel "
+"brillant, generalment de color roig, blau o verd en la imatge final. Es "
+"produirà un píxel blocat independentment de la velocitat d'obturació, la "
+"mida d'obertura o qualsevol altra configuració de l'usuari. Succeirà en una "
+"exposició normal i tendix a ser més evident en condicions de molta llum."
+
+#: ../../image_editor/enhancement_tools.rst:211
+msgid ""
+"**Dead pixels**: are pixels that read zero or are always off on all "
+"exposures. This state produces a black pixel in the final image. Similar to "
+"stuck pixel, a dead pixel will occur regardless of shutter speed, aperture "
+"size or any other user settings."
+msgstr ""
+"**Píxels morts**: són píxels que lligen zero o que sempre estan apagats en "
+"totes les exposicions. Este estat produïx un píxel negre en la imatge final. "
+"De manera similar al píxel blocat, es produirà un píxel mort independentment "
+"de la velocitat d'obturació, la mida d'obertura o qualsevol altra "
+"configuració de l'usuari."
+
+#: ../../image_editor/enhancement_tools.rst:213
+msgid ""
+"**Hot pixels**: are pixels that read high (bright) on longer exposures as "
+"white, red, or green color. The longer the exposure time, the more visible "
+"hot pixels will become. These pixels will not be visible in bright "
+"conditions."
+msgstr ""
+"**Píxels cremats**: són píxels que es lligen alts (brillants) en exposicions "
+"més llargues com ara color blanc, roig o verd. Com més gran siga el temps "
+"d'exposició, més visibles es tornaran els píxels cremats. Estos píxels no "
+"són visibles en condicions de molta llum."
+
+#: ../../image_editor/enhancement_tools.rst:215
+msgid ""
+"Note that stuck or dead pixels will occur at the same location for all "
+"images. If the location of the stuck or dead pixel occurs at different "
+"locations, it may be a Hot Pixel."
+msgstr ""
+"Cal tindre en compte que els píxels blocats o morts es produiran en la "
+"mateixa ubicació per a totes les imatges. Si la ubicació del píxel blocat o "
+"mort succeïx a llocs diferents, podria ser un píxel cremat."
+
+#: ../../image_editor/enhancement_tools.rst:217
+msgid ""
+"Stuck, dead or hot pixels are a problem in particular when shooting in high "
+"quality raw mode since many cameras have built-in hot pixel suppression "
+"applied automatically when JPEG compression is used (which is mostly the "
+"case)."
+msgstr ""
+"Els píxels blocats, morts o cremats són un problema en particular, quan es "
+"dispara en el mode RAW d'alta qualitat, ja que moltes càmeres tenen una "
+"supressió de píxels cremats integrada que s'aplica automàticament quan "
+"s'utilitza la compressió JPEG (el que passa en la majoria dels casos)."
+
+#: ../../image_editor/enhancement_tools.rst:219
+msgid ""
+"This tool can be used to fix the **Hot pixels** and **Stuck Pixels** on a "
+"photograph using a **Black Frame** subtraction method. digiKam does not have "
+"a manual editor for selecting Bad Pixels."
+msgstr ""
+"Esta eina es pot utilitzar per a corregir els **píxels cremats** i els "
+"**píxels blocats** en una fotografia utilitzant un mètode de sostracció del "
+"**marc negre**. digiKam no disposa d'un editor manual per a seleccionar els "
+"píxels defectuosos."
+
+#: ../../image_editor/enhancement_tools.rst:222
+msgid "Create the Black Frames"
+msgstr "Crear els marcs negres"
+
+#: ../../image_editor/enhancement_tools.rst:224
+msgid ""
+"The Black Frame subtraction method is the most accurate approach to the "
+"removal of \"Hot Pixels\" and \"Stuck Pixels\". First you have to create a "
+"\"Black Frame\" as a reference. This is easy to do. When you finish taking "
+"your long exposure shots, put a lens cap on the camera and take one \"dark\" "
+"image with the same exposure time as the prior images. This image will be "
+"all dark, but with close examination you will see that it has the Hot and "
+"Stuck Pixels (colored dots). These are positioned at the same places as on "
+"your previous shots."
+msgstr ""
+"El mètode de sostracció del «marc negre» és el mètode més precís per a "
+"eliminar els «píxels cremats» i els «píxels blocats». Primer cal crear un "
+"«marc negre» com a referència. Açò és fàcil de fer. Quan acabeu de prendre "
+"les fotografies amb una exposició llarga, poseu la tapa de la lent en la "
+"càmera i preneu una imatge «fosca» amb el mateix temps d'exposició que les "
+"captures anteriors. Esta imatge estarà completament fosca, però si "
+"l'examineu de prop veureu que té píxels cremats i blocats (punts de color). "
+"Estos estaran situats en els mateixos llocs que en les captures anteriors."
+
+#: ../../image_editor/enhancement_tools.rst:226
+msgid ""
+"Load this file into the tool using the **Black Frame** button. The tool will "
+"process the image, automatically detecting the Hot and Stuck Pixels. They "
+"will be highlighted in the control panel preview areas."
+msgstr ""
+"Carregueu este fitxer dins de l'eina utilitzant el botó **Marc negre**. "
+"L'eina processarà la imatge i detectarà automàticament els píxels cremats i "
+"blocats. Es ressaltaran en les àrees de vista prèvia del quadro de control."
+
+#: ../../image_editor/enhancement_tools.rst:230
+msgid ""
+"If you use an old digital camera, it is important to re-shoot the Black "
+"Frame next time you are taking long exposure images to detect new Hot and "
+"Stuck Pixels on sensor defects."
+msgstr ""
+"Si utilitzeu una càmera digital antiga, és important tornar a prendre el "
+"marc negre la pròxima vegada que captureu imatges amb una exposició llarga "
+"per a detectar píxels cremats i blocats nous als defectes del sensor."
+
+#: ../../image_editor/enhancement_tools.rst:233
+msgid "Using the Hot Pixels Tool"
+msgstr "Utilitzar l'eina «Píxels cremats»"
+
+#: ../../image_editor/enhancement_tools.rst:239
+msgid "The Image Editor Hot Pixels Tool"
+msgstr "L'eina «Píxels cremats» a l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:241
+msgid ""
+"At first, as explained in the previous section, you need to load a Black "
+"Frame corresponding to the image to correct. An automatic analysis of the "
+"Black Frame will run to find the bad pixels. Note that the tool will "
+"remember the previous Black Frame used in the last session, and that frame "
+"will be re-opened automatically in the next session."
+msgstr ""
+"Al començament, com s'ha explicat a la secció anterior, cal carregar un "
+"«marc negre» corresponent a la imatge que es corregirà. S'executarà una "
+"anàlisi automàtica del marc negre per a trobar els píxels defectuosos. Cal "
+"tindre en compte que l'eina recordarà el «marc negre» anterior utilitzat en "
+"l'última sessió i el tornarà a obrir automàticament a la sessió següent."
+
+#: ../../image_editor/enhancement_tools.rst:243
+msgid ""
+"The image panel and the original preview help you to pan within the image. "
+"The preview window shows the filter output using the current settings. Bad "
+"Pixels are highlighted in preview area."
+msgstr ""
+"El quadro d'imatges i la vista prèvia original us ajudaran a desplaçar-us "
+"dins de la imatge. La finestra de vista prèvia mostra l'eixida del filtre "
+"utilitzant la configuració actual. Els píxels defectuosos es ressaltaran en "
+"l'àrea de vista prèvia."
+
+#: ../../image_editor/enhancement_tools.rst:245
+msgid ""
+"Select an area to see bad pixels in the preview and the filtered result "
+"using one of the preview comparison types that display the same image "
+"region. Choose the best **Filter** method to compute the values used to fill "
+"in the bad pixels or pixel blocks. The available filters are:"
+msgstr ""
+"Seleccioneu una àrea de la vista prèvia per a veure els píxels defectuosos i "
+"el resultat del filtre utilitzant un dels tipus de comparació de vista "
+"prèvia que mostren la mateixa regió de la imatge. Trieu el millor mètode de "
+"**Filtre** per a calcular els valors utilitzats per a emplenar els píxels "
+"defectuosos o els blocs de píxels. Els filtres disponibles són:"
+
+#: ../../image_editor/enhancement_tools.rst:247
+msgid ""
+"**Average**: the pixels adjacent to the pixel block are averaged. The "
+"resulting color is assigned to all pixels in the block. For 1-dimensional "
+"interpolation, this is done separately for one pixel-wide, horizontal or "
+"vertical stripes."
+msgstr ""
+"**Mitjana**: es farà una mitjana dels píxels adjacents al bloc de píxels. El "
+"color resultant s'assignarà a tots els píxels del bloc. Per a la "
+"interpolació unidimensional, açò es realitza per separat per a franges "
+"horitzontals o verticals d'un píxel d'amplària."
+
+#: ../../image_editor/enhancement_tools.rst:249
+msgid ""
+"**Linear**: the pixels which have a distance of 1 from the pixel block are "
+"used to calculate a bi-linear surface (2-dim), or a group of linear curves "
+"(1-dim), which is then used to assign interpolated colors to the pixels in "
+"the block."
+msgstr ""
+"**Lineal**: els píxels que tenen una distància d'1 des del bloc de píxels, "
+"s'utilitzen per a calcular una superfície bilineal (2 dimensions), o un grup "
+"de corbes lineals (1 dimensió), el qual després s'utilitzarà per a assignar "
+"colors interpolats als píxels del bloc."
+
+#: ../../image_editor/enhancement_tools.rst:251
+msgid ""
+"**Quadratic**: this is the default filtering method. The pixels which have a "
+"distance of 2 or less from the pixel block are used to calculate a bi-"
+"quadratic surface (2-dim), or a group of quadratic curves (1-dim), which is "
+"then used to assign interpolated colors to the pixels in the block."
+msgstr ""
+"**Quadràtic**: este és el mètode de filtratge predeterminat. Els píxels que "
+"tenen una distància de 2 o menys des del bloc de píxels s'utilitzen per a "
+"calcular una superfície biquadràtica (2 dimensions), o un grup de corbes "
+"quadràtiques (1 dimensió), el qual després s'utilitzarà per a assignar "
+"colors interpolats als píxels del bloc."
+
+#: ../../image_editor/enhancement_tools.rst:253
+msgid ""
+"**Cubic**: the pixels which have a distance of 3 or less from the pixel "
+"block are used to calculate a bi-cubic surface (2-dim), or a group of cubic "
+"curves (1-dim), which is then used to assign interpolated colors to the "
+"pixels in the block."
+msgstr ""
+"**Cúbic**: els píxels que tenen una distància de 3 o menys des del bloc de "
+"píxels s'utilitzen per a calcular una superfície bicúbica (2 dimensions), o "
+"un grup de corbes cúbiques (1 dimensió), el qual després s'utilitzarà per a "
+"assignar colors interpolats als píxels del bloc."
+
+#: ../../image_editor/enhancement_tools.rst:258
+msgid "Local Contrast"
+msgstr "Contrast local"
+
+#: ../../image_editor/enhancement_tools.rst:263
+msgid "The digiKam **Local Contrast** tool renders pseudo-HDR images."
+msgstr "L'eina **Contrast local** representa imatges pseudo-HDR."
+
+#: ../../image_editor/enhancement_tools.rst:265
+msgid ""
+"There are multiple ways to render HDR images to improve photos containing "
+"under or overexposed areas. The usual approach is to take multiple shots "
+"with different exposures. digiKam's :ref:`Blend Stacked Images "
+"<expo_blending>` tool can then be used to combined the images into an HDR "
+"image. This works nicely but suffers from some limitation. For example, the "
+"approach only works with static subjects. But what if you want an HDR effect "
+"from a single image, including images taken of dynamic subjects?"
+msgstr ""
+"Hi ha múltiples maneres de renderitzar les imatges HDR per a millorar les "
+"fotografies que contenen àrees subexposades o sobreexposades. L'enfocament "
+"habitual és fer diverses fotografies amb exposicions diferents. L':ref:`eina "
+"«Fusiona les imatges apilades» <expo_blending>` de digiKam es pot utilitzar "
+"per a combinar les imatges dins d'una imatge HDR. Açò funciona bé, però té "
+"algunes limitacions. Per exemple, l'enfocament només funciona amb motius "
+"estàtics. Però, què passa si es vol obtindre un efecte HDR a partir d'una "
+"sola imatge, incloses les imatges preses de motius dinàmics?"
+
+# skip-rule: t-acc_obe
+#: ../../image_editor/enhancement_tools.rst:267
+msgid ""
+"The **Local Contrast** tool uses a Low Dynamic Range `Tonemapping <https://"
+"en.wikipedia.org/wiki/Tone_mapping>`_ to improve the dynamic range of a "
+"photo by reducing its global contrast and increasing its local contrast. It "
+"does so by first generating a desaturated and blurred version of the photo. "
+"It then combines the RGB channels of the original photo with the desaturated "
+"blurred image using either a linear or power function. Sounds complicated? "
+"Don’t worry, the Local Contrast tool is rather straightforward to use, so "
+"you don’t have to understand all of its intricacies in order to achieve "
+"pleasing results."
+msgstr ""
+"L'eina **Contrast local** utilitza un `mapatge dels tons <https://"
+"en.wikipedia.org/wiki/Tone_mapping>`_ amb un marge dinàmic baix per a "
+"millorar l'interval dinàmic d'una fotografia reduint el contrast global i "
+"augmentant el contrast local. Ho fa generant primer una versió dessaturada i "
+"borrosa de la fotografia. A continuació, combina els canals RGB de la "
+"fotografia original amb la imatge borrosa dessaturada utilitzant una funció "
+"«Lineal» o de «Potència». Sona complicat? No vos preocupeu, l'eina «Contrast "
+"local» és força senzilla d'utilitzar, de manera que no cal comprendre totes "
+"les seues complexitats per a aconseguir un resultat satisfactori."
+
+#: ../../image_editor/enhancement_tools.rst:273
+msgid "The Image Editor Local Contrast Tool"
+msgstr "L'eina «Contrast local» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:276
+msgid "Using the Local Contrast Tool"
+msgstr "Utilitzar l'eina «Contrast local»"
+
+#: ../../image_editor/enhancement_tools.rst:278
+msgid ""
+"Open the photo you want in the Image editor and "
+"choose :menuselection:`Enhance --> Local Contrast`."
+msgstr ""
+"Obriu la fotografia que vullgueu en l'editor d'imatges i trieu l'element de "
+"menú :menuselection:`Millora --> Contrast local`."
+
+#: ../../image_editor/enhancement_tools.rst:280
+msgid ""
+"The tool lets you apply up to four tonemapping operations called stages. "
+"Each **Stage** offers two parameters for you to tweak: **Power** and "
+"**Blur**."
+msgstr ""
+"L'eina permet aplicar fins a quatre operacions de mapatge dels tons "
+"anomenades etapes. Cada **etapa** oferix dos paràmetres que podeu modificar: "
+"**Potència** i **Difuminat**."
+
+#: ../../image_editor/enhancement_tools.rst:282
+msgid ""
+"**Power**: This parameter allows you to specify the desaturation level. "
+"Higher values will result in more desaturation."
+msgstr ""
+"**Potència**: este paràmetre permet especificar el nivell de dessaturació. "
+"Els valors més alts donaran com a resultat una dessaturació més gran."
+
+#: ../../image_editor/enhancement_tools.rst:284
+msgid ""
+"**Blur**: This parameter lets you adjust the affected areas on the photo. "
+"Higher values will affect larger areas."
+msgstr ""
+"**Difuminat**: este paràmetre permet ajustar les àrees afectades a la "
+"fotografia. Els valors més alts afectaran àrees més grans."
+
+#: ../../image_editor/enhancement_tools.rst:286
+msgid ""
+"To preview the result, hit the **Try** button. Once you are satisfied with "
+"the result, press **OK** to apply the process to the photo."
+msgstr ""
+"Per a obtindre una vista prèvia del resultat, premeu el botó **Prova**. Quan "
+"esteu satisfet amb el resultat, premeu **D'acord** per a aplicar el procés a "
+"la fotografia."
+
+#: ../../image_editor/enhancement_tools.rst:289
+#: ../../image_editor/enhancement_tools.rst:1130
+msgid "Tips for Best Results"
+msgstr "Consells per a obtindre millors resultats"
+
+#: ../../image_editor/enhancement_tools.rst:291
+msgid ""
+"**Start with Low Values**: Begin with low values for both Power and Blur, "
+"then gradually increase them to see the effect."
+msgstr ""
+"**Comenceu amb valors baixos**: comenceu amb valors baixos tant per a la "
+"«Potència» com per al «Difuminat», després incrementeu-los gradualment per a "
+"veure l'efecte."
+
+#: ../../image_editor/enhancement_tools.rst:293
+msgid ""
+"**Use Multiple Stages**: Experiment with multiple stages to achieve more "
+"complex effects."
+msgstr ""
+"**Utilitzeu múltiples etapes**: experimenteu amb múltiples etapes per a "
+"aconseguir efectes més complexos."
+
+#: ../../image_editor/enhancement_tools.rst:295
+msgid ""
+"**Avoid Overprocessing**: Be careful not to overprocess your images, as this "
+"can lead to unnatural looking photos."
+msgstr ""
+"**Eviteu el processament excessiu**: aneu amb compte de no processar "
+"excessivament les vostres imatges, ja que açò pot generar fotografies amb un "
+"aspecte poc natural."
+
+#: ../../image_editor/enhancement_tools.rst:298
+#: ../../image_editor/enhancement_tools.rst:1114
+msgid "Parameters"
+msgstr "Paràmetres"
+
+#: ../../image_editor/enhancement_tools.rst:300
+msgid ""
+"**Function**: Specifies the type of function used for tonemapping. Options "
+"include **Power** function and **Linear** function."
+msgstr ""
+"**Funció**: especifica el tipus de funció que s'utilitzarà per al mapatge "
+"dels tons. Les opcions inclouen les funcions **Potència** i **Lineal**."
+
+#: ../../image_editor/enhancement_tools.rst:302
+msgid ""
+"**High Saturation**: Controls the saturation of the image. Higher values "
+"result in more saturated colors."
+msgstr ""
+"**Saturació alta**: controla la saturació de la imatge. Els valors més alts "
+"donen com a resultat colors més saturats."
+
+#: ../../image_editor/enhancement_tools.rst:304
+msgid ""
+"**Low Saturation**: Controls the saturation of the image in areas where the "
+"brightness is increased. Lower values result in less saturation in these "
+"areas."
+msgstr ""
+"**Saturació baixa**: controla la saturació de la imatge en les àrees on "
+"augmenta la brillantor. Els valors més baixos donen com a resultat una "
+"saturació menor en estes àrees."
+
+#: ../../image_editor/enhancement_tools.rst:306
+msgid ""
+"**Stretch Contrast**: If enabled, the filter will stretch the contrast of "
+"the image to improve the dynamic range."
+msgstr ""
+"**Augmenta el contrast**: si està marcada, el filtre estirarà el contrast de "
+"la imatge per a millorar el marge dinàmic."
+
+#: ../../image_editor/enhancement_tools.rst:309
+#: ../../image_editor/enhancement_tools.rst:1165
+msgid "Examples"
+msgstr "Exemples"
+
+#: ../../image_editor/enhancement_tools.rst:311
+msgid ""
+"**Landscape Photos**: For landscape photos, try using a low Power value and "
+"a moderate Blur value to enhance the details in the sky and foreground."
+msgstr ""
+"**Fotografies de paisatges**: per a les fotografies de paisatges, intenteu "
+"utilitzar un valor de «Potència» baix i un valor de «Difuminat» moderat per "
+"a millorar els detalls en el cel i el primer pla."
+
+#: ../../image_editor/enhancement_tools.rst:317
+msgid ""
+"Screencast of the Tool to expand the dynamic of a landscape photo taken with "
+"low a luminosity."
+msgstr ""
+"Projecció de pantalla de l'eina per a ampliar la dinàmica d'una fotografia "
+"de paisatge feta amb una lluminositat baixa."
+
+#: ../../image_editor/enhancement_tools.rst:319
+msgid ""
+"**Portrait Photos**: For portraits, use a higher Power value to bring out "
+"the details in the face while keeping the background soft."
+msgstr ""
+"**Fotografies de retrats**: per als retrats, utilitzeu un valor de "
+"«Potència» més alt per ressaltar els detalls de la cara mentre es manté suau "
+"el fons."
+
+#: ../../image_editor/enhancement_tools.rst:325
+msgid ""
+"Screencast of the Tool to Increase details of a Marmot head taken at the "
+"entrance to a cave."
+msgstr ""
+"Projecció de pantalla de l'eina per a augmentar els detalls del cap d'una "
+"marmota presa en l'entrada d'una cova."
+
+#: ../../image_editor/enhancement_tools.rst:327
+msgid ""
+"While the Local Contrast tool may sound like an easy way to fix photos, you "
+"should use it with care: sometimes it can do more damage than good, "
+"producing unnatural looking photos."
+msgstr ""
+"Si bé l'eina «Contrast local» pot paréixer una manera fàcil d'arreglar les "
+"fotografies, l'haureu d'utilitzar amb cura: de vegades pot fer més mal que "
+"bé, produint fotografies amb un aspecte poc natural."
+
+#: ../../image_editor/enhancement_tools.rst:330
+#: ../../image_editor/enhancement_tools.rst:1200
+msgid "See Also"
+msgstr "Vegeu també"
+
+#: ../../image_editor/enhancement_tools.rst:332
+msgid ":ref:`White Balance <color_wb>`"
+msgstr ":ref:`Balanç de blancs <color_wb>`"
+
+#: ../../image_editor/enhancement_tools.rst:333
+#: ../../image_editor/enhancement_tools.rst:1203
+msgid ":ref:`Sharpen (sharpen, unsharp mask, refocus) <enhance_sharpen>`"
+msgstr ""
+":ref:`Aguditzar (aguditzar, màscara de desenfocament, tornar a enfocar) "
+"<enhance_sharpen>`"
+
+#: ../../image_editor/enhancement_tools.rst:338
+msgid "Noise Reduction"
+msgstr "Reducció del soroll"
+
+#: ../../image_editor/enhancement_tools.rst:340
+msgid ""
+"The digiKam **Noise Reduction** tool is a powerful tool for reducing image "
+"noise."
+msgstr ""
+"L'eina **Reducció del soroll** a digiKam és una eina potent per a reduir el "
+"soroll de la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:342
+msgid ""
+"This tool provides selectable image filters to remove specks or other "
+"artifacts caused by junk such as dust or hair on the lens. It also can be "
+"used to remove sensor noise from the camera that may be caused by high ISO "
+"settings, as well as the so-called Moiré Patterns on scanned images from "
+"books or magazines."
+msgstr ""
+"Esta eina proporciona filtres d'imatge seleccionables per a eliminar taques "
+"o altres defectes causats per brossa com la pols o pèls en la lent. També es "
+"pot utilitzar per a eliminar el soroll del sensor de la càmera que pot estar "
+"causat per ajustaments ISO alts, així com els anomenats patrons de moaré en "
+"imatges escanejades des de llibres o revistes."
+
+# skip-rule: t-acc_obe
+#: ../../image_editor/enhancement_tools.rst:344
+msgid ""
+"If you want more information about what causes digital camera sensor noise, "
+"please take a look at `this tutorial <https://www.cambridgeincolour.com/"
+"tutorials/image-noise.htm/>`_."
+msgstr ""
+"Per a obtindre més informació sobre les causes del soroll del sensor de la "
+"càmera digital, vegeu `esta guia d'aprenentatge <https://"
+"www.cambridgeincolour.com/tutorials/image-noise.htm/>`_."
+
+#: ../../image_editor/enhancement_tools.rst:350
+msgid "The Image Editor Noise Reduction Tool"
+msgstr "L'eina «Reducció del soroll» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:352
+msgid ""
+"The above screenshot shows a typical scene taken with a digital camera using "
+"a high sensitivity ISO setting. It shows grainy noise which can be reduced "
+"successfully with this tool."
+msgstr ""
+"La captura de pantalla anterior mostra una escena típica presa amb una "
+"càmera digital utilitzant un ajustament ISO de sensibilitat alta. Mostra un "
+"soroll granulat que es pot reduir amb èxit amb esta eina."
+
+#: ../../image_editor/enhancement_tools.rst:354
+msgid ""
+"Noise is most evident when zoomed in enough to see individual pixels. The re-"
+"sizeable image panel within the original preview helps you to pan within the "
+"image. Move the red rectangle around to select an area that will let you "
+"judge the optimal filter settings. Then switch to one of the preview "
+"comparison types that display the same image region, as illustrated in this "
+"screenshot."
+msgstr ""
+"El soroll és més evident quan s'amplia prou per a veure els píxels "
+"individuals. El quadro d'imatge redimensionable dins de la vista prèvia "
+"original ajuda a desplaçar-us dins de la imatge. Moveu el rectangle roig per "
+"a seleccionar una àrea que us permeta jutjar la configuració òptima del "
+"filtre. Després canvieu a un dels tipus de comparació de vista prèvia que "
+"mostre la mateixa regió de la imatge, com s'il·lustra en esta captura de "
+"pantalla."
+
+#: ../../image_editor/enhancement_tools.rst:356
+msgid "The tool supports the following parameters:"
+msgstr "L'eina admet els paràmetres següents:"
+
+#: ../../image_editor/enhancement_tools.rst:358
+msgid ""
+"**Estimate Noise**: automatically computes all the noise reduction settings, "
+"i.e. the **Threshold** and **Softness** values of the **Luminance**, "
+"**Chrominance Blue**, and **Chrominance Red** channels, based on an analysis "
+"of the noise contained in representative samples of the image. It is a good "
+"idea to turn this option on, and check the result with the preview "
+"comparison modes before applying the filter to the whole image. If the "
+"degree of noise reduction is insufficient or the filter damages the image, "
+"turn off this option, and adjust the **Luminance**, **Chrominance Blue**, "
+"and **Chrominance Red** settings manually."
+msgstr ""
+"**Estimació de soroll**: calcula automàticament tots els paràmetres de "
+"reducció del soroll, és a dir, els valors de **Llindar** i **Suavitzat** "
+"dels canals **Luminància**, **Crominància blava** i **Crominància roja**, "
+"basant-se en una anàlisi del soroll contingut en mostres representatives de "
+"la imatge. És una bona idea marcar esta opció i comprovar el resultat amb "
+"els modes de comparació de la vista prèvia abans d'aplicar el filtre a tota "
+"la imatge. Si el grau de reducció del soroll és insuficient o el filtre fa "
+"malbé la imatge, desmarqueu esta opció i ajusteu manualment els paràmetres "
+"**Luminància**, **Crominància blava** i **Crominància roja**."
+
+#: ../../image_editor/enhancement_tools.rst:360
+msgid ""
+"**Threshold**: use the slider for coarse adjustment, and the spin control "
+"for fine adjustment. The threshold is the value below which everything is "
+"considered noise. This value should be set so that edges and details are "
+"clearly visible and noise is smoothed out. These settings exist for the "
+"**Luminance**, **Chrominance Blue**, and **Chrominance Red** channels. "
+"Simply adjust it and hit the Try button to see the results. (This tool does "
+"not automatically update the preview window when making manual adjustments.) "
+"Adjustment must be made carefully, because the gap between noisy, smooth, "
+"and blur is very small. Adjust it as carefully as you would adjust the focus "
+"of a camera."
+msgstr ""
+"**Llindar**: utilitzeu el control lliscant per a un ajust aproximat i el "
+"control de gir per a un ajust fi. El llindar és el valor per davall del qual "
+"tot es considerarà soroll. Este valor s'ha d'establir de manera que les "
+"vores i els detalls siguen clarament visibles i el soroll se suavitze. Estes "
+"opcions existixen per als canals de la **Luminància:**, el **Blau de "
+"crominància:** i el **Roig de crominància:**. Senzillament ajusteu-lo i "
+"premeu el botó **Prova** per a veure el resultat. (Esta eina no actualitzarà "
+"automàticament la finestra de vista prèvia quan es realitzen els ajustaments "
+"manuals). L'ajust s'ha de fer amb cura, perquè la separació entre sorollós, "
+"suau i difuminat és molt xicoteta. Ajusteu amb la mateixa cura com "
+"ajustaríeu l'enfocament d'una càmera."
+
+#: ../../image_editor/enhancement_tools.rst:362
+msgid ""
+"**Softness**: use the slider for coarse adjustment, and the spin control for "
+"fine adjustment. The softness adjusts the level of the thresholding (soft as "
+"opposed to hard thresholding). The higher the softness the more noise "
+"remains in the image. These settings exist for the **Luminance**, "
+"**Chrominance Blue**, and **Chrominance Red** channels. Simply adjust it and "
+"hit the Try button to see the results. As for the Threshold settings, "
+"adjustment must be made carefully, because the gap between noisy, smooth, "
+"and blur is very small. Adjust it as carefully as you would adjust the focus "
+"of a camera."
+msgstr ""
+"**Suavitat**: utilitzeu el control lliscant per a un ajust aproximat i el "
+"control de gir per a un ajust fi. La suavitat ajusta el nivell de llindar "
+"(llindar suau en contraposició al llindar fort). Com més gran siga la "
+"suavitat, més soroll quedarà en la imatge. Estos ajusts existixen per als "
+"canals de la **Luminància:**, el **Blau de crominància:** i el **Roig de "
+"crominància:**. Senzillament ajusteu-lo i premeu el botó **Prova** per a "
+"veure el resultat. Pel que fa a la configuració del «Llindar», l'ajust s'ha "
+"de fer amb cura, perquè la separació entre sorollós, suau i difuminat és "
+"molt xicoteta. Ajusteu amb la mateixa cura com ajustaríeu l'enfocament d'una "
+"càmera."
+
+#: ../../image_editor/enhancement_tools.rst:364
+msgid ""
+"**Save As** and **Load**: these buttons are used to do just that. Any Noise "
+"Reduction parameters that you have set can be saved to the filesystem and "
+"loaded later."
+msgstr ""
+"**Anomena i guarda…** i **Carrega…**: estos botons s'utilitzen per a "
+"realitzar les accions que descriuen. Qualsevol paràmetre per a la reducció "
+"del soroll que establiu es podrà guardar al sistema de fitxers en un fitxer "
+"de text i carregar-lo més avant."
+
+#: ../../image_editor/enhancement_tools.rst:366
+msgid ""
+"**Try**: applies the current tool settings to the preview image. The preview "
+"does not automatically update when manual adjustments are made."
+msgstr ""
+"**Prova**: aplica la configuració actual de l'eina a la imatge de vista "
+"prèvia. La vista prèvia no s'actualitza automàticament quan es fan els "
+"ajustaments manuals."
+
+#: ../../image_editor/enhancement_tools.rst:368
+msgid "**Defaults**: this button resets all settings to default values."
+msgstr ""
+"**Predeterminat**: este botó restablix totes les opcions als valors "
+"predeterminats."
+
+#: ../../image_editor/enhancement_tools.rst:374
+msgid "Blur"
+msgstr "Difuminat"
+
+#: ../../image_editor/enhancement_tools.rst:376
+msgid "The digiKam **Blur** tool is used to blur or soften an image."
+msgstr ""
+"L'eina **Difuminat** s'utilitza per a difuminar o suavitzar una imatge."
+
+#: ../../image_editor/enhancement_tools.rst:378
+msgid ""
+"Sometimes an image is too sharp for your purposes. The solution is to blur "
+"it a bit: fortunately blurring an image is much easier than sharpening it. "
+"Select the **Blur Tool** with the :menuselection:`Enhance --> Blur` menu "
+"entry and experiment with the Smoothness level. The preview window shows the "
+"effect of the operation on your photograph."
+msgstr ""
+"De vegades, una imatge és massa nítida per als vostres propòsits. La solució "
+"és difuminar-la un poc per sort, difuminar una imatge és molt més fàcil que "
+"aguditzar-la. Trieu l'eina **Difuminat** amb l'element de "
+"menú :menuselection:`Millora --> Difuminat` i experimenteu amb el nivell de "
+"«Suavitzat». La finestra de vista prèvia a la dreta del diàleg mostrarà "
+"l'efecte de l'operació sobre la vostra fotografia."
+
+#: ../../image_editor/enhancement_tools.rst:384
+msgid "The Image Editor Blur Tool"
+msgstr "L'eina «Difuminat» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:390
+msgid "Restoration"
+msgstr "Restaurar"
+
+#: ../../image_editor/enhancement_tools.rst:392
+msgid ""
+"The digiKam **Restoration** tool is an advanced tool for reducing artifacts "
+"in photographs."
+msgstr ""
+"L'eina **Restauració** de digiKam és una eina avançada per a reduir els "
+"defectes en les fotografies."
+
+#: ../../image_editor/enhancement_tools.rst:394
+msgid ""
+"This fantastic restoration filter is a public domain tool developed to "
+"remove lots of unwanted stuff from your images. It is well adapted to deal "
+"with degraded images suffering from Gaussian noise, film grain, scratches or "
+"compression artifacts and local degradations usually encountered in digital "
+"(original or digitized) images. The smoothing used by the tool is applied "
+"along the image features, thus preserving the most meaningful image content."
+msgstr ""
+"Este fantàstic filtre de restauració és una eina de domini públic "
+"desenvolupada per a eliminar moltes coses no desitjades de les imatges. Està "
+"ben adaptat per a tractar amb imatges degradades que patixen de soroll "
+"gaussià, gra de pel·lícula, raigs o defectes de compressió i degradacions "
+"locals que normalment es troben en les imatges digitals (originals o "
+"digitalitzades). El suavitzat utilitzat per l'eina s'aplica al llarg de les "
+"característiques de la imatge, preservant així el contingut més significatiu."
+
+#: ../../image_editor/enhancement_tools.rst:400
+msgid "The Image Editor Restoration Tool"
+msgstr "L'eina «Restauració» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:402
+msgid ""
+"The tool comes with several presets as starting points and to simplify "
+"restoration. The preset settings available are listed below:"
+msgstr ""
+"L'eina ve amb diversos ajustaments predefinits com a punts de partida i per "
+"a simplificar la restauració. Els ajustaments predefinits disponibles es "
+"llisten a continuació:"
+
+#: ../../image_editor/enhancement_tools.rst:404
+msgid ""
+"**None**: Sets most common default filter settings not optimized for any "
+"particular purpose."
+msgstr ""
+"**Cap**: establix els ajustaments de filtre predeterminats més habituals "
+"sense optimitzar per a cap propòsit concret."
+
+#: ../../image_editor/enhancement_tools.rst:406
+msgid ""
+"**Reduce Uniform Noise**: Optimum settings for reducing image noise due to "
+"sensors."
+msgstr ""
+"**Reducció uniforme del soroll**: els ajustaments òptims per a reduir el "
+"soroll de la imatge, causat pels sensors de la càmera."
+
+#: ../../image_editor/enhancement_tools.rst:408
+msgid ""
+"**Reduce JPEG Artifacts**: JPEG's compression is not perfect, in fact for "
+"some types of images it is far from it. As a lossy compression algorithm, "
+"there are some compression \"artifacts\" - slight defects showing in the "
+"decompressed image. This setting aims at reducing these artifacts."
+msgstr ""
+"**Reducció dels defectes de JPEG**: la compressió JPEG no és perfecta, de "
+"fet, per a alguns tipus d'imatge està lluny de ser-ho. Com a algorisme de "
+"compressió amb pèrdua, hi ha alguns «defectes» de compressió -defectes lleus "
+"que es mostren en la imatge descomprimida-. Este paràmetre els pretén reduir."
+
+#: ../../image_editor/enhancement_tools.rst:410
+msgid ""
+"**Reduce Texturing**: Optimized to remove artifacts from scanning, "
+"digitizing or Moire patterns."
+msgstr ""
+"**Reducció de la textura**: optimitzat per a eliminar els defectes "
+"d'escaneig, la digitalització o els patrons de moaré."
+
+#: ../../image_editor/enhancement_tools.rst:412
+msgid ""
+"If you want to set filter parameters for finer adjustments, use the "
+"**General** and **Advanced Settings** tabs:"
+msgstr ""
+"Si voleu establir paràmetres de filtre per a ajustaments més precisos, "
+"utilitzeu les pestanyes **General** i **Configuració avançada**:"
+
+#: ../../image_editor/enhancement_tools.rst:418
+msgid "The Image Editor Restoration Tool Preset Settings"
+msgstr ""
+"Els ajustaments predefinits de l'eina «Restauració» en l'editor d'imatges"
+
+# skip-rule: barb-igual_a
+#: ../../image_editor/enhancement_tools.rst:420
+msgid ""
+"**Detail Preservation** [0, 1]: this controls the preservation of features "
+"in the image. A low value forces an equal smoothing across the image, "
+"whereas bigger values preferably smooth the homogeneous regions, leaving "
+"sharper details. A value of 0.9 does a good job of preserving details so "
+"that no sharpening is required afterwards. Note that **Detail Preservation** "
+"setting must be always less than the **Anisotropy** setting."
+msgstr ""
+"**Conservació dels detalls** [0, 100]: controla la conservació de les "
+"característiques de la imatge. Un valor baix obliga a un suavitzat igual a "
+"través de la imatge, mentre que valors més grans suavitzen preferentment les "
+"regions homogènies, deixant els detalls més definits. Un valor de 0,9 també "
+"conservarà bé els detalls de manera que no calga aguditzar després. Cal "
+"tindre en compte que el paràmetre de **Conservació dels detalls** sempre "
+"haurà de ser inferior al paràmetre d'**Anisotropia**."
+
+#: ../../image_editor/enhancement_tools.rst:422
+msgid ""
+"**Anisotropy alpha** [0, 1]: a low value smooths equally in all directions, "
+"whereas a value close to 1 smooths in one direction only. If you have film "
+"grain or CCD kind of noise a high value will result in wave-like pattern, "
+"whereas JPEG artifacts are suited for values close to 1."
+msgstr ""
+"**Anisotropia alfa** [0, 100]: un valor baix suavitza per igual en totes les "
+"direccions, mentre que un valor proper a 1 suavitza en una sola direcció. Si "
+"teniu gra de pel·lícula o soroll de tipus CCD, un valor alt resultarà en un "
+"patró d'ona, mentre que per als defectes JPEG són adequats per als valors "
+"propers a 1."
+
+#: ../../image_editor/enhancement_tools.rst:424
+msgid ""
+"**Smoothing** [0, 500]: this sets the maximum overall smoothing factor, "
+"while **Detail Preservation** defines the relative smoothing. Set this value "
+"based on the noise levels in the image."
+msgstr ""
+"**Suavitzat** [0, 500]: establix el factor màxim de suavitzat general, quan "
+"**Conservació dels detalls** definix el suavitzat relatiu. Establiu este "
+"valor en funció del nivell de soroll en la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:426
+msgid ""
+"**Regularity** [0, 100]: this parameter is concerned with the uniformity of "
+"the smoothing. Imagine the smoothing process as a combing of the image. Then "
+"the Regularity would correspond to the size of the comb. The bigger this "
+"value, the more even the overall smoothing will be. This term is required "
+"when there is a lot of noise in the image, making it difficult to estimate "
+"the local features in the scene. Setting a Regularity value higher than 3 "
+"produces an interesting 'van Gogh' turbulence effect."
+msgstr ""
+"**Regularitat** [0, 100]: este paràmetre es referix a la uniformitat del "
+"suavitzat. Imagineu el procés de suavitzat com un pentinat de la imatge. Per "
+"tant, la regularitat es correspondrà amb la mida de la pinta. Com més gran "
+"siga este valor, més global serà el suavitzat general. Este terme és "
+"necessari quan hi ha present molt de soroll a la imatge, el qual dificulta "
+"estimar les característiques locals de l'escena. Establir un valor més gran "
+"que 3 produirà un interessant efecte de turbulència tipus «van Gogh»."
+
+#: ../../image_editor/enhancement_tools.rst:428
+msgid ""
+"**Filter Iterations**: number of times the blurring algorithm is applied. "
+"Usually 1 or 2 is sufficient."
+msgstr ""
+"**Iteracions**: nombre de vegades que s'aplicarà l'algorisme de difuminat. "
+"Normalment n'hi ha prou amb 1 o 2."
+
+#: ../../image_editor/enhancement_tools.rst:434
+msgid "The Image Editor Restoration Tool Advanced Settings"
+msgstr "La configuració avançada de l'eina «Restauració» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:436
+msgid ""
+"**Angular Step** [5, 90]: angular integration of the anisotropy alpha. If "
+"alpha is chosen small, the Angular Step should also be chosen small. But "
+"beware that small angles result in long runs! So choose a value as large as "
+"you can accept."
+msgstr ""
+"**Pas angular** [5, 90]: la integració angular de l'anisotropia alfa. Si "
+"alfa és baixa, este també s'haurà de baixar. Però compte, els angles "
+"xicotets donen com a resultat càlculs grans! De manera que trieu el més gran "
+"que pugueu acceptar."
+
+#: ../../image_editor/enhancement_tools.rst:438
+msgid ""
+"**Integral Step** [0.1, 10]: spatial integration step width in terms of "
+"pixels. Should remain less than 1 (sub-pixel smoothing) and never be higher "
+"than 2."
+msgstr ""
+"**Pas integral** [0,1, 10]: amplària del pas d'integració espacial en termes "
+"de píxels. Haurà de romandre en menys que 1 (suavitzat dels subpíxels) i mai "
+"més gran que 2."
+
+#: ../../image_editor/enhancement_tools.rst:440
+msgid ""
+"**Use Linear Interpolation**: The gain in quality if you select this option "
+"is only marginal and you lose a factor of 2 in speed. Our recommendation is "
+"to leave it off."
+msgstr ""
+"**Utilitza interpolació lineal**: el guany en qualitat si es tria esta opció "
+"només serà marginal i es perdrà un factor de 2 en velocitat. La nostra "
+"recomanació és deixar-la desseleccionada."
+
+#: ../../image_editor/enhancement_tools.rst:442
+msgid ""
+"**Save As** and **Load** buttons are used to do just that. Any Photograph "
+"Restoration filter settings that you have set can be saved to the files in a "
+"text file and reloaded later."
+msgstr ""
+"Els botons **Anomena i guarda…** i **Carrega…** s'utilitzen per a realitzar "
+"les accions que descriuen. Qualsevol configuració de filtre a «Restauració "
+"de la fotografia» que establiu es podrà guardar a un fitxer de text i "
+"carregar-lo més avant."
+
+#: ../../image_editor/enhancement_tools.rst:446
+msgid ""
+"Photograph restoration is comparatively fast given what it is doing, but it "
+"can take a long time to run and cause high CPU load. You may always abort "
+"computation by pressing the **Abort** button during preview rendering."
+msgstr ""
+"La restauració fotogràfica és comparativament ràpida atés el que fa, però "
+"pot prendre molt de temps a executar-se i açò causa una càrrega de la CPU. "
+"Sempre podreu interrompre el càlcul prement el botó **Interromp** durant la "
+"renderització de la vista prèvia."
+
+#: ../../image_editor/enhancement_tools.rst:452
+msgid "Red Eye"
+msgstr "Ulls rojos"
+
+#: ../../image_editor/enhancement_tools.rst:454
+msgid ""
+"The digiKam **Red Eye** tool is a red eye removal tool. Red eyes are caused "
+"when a camera flash is used to take photographs of people. The red is the "
+"reflection from the back of the eye which can be seen because the pupil "
+"cannot react quickly enough to the flash. By the way, the red eye effect is "
+"less likely with a separate flash because of the different viewing angles of "
+"the flash and the lens. You can correct some of the worst effects of Red Eye "
+"by:"
+msgstr ""
+"L'eina **Ulls rojos** de digiKam és una eina per a l'eliminació dels ulls "
+"rojos. Es produïxen quan s'utilitza el flaix d'una càmera per a fer "
+"fotografies de persones. El roig és el reflex de la part posterior de l'ull "
+"que es pot veure perquè la pupil·la no pot reaccionar prou de pressa al "
+"flaix. Per cert, amb una llum de flaix independent, l'efecte d'ulls rojos és "
+"menys probable a causa de l'angle de visió diferent del flaix i de la lent. "
+"Podreu corregir alguns dels pitjors efectes d'ull roig mitjançant:"
+
+#: ../../image_editor/enhancement_tools.rst:456
+msgid "Select :menuselection:`Enhance --> Red Eye...`."
+msgstr "Trieu l'element de menú :menuselection:`Millora --> Ulls rojos…`."
+
+#: ../../image_editor/enhancement_tools.rst:458
+msgid ""
+"Set the preview mode to display the portion of the image with the eyes that "
+"need to be fixed."
+msgstr ""
+"Establiu el mode de vista prèvia per a que es mostre la part de la imatge "
+"amb els ulls que cal arreglar."
+
+#: ../../image_editor/enhancement_tools.rst:460
+msgid ""
+"A neural network engine parses the image contents to automatically localize "
+"eyes and the red pupils."
+msgstr ""
+"Un motor de xarxa neuronal analitza el contingut de la imatge per a "
+"localitzar automàticament els ulls i les pupil·les rojes."
+
+#: ../../image_editor/enhancement_tools.rst:462
+msgid "The **Red Level** setting adjusts the amount of red eye removal."
+msgstr ""
+"El paràmetre de **Nivell de roig:** ajusta la quantitat d'eliminació dels "
+"ulls rojos."
+
+#: ../../image_editor/enhancement_tools.rst:468
+msgid "The Image Editor Red Eyes Removal"
+msgstr "L'eina «Elimina els ulls rojos» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:474
+msgid "Sharpen"
+msgstr "Aguditzar"
+
+#: ../../image_editor/enhancement_tools.rst:476
+msgid ""
+"The digiKam **Sharpen** tool provides three different tools for sharpening, "
+"each with unique advantages and disadvantages."
+msgstr ""
+"L'eina **Aguditza** de digiKam proporciona tres eines diferents per a "
+"l'agudització, cadascuna amb avantatges i desavantatges únics."
+
+#: ../../image_editor/enhancement_tools.rst:478
+msgid ""
+"**Simple Sharp** is a traditional sharpening tool that is very fast and "
+"easy, but that may produce grainy images, particularly in dark areas."
+msgstr ""
+"**Agudesa senzilla** és una eina de nitidesa tradicional, la qual és molt "
+"ràpida i fàcil, però pot produir imatges amb gra, especialment en les àrees "
+"fosques."
+
+#: ../../image_editor/enhancement_tools.rst:480
+msgid ""
+"**Unsharp Mask** works on the contrast of edges to make an image appear "
+"sharper, but it actually does not sharpen at all, but works by enhancing "
+"edges. It does a real good job at removing atmospheric haze. The algorithm "
+"was taken from the Gimp, and it is copyrighted by Winston Chang."
+msgstr ""
+"La **Màscara de desenfocament** funciona sobre el contrast de les vores per "
+"a fer que una imatge que parega més aguda, però en realitat no augmenta "
+"l'agudesa en absolut, sinó que funciona millorant les vores. Fa una molt "
+"bona faena eliminant la boira atmosfèrica. L'algorisme es va prendre de "
+"Gimp, i els drets d'autoria pertanyen en Winston Chang."
+
+#: ../../image_editor/enhancement_tools.rst:482
+msgid ""
+"**Refocus** is probably the best of the three algorithms because it actually "
+"improves sharpness. It is a bit more involved in its application as it uses "
+"several adjustable parameters."
+msgstr ""
+"El **Reenfocament** probablement és el millor dels tres algoritmes, ja que "
+"en realitat millora l'agudesa. És un pocmés complicat d'aplicar, ja que "
+"utilitza diversos paràmetres ajustables."
+
+#: ../../image_editor/enhancement_tools.rst:484
+msgid ""
+"Out-of-focus photographs, as well as most digitized images, benefit from "
+"some sharpness correction. This is partly due to the digitizing process that "
+"must chop up a continuous scene into pixels with finite size and spacing, so "
+"elements thinner than the sampling frequency will be averaged together. "
+"Thus, sharp borders are rendered a little blurred. The same phenomenon "
+"appears when printing color dots on paper. High-resolution cameras need even "
+"more sharpening on a regular basis than consumer cameras."
+msgstr ""
+"Les fotografies desenfocades, així com la majoria de les imatges "
+"digitalitzades, es beneficien de certa correcció de l'agudesa. Açò es deu en "
+"part al procés de digitalització ha de dividir un escena contínua en píxels "
+"amb mida i espaiat finits, de manera que farà la mitjana conjuntament dels "
+"elements més prims que la freqüència de mostreig. Per tant, les vores "
+"s'aguditzaran i es presentaran un pocborroses. El mateix fenomen apareix "
+"quan s'imprimixen punts de color sobre el paper. Les càmeres d'alta "
+"resolució encara necessiten més agudització de manera habitual que les "
+"càmeres de consum."
+
+#: ../../image_editor/enhancement_tools.rst:486
+msgid ""
+"Whereas JPEG images have some camera-internal sharpening applied, RAW format "
+"images always need sharpening in their workflow."
+msgstr ""
+"Mentre que a les imatges JPEG se'ls aplica un pocd'agudització interna de la "
+"càmera, les imatges en format RAW sempre requeriran agudització en el seu "
+"flux de treball."
+
+#: ../../image_editor/enhancement_tools.rst:488
+msgid ""
+"Some scanners apply a sharpen filter while scanning. It's usually worthwhile "
+"to disable automatic sharpening so that you keep control over your image."
+msgstr ""
+"Alguns escàners apliquen un filtre d'agudització durant l'escaneig. En "
+"general, val la pena desactivar l'agudització automàtica per a mantindre el "
+"control damunt de la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:491
+msgid "Adjusting Sharpness"
+msgstr "Ajustar l'agudització"
+
+#: ../../image_editor/enhancement_tools.rst:493
+msgid ""
+"If the camera focus is not set perfectly or if the camera is moving when the "
+"image is taken the result is a blurred photograph. If there is a lot of "
+"blurring, you probably will not be able to do much about it with any "
+"technique. But you can often improve the image, if there is only a moderate "
+"amount of blurring. Many good SLR cameras apply less image processing to the "
+"images than simpler cameras (which tend to artificially increase the "
+"contrast to make the images look crisp). This kind of slight blur can be "
+"easily improved with tools."
+msgstr ""
+"Si l'enfocament de la càmera no està establit perfectament o si es mou la "
+"càmera mentre es pren la imatge, el resultat serà una fotografia borrosa. Si "
+"n'hi ha molta, probablement no podreu fer gaire amb cap tècnica. Però sovint "
+"és possible millorar la imatge si només hi ha una quantitat moderada de "
+"difuminat. Moltes càmeres rèflex de qualitat apliquen menys processament a "
+"la imatge que les càmeres més simples (les quals tendixen a augmentar "
+"artificialment el contrast perquè les imatges es vegen nítides). Este tipus "
+"de difuminat lleu es pot millorar amb facilitat amb algunes eines."
+
+#: ../../image_editor/enhancement_tools.rst:495
+msgid ""
+"In some situations, you may be able to get useful results by sharpening an "
+"photograph using the Sharpen tool by the :menuselection:`Enhance --> "
+"Sharpen` menu entry and the **Sharpen** option from **Method** setting."
+msgstr ""
+"En algunes situacions, podríeu obtindre resultats útils quan s'enfoca una "
+"fotografia utilitzant l'eina «Aguditza» mitjançant l'element de "
+"menú :menuselection:`Millora --> Aguditza` i l'opció **Aguditza** des del "
+"paràmetre de **Mètode:**."
+
+#: ../../image_editor/enhancement_tools.rst:501
+msgid "The Image Editor Sharpen Tool"
+msgstr "L'eina «Aguditza» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:503
+msgid ""
+"You should be careful with this though, because the results may not look "
+"very natural. Sharpening increases the apparent sharpness of edges in the "
+"photograph, but also amplifies noise. Generally, the most useful technique "
+"for sharpening a fuzzy photograph is the Refocus tool. You can access it "
+"with the **Refocus** option from **Method** setting. Look at Refocus for "
+"more information and a comparison of all the sharpening techniques."
+msgstr ""
+"No obstant açò, haureu de tindre cura amb açò, perquè els resultats poden no "
+"paréixer molt naturals. L'agudesa augmenta l'agudesa aparent de les vores de "
+"la fotografia, però també amplifica el soroll. Generalment, la tècnica més "
+"útil per a aguditzar una fotografia borrosa és l'eina «Reenfoc». Podreu "
+"accedir-hi amb l'opció **Torna a enfocar** des del paràmetre de **Mètode:**. "
+"Per a obtindre més informació i una comparació de totes les tècniques "
+"d'agudesa, vegeu «Tornar a enfocar»."
+
+#: ../../image_editor/enhancement_tools.rst:506
+msgid "Reducing Graininess In a Photograph"
+msgstr "Reduir el gra en una fotografia"
+
+#: ../../image_editor/enhancement_tools.rst:508
+msgid ""
+"When you take a photograph in low-light conditions or with a very fast "
+"exposure time, the camera does not get enough data to make good estimates of "
+"the true color at each pixel, and consequently the resulting photograph "
+"looks grainy. You can \"smooth out\" the graininess by blurring the image, "
+"but then you will also lose sharpness. Probably the best approach - if the "
+"graininess is not too bad - is to use the **Noise Reduction** tool, and you "
+"can access it by the :menuselection:`Enhance --> Noise Reduction` menu entry."
+msgstr ""
+"Quan preneu una fotografia en condicions de poca llum o amb un temps "
+"d'exposició molt ràpid, la càmera no obté prou dades per a fer bones "
+"estimacions del color real a cada píxel i, en conseqüència, la fotografia "
+"resultant es veu amb gra. La podeu «suavitzar» difuminant la imatge, però "
+"també es perdrà l'agudització. Probablement, el millor mètode -si el gra no "
+"és massa roín- és utilitzar l'eina **Reducció del soroll**, s'hi pot accedir "
+"mitjançant l'element de menú :menuselection:`Millorar --> Reducció del "
+"soroll…`."
+
+#: ../../image_editor/enhancement_tools.rst:511
+msgid "Softening a Photograph"
+msgstr "Suavitzar una fotografia"
+
+#: ../../image_editor/enhancement_tools.rst:513
+msgid ""
+"Sometimes you have the opposite problem: an image is too crisp. The solution "
+"is to blur it a bit: fortunately blurring an image is much easier than "
+"sharpening it. Select the **Blur Tool** with the :menuselection:`Enhance --> "
+"Blur` menu entry and experiment with the level. The preview window on the "
+"right of the dialog shows the effect of the operation on your photograph."
+msgstr ""
+"De vegades tindreu el problema oposat: una imatge és massa nítida. La "
+"solució és difuminar-la un poc per sort, difuminar una imatge és molt més "
+"fàcil que aguditzar-la. Trieu l'eina **Difuminat** amb l'element de "
+"menú :menuselection:`Millora --> Difumina…` i experimenteu amb el nivell. La "
+"finestra de vista prèvia a la dreta del diàleg mostrarà l'efecte de "
+"l'operació a la vostra fotografia."
+
+#: ../../image_editor/enhancement_tools.rst:516
+msgid "The Unsharp Mask Filter"
+msgstr "El filtre «Màscara de desenfocament»"
+
+#: ../../image_editor/enhancement_tools.rst:520
+msgid ""
+"The **Unsharp Mask** filter is an excellent tool to remove haze from your "
+"photographs."
+msgstr ""
+"El filtre **Màscara de desenfocament** és una eina excel·lent per a eliminar "
+"la boirina de les fotografies."
+
+#: ../../image_editor/enhancement_tools.rst:526
+msgid "The Image Editor Unsharpen Mask Tool"
+msgstr "L'eina «Màscara de desenfocament» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:528
+#: ../../image_editor/enhancement_tools.rst:551
+msgid ""
+"The image panel and the original preview help you to pan within the image. "
+"The preview window shows the filter output using the current settings."
+msgstr ""
+"El quadro d'imatges i la vista prèvia original ajuden a desplaçar-us dins de "
+"la imatge. La finestra de vista prèvia mostrarà l'eixida del filtre "
+"utilitzant la configuració actual."
+
+#: ../../image_editor/enhancement_tools.rst:530
+msgid ""
+"There are two important parameters, **Radius** and **Amount**. The default "
+"values often work pretty well, so you should try them first. Increasing "
+"either the **Radius** or the **Amount** increases the strength of the "
+"effect. Don't get carried away, though: if you make the unsharp mask too "
+"strong, it will amplify noise in the image and create the impressions of "
+"ridges next to sharp edges."
+msgstr ""
+"Hi ha dos paràmetres importants, **Radi** i **Quantitat**. Els valors "
+"predeterminats solen funcionar força bé, de manera que primer els haureu de "
+"provar. Augmentant el **Radi** o la **Quantitat** s'incrementarà la "
+"intensitat de l'efecte. No vos deixeu dur: si feu massa forta la màscara de "
+"desenfocament, s'amplificarà el soroll en la imatge i es crearà la impressió "
+"de crestes al costat de vores nítides."
+
+#: ../../image_editor/enhancement_tools.rst:532
+msgid ""
+"The **Radius** allows you to set how many pixels on either side of an edge "
+"that will be affected by sharpening. High resolution images allow higher "
+"radius. It is always best to sharpen an image at its final resolution."
+msgstr ""
+"El control **Radi** permet establir el nombre de píxels en cada costat d'una "
+"vora que es veuran afectats per l'agudització. Les imatges d'alta resolució "
+"permeten un radi més gran. Sempre serà millor aguditzar més una imatge a la "
+"seua resolució final."
+
+#: ../../image_editor/enhancement_tools.rst:534
+msgid ""
+"The **Amount** control is the percentage of the difference between the "
+"original and the blur image that is added back into the original. It allows "
+"you to set the strength of the sharpening."
+msgstr ""
+"El control **Quantitat** és el percentatge de la diferència entre l'original "
+"i la imatge difuminada que s'afig de nou a l'original. Permet establir la "
+"intensitat de l'agudització."
+
+#: ../../image_editor/enhancement_tools.rst:536
+msgid ""
+"The **Threshold** control is threshold measured as a fraction of the maximum "
+"RGB value that needs to be exceeded to apply the sharpening. It allows you "
+"to set the minimum difference in pixel values that indicates an edge where "
+"sharpening should be applied. That way, you can protect areas of smooth "
+"tonal transition from sharpening, and avoid creation of facial blemishes, or "
+"artifacts in the sky or water surfaces."
+msgstr ""
+"El control **Llindar** és un llindar mesurat com una fracció del valor RGB "
+"màxim que s'ha de superar per a aplicar l'agudització. Permet establir la "
+"diferència mínima en valors dels píxels que indiquen una vora on s'haurà "
+"d'aplicar l'agudització. D'esta manera, podreu protegir les àrees de "
+"transició tonal suau quan s'augmenta l'agudització i evitar la creació de "
+"taques en la superfície de la cara, defectes en el cel o en l'aigua."
+
+#: ../../image_editor/enhancement_tools.rst:539
+msgid "Refocus a Photograph"
+msgstr "Tornar a enfocar una fotografia"
+
+#: ../../image_editor/enhancement_tools.rst:541
+msgid ""
+"The Refocus tool uses a deconvolutional filter to refocus an image by "
+"enhancing sharpness. In plain language, this tool attempts to \"refocus\" an "
+"image by undoing the defocusing. This is better than just trying to sharpen "
+"a photograph. It employs a technique called Finite-Impulse-Response Wiener "
+"Filtering. While the traditional technique for sharpening images is to use "
+"unsharp masking, refocus generally produces better results. Start it from "
+"the :menuselection:`Enhance --> Sharpen` menu entry and the **Refocus** "
+"option."
+msgstr ""
+"L'eina «Reenfoc» utilitza un filtre de deconvolució per a tornar a enfocar "
+"una imatge millorant l'agudesa. En llenguatge senzill, esta eina intenta "
+"«tornar a enfocar» una imatge desfent el desenfocament. Açò és millor que "
+"senzillament intentar aguditzar una fotografia. S'utilitza una tècnica "
+"anomenada filtre de Wiener. Encara que la tècnica tradicional per a "
+"l'agudització de les imatges és utilitzar un emmascarament de desenfoc, el "
+"reenfocament generalment produïx un millor resultat. Inicieu-la des de "
+"l'element de menú :menuselection:`Millora --> Aguditza…` i l'opció "
+"**Reenfocament**."
+
+#: ../../image_editor/enhancement_tools.rst:543
+msgid ""
+"The Refocus technique works differently from **Unsharp Mask** and is also "
+"unlike the **Sharpen** Filter which both increase the contrast of the edges "
+"of an image. Refocus rather reverses the process by which the image got "
+"blurred by the circular aperture of the camera. This method gives you as "
+"much of the original \"in focus\" image as possible. Refocus uses a very "
+"powerful deconvolutional algorithm that will reclaim the data that has been "
+"mixed up. In mathematical terms, blurring is usually the result of a "
+"convolution, so a deconvolution will reverse the process. This is exactly "
+"what Refocus is doing. Furthermore, the FIR filter technique allows the tool "
+"to remove much of the noise and granularity that often gets accentuated in "
+"the sharpening process with other sharpening filters."
+msgstr ""
+"La tècnica de «Reenfocament» funciona de manera diferent de la **màscara de "
+"desenfocament** i també és diferent del filtre **Agudització**, el qual fa "
+"augmentar el contrast de les vores d'una imatge. El reenfocament invertix el "
+"procés pel qual la imatge es torna borrosa a causa de l'obertura circular de "
+"la càmera. Este mètode oferix la quantitat més gran possible de la imatge "
+"original «enfocada». El reenfocament utilitza un algorisme de deconvolució "
+"molt potent que recuperarà les dades que s'han mesclat. En termes "
+"matemàtics, el difuminat sol ser el resultat d'una convolució, una "
+"deconvolució invertirà el procés. Açò és exactament el que fa el "
+"reenfocament. A més, la tècnica del filtre FIR permet eliminar gran part del "
+"soroll i el gra que sovint s'accentua durant el procés d'agudització amb els "
+"altres filtres d'agudització."
+
+#: ../../image_editor/enhancement_tools.rst:549
+msgid "The Image Editor Refocus Tool"
+msgstr "L'eina «Reenfoc» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:553
+msgid ""
+"In most cases, image blurring by a camera can be modeled as convolution with "
+"a circular blur disc. But the refocus tool supports deblurring of two types "
+"of convolutional blurring:"
+msgstr ""
+"En la majoria dels casos, la imatge difuminada provocada per una càmera es "
+"pot modelar com a convolució amb un disc de difuminat circular. Però l'eina "
+"«Reenfoc» admet l'eliminació de dos tipus de difuminat convolucional:"
+
+#: ../../image_editor/enhancement_tools.rst:555
+msgid ""
+"The **Circular convolution**: this is the term used in this manual to "
+"describe the type of blurring that spreads each source point uniformly "
+"across a small disk with a fixed radius. (Not to be confused with the "
+"definition of circular convolution as used in time series analysis.)"
+msgstr ""
+"La **Convolució circular**: este és el terme utilitzat en este manual per a "
+"descriure el tipus de difuminat que escampa cada punt d'origen de manera "
+"uniforme a través d'un disc xicotet amb un radi fix. (No s'ha de confondre "
+"amb la definició de convolució circular tal com s'utilitza en l'anàlisi de "
+"sèries de temps)."
+
+#: ../../image_editor/enhancement_tools.rst:557
+msgid ""
+"The **Gaussian convolution**: this one is blurring that is mathematically "
+"based on the normal distribution, with its bell-shaped curve. Image blurring "
+"of this type is normally associated with software blurring. From a "
+"theoretical point of view the mathematical justification for using the "
+"Gaussian convolution is that when you a apply a large number of independent "
+"random convolutions the results will always approach a Gaussian convolution."
+msgstr ""
+"La **Convolució de Gauss**: esta és un difuminat que es basa matemàticament "
+"en la distribució normal, amb la seua corba en forma de campana. El "
+"difuminat d'imatges d'este tipus normalment s'associa amb el difuminat del "
+"programari. Des d'un punt de vista teòric, la justificació matemàtica per a "
+"utilitzat la convolució gaussiana és que quan s'aplica un nombre gran de "
+"convolucions aleatòries independents, el resultat sempre s'acostaran a una "
+"convolució gaussiana."
+
+#: ../../image_editor/enhancement_tools.rst:559
+msgid ""
+"The refocus tool supports both the Circular and the Gaussian convolution "
+"plus mixtures of both."
+msgstr ""
+"L'eina «Reenfoc» admet tant la convolució circular com la gaussiana, a més "
+"de mescles d'ambdues."
+
+#: ../../image_editor/enhancement_tools.rst:561
+msgid ""
+"In practice, in most cases the Circular convolution works much better than "
+"the Gaussian convolution. The Gaussian convolution has a very long tail, so "
+"mathematically the result of the convolution also depends on source pixels "
+"at a large distance from the original source pixel. The FIR Wiener inverse "
+"of a Gaussian convolution in most cases is heavily influenced by source "
+"pixels at a large distance, and in most cases this produces undesirable "
+"results."
+msgstr ""
+"En la pràctica, en la majoria dels casos, la convolució circular funciona "
+"molt millor que la convolució gaussiana. La convolució gaussiana té una cua "
+"molt llarga, de manera que matemàticament el resultat de la convolució també "
+"dependrà dels píxels d'origen que es troben a una gran distància del píxel "
+"d'origen original. El Wiener FIR invers d'una convolució gaussiana en la "
+"majoria dels casos està fortament influenciada pels píxels d'origen a una "
+"gran distància, i en la majoria dels casos, açò produïx resultats no "
+"desitjats."
+
+#: ../../image_editor/enhancement_tools.rst:563
+msgid "The deconvolution filter plug-in has the following parameters:"
+msgstr "El connector del filtre de deconvolució té els paràmetres següents:"
+
+#: ../../image_editor/enhancement_tools.rst:565
+msgid ""
+"**Circular Sharpness**: This is the radius of the Circular convolution "
+"filter. It is the most important parameter for using the plug-in. With most "
+"images the default value of 1 should give good results. Select a higher "
+"value when your image is very blurred, but beware of producing halos."
+msgstr ""
+"**Agudesa circular**: este és el radi del filtre de convolució circular. És "
+"el paràmetre més important per a emprar el connector. Amb la majoria de les "
+"imatges, el valor predeterminat d'1 hauria de donar bons resultats. Trieu un "
+"valor més alt quan la imatge estiga molt borrosa, però aneu amb compte de no "
+"produir halos."
+
+#: ../../image_editor/enhancement_tools.rst:567
+msgid ""
+"**Correlation**: Increasing the Correlation may help reduce artifacts. The "
+"correlation can range from 0-1. Useful values are 0.5 and values close to 1, "
+"e.g. 0.95 and 0.99. Using a high value for the correlation will reduce the "
+"sharpening effect of the plug-in."
+msgstr ""
+"**Correlació**: fer augmentar la correlació pot ajudar a reduir els "
+"defectes. La correlació pot variar en l'interval entre 0 i 1. Els valors "
+"útils són 0,5, així com els valors propers a 1, p. ex., 0,95 i 0,99. L'ús "
+"d'un valor alt per a la correlació reduirà l'efecte d'agudització del "
+"connector."
+
+#: ../../image_editor/enhancement_tools.rst:569
+msgid ""
+"**Noise filter**: Increasing the Noise filter parameter helps to reduce "
+"artifacts. The Noise can range from 0-1 but values higher than 0.1 are "
+"rarely helpful. When the Noise value is too low, e.g. 0 the image quality "
+"will be horrible. A useful value is 0.03. Using a high value for the Noise "
+"will even blur the image further."
+msgstr ""
+"**Filtre del soroll**: fer augmentar el paràmetre del filtre de soroll "
+"ajudarà a reduir els defectes. El soroll pot variar en l'interval entre 0 i "
+"1, però els valors més grans que 0,1 poques vegades són útils. Quan el valor "
+"de «Soroll» és massa baix, p. ex., 0, la qualitat de la imatge serà "
+"horrible. Un valor útil és 0,03. L'ús d'un valor alt per al soroll fins i "
+"tot difuminarà encara més la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:571
+msgid ""
+"**Gaussian Sharpness**: This is the radius for the Gaussian convolution "
+"filter. Use this parameter when your blurring is Gaussian (mostly due to "
+"previous blur filtering). In most cases you should leave this parameter set "
+"to 0, because it causes nasty artifacts. When you use non-zero values you "
+"will probably also have to increase the Correlation and/or Noise filter "
+"parameters."
+msgstr ""
+"**Agudesa gaussiana**: este és el radi per al filtre de convolució "
+"gaussiana. Utilitzeu-lo quan el difuminat és gaussià (principalment a causa "
+"del filtre de difuminat anterior). En la majoria dels casos, haureu de "
+"deixar este paràmetre establit a 0, ja que causa defectes desagradables. "
+"Quan utilitzeu valors diferents de zero, probablement també haureu "
+"d'incrementar els paràmetres de la **Correlació:** i/o del **Filtre del "
+"soroll:**."
+
+#: ../../image_editor/enhancement_tools.rst:573
+msgid ""
+"**Matrix size**: This parameter determines the size of the transformation "
+"matrix. Increasing the Matrix Size may give better results, especially when "
+"you have chosen large values for Circular Sharpness or Gaussian Sharpness. "
+"Note that the plug-in will become very slow when you select large values for "
+"this parameter. In most cases you should select a value in the range 3-10."
+msgstr ""
+"**Mida de la matriu**: determina la mida de la matriu de transformació. "
+"Incrementar la mida de la matriu pot donar millors resultats, sobretot quan "
+"s'han triat valors grans per a «Agudesa circular» o «Agudesa gaussiana». Cal "
+"tindre en compte que el connector es tornarà molt lent quan seleccioneu "
+"valors alts d'este paràmetre. En la majoria dels casos, haureu de "
+"seleccionar un valor en l'interval de 3 fins a 10."
+
+#: ../../image_editor/enhancement_tools.rst:575
+msgid ""
+"**Save As** and **Load**: These buttons are used to do just that. Any "
+"Refocus parameters that you have set can be saved to a file and reloaded "
+"later."
+msgstr ""
+"**Anomena i guarda…** i **Carrega…**: estos botons s'utilitzen per a "
+"realitzar les accions que descriuen. Qualsevol paràmetre que establiu per al "
+"«Reenfoc» es podrà guardar a un fitxer i carregar-lo més avant."
+
+#: ../../image_editor/enhancement_tools.rst:577
+msgid "**Defaults**: This button resets all settings to default values."
+msgstr ""
+"**Valors predeterminats**: este botó restablix totes les opcions als valors "
+"predeterminats."
+
+#: ../../image_editor/enhancement_tools.rst:579
+msgid "Below, you can see few hints to help you work with the refocus tool:"
+msgstr ""
+"A continuació, podeu veure alguns consells que us ajudaran a treballar amb "
+"l'eina «Reenfoc»:"
+
+#: ../../image_editor/enhancement_tools.rst:581
+msgid ""
+"it is best to perform all cropping, color and intensity curve corrections on "
+"the image before using this plug-in."
+msgstr ""
+"El millor és fer totes les correccions de l'escapçat, corbes de color i "
+"corba d'intensitat damunt de la imatge abans d'utilitzar este connector."
+
+#: ../../image_editor/enhancement_tools.rst:583
+msgid ""
+"Otherwise use this plug-in before performing other operations on the image. "
+"The reason is that many operations on the image will leave boundaries that "
+"are not immediately visible but that will leave nasty artifacts after "
+"sharpening."
+msgstr ""
+"En cas contrari, utilitzeu-lo abans de fer cap altra operació damunt de la "
+"imatge. La raó és que moltes de les operacions damunt de la imatge deixaran "
+"límits que no seran immediatament visibles, però que deixaran defectes "
+"desagradables després de l'agudització."
+
+#: ../../image_editor/enhancement_tools.rst:585
+msgid ""
+"When you are scanning images and compressing them, e.g. to JPEG, you should "
+"apply the plug-in to the uncompressed image."
+msgstr ""
+"Quan escanegeu imatges i les comprimiu, p. ex., amb JPEG, haureu d'utilitzar "
+"el connector damunt de la imatge sense comprimir."
+
+#: ../../image_editor/enhancement_tools.rst:588
+msgid "Refocus Comparison with Other Techniques"
+msgstr "El «Reenfoc» en comparació amb altres tècniques"
+
+#: ../../image_editor/enhancement_tools.rst:590
+msgid ""
+"it is worth comparing **Refocus** with **Simple Sharp** and **Unsharp Mask**."
+msgstr ""
+"Val la pena comparar el **Reenfoc** amb l'**Agudesa senzilla** i la "
+"**Màscara de desenfocament**."
+
+#: ../../image_editor/enhancement_tools.rst:592
+msgid ""
+"All types of sharpening work by applying a small convolution matrix that "
+"increases the difference between a source pixel and its immediate neighbors. "
+"FIR Wiener filtering is a more general technique because it allows a much "
+"larger neighborhood and better parameterizations. Sharpening only works when "
+"your images are very slightly blurred. Furthermore, for high values of the "
+"sharpening parameter the results frequently looks \"noisy\". With FIR Wiener "
+"filtering this noise can be greatly reduced by selecting higher values for "
+"the **Correlation** and **Noise filter** parameters."
+msgstr ""
+"Tots els tipus d'agudesa treballen aplicant una matriu de convolució "
+"xicoteta que augmenta la diferència entre un píxel d'origen i els seus veïns "
+"immediats. El filtratge FIR de Wiener és una tècnica més general perquè "
+"permet un veïnatge molt més gran i millors parametritzacions. L'agudesa "
+"només funciona quan les imatges estan lleugerament borroses. A més, per a "
+"valors alts del paràmetre d'agudesa, els resultats solen paréixer «amb "
+"soroll». Amb el filtratge FIR de Wiener, este soroll es pot reduir en gran "
+"mesura seleccionant valors més alts per als paràmetres **Correlació** i "
+"**Filtre del soroll**."
+
+#: ../../image_editor/enhancement_tools.rst:594
+msgid ""
+"Unsharp masking is another very popular image enhancement technique. From a "
+"mathematical point of view it is an ad hoc form of high-pass filter. The "
+"first step is to create a blurred copy of the source image. Then the "
+"difference between the source image and the blurred image is subtracted from "
+"the source image, hence the name unsharp masking. In fact, unsharp masking "
+"is more of a contrast enhancement on the important image features than a "
+"general approach to sharpening. It does not undo the blurring effects of "
+"diffraction caused by the camera's finite aperture, as refocus does."
+msgstr ""
+"La màscara de desenfocament és una altra tècnica molt popular per a millorar "
+"la imatge. Des d'un punt de vista matemàtic, esta és una forma especial de "
+"filtre de pas alt. El primer pas és crear una còpia borrosa de la imatge "
+"d'origen. Després d'açò, la diferència entre la imatge d'origen i la imatge "
+"borrosa es resta de la imatge d'origen, d'ací el nom emmascarament de "
+"desenfoc. De fet, l'emmascarament de desenfoc més prompte millora el "
+"contrast sobre els trets importants de la imatge que un augment en "
+"l'agudització. Esta eina no eliminarà els efectes de difuminat de la "
+"difracció causats per l'obertura finita de la càmera, com ho fa l'eina "
+"«Reenfoc»."
+
+#: ../../image_editor/enhancement_tools.rst:596
+msgid ""
+"In general, unsharp masking produces better results than sharpening. This is "
+"probably caused by the fact that unsharp masking uses a larger neighborhood "
+"than sharpening."
+msgstr ""
+"En general, l'emmascarament de desenfoc produïx millors resultats que "
+"l'augment de l'agudització. Açò probablement es deu al fet que "
+"l'emmascarament de desenfoc utilitza un veïnatge més gran que l'agudització."
+
+#: ../../image_editor/enhancement_tools.rst:598
+msgid ""
+"From a theoretical point of view unsharp masking must always introduce "
+"artifacts. Even under optimal circumstances it can never completely undo the "
+"effect of blurring. But it has been proved that Wiener filtering is the "
+"optimal linear filter. In practice, the results of the FIR Wiener filter are "
+"always at least as good as those of unsharp masking. And the FIR Wiener "
+"filter is frequently better in restoring small details."
+msgstr ""
+"Des d'un punt de vista teòric, l'emmascarament de desenfoc sempre presentarà "
+"defectes. Fins i tot en circumstàncies òptimes, mai no podrà desfer del tot "
+"l'efecte de difuminat. Però s'ha demostrat que el filtratge de Wiener és el "
+"filtre lineal òptim. En la pràctica, en tots els casos, els resultats del "
+"filtre de Wiener almenys són sempre tan bons com els de l'emmascarament de "
+"desenfoc. I el filtre FIR de Wiener sovint és millor per a restaurar detalls "
+"xicotets."
+
+#: ../../image_editor/enhancement_tools.rst:600
+msgid ""
+"Below, you can see a comparison of different filters applied to a small "
+"unfocused image:"
+msgstr ""
+"A continuació, podeu veure una comparació dels diferents filtres aplicats "
+"sobre una imatge xicoteta desenfocada:"
+
+#: ../../image_editor/enhancement_tools.rst:607
+msgid ""
+"Original blurred color image to fix. This image have been taken with an "
+"analog still camera. The unfocusing result of an insufficient light for the "
+"auto-focus lens."
+msgstr ""
+"La imatge original de color borrós que s'ha de corregir. La imatge ha sigut "
+"capturada amb una càmera fotogràfica analògica. El resultat del "
+"desenfocament es deu a una llum insuficient per a l'enfocament automàtic de "
+"la lent."
+
+#: ../../image_editor/enhancement_tools.rst:616
+msgid "Fixed image using simple sharpening filter. Sharpness setting is 80."
+msgstr ""
+"La imatge corregida utilitzant un filtre d'agudització senzill. El paràmetre "
+"per a l'agudització és 80."
+
+#: ../../image_editor/enhancement_tools.rst:624
+msgid ""
+"Fixed image using unsharp mask filter. Settings are: Radius=50, Amount = 5, "
+"and Threshold=0."
+msgstr ""
+"La imatge corregida utilitzant el filtre «Màscara de desenfocament». Les "
+"opcions de configuració són Radi=50, Quantitat=5 i Llindar=0."
+
+#: ../../image_editor/enhancement_tools.rst:632
+msgid ""
+"Fixed image using Refocus filter. Settings are: Circular Sharpness=1.3, "
+"Correlation=0.5, Noise Filter=0.020, Gaussian Sharpness=0 and Matrix Size=5."
+msgstr ""
+"La imatge corregida utilitzant el filtre «Reenfoc». Les opcions de "
+"configuració són Agudesa circular=1,3, Correlació=0,5, Filtre del "
+"soroll=0,020, Agudesa gaussiana=0 i Mida de la matriu=5."
+
+# skip-rule: t-acc_obe
+#: ../../image_editor/enhancement_tools.rst:638
+msgid ""
+"For more information about sharpening methods used in digital imagery, you "
+"can find a technical comparison at `this url <http://www.optarc.co.uk/"
+"bialith//Research/BARclockblur.htm>`_."
+msgstr ""
+"Per a obtindre més informació sobre els mètodes d'agudització utilitzats en "
+"les imatges digitals, trobareu una comparació tècnica en `este URL <http://"
+"www.optarc.co.uk/bialith//Research/BARclockblur.htm>`_."
+
+#: ../../image_editor/enhancement_tools.rst:644
+msgid "Healing Clone"
+msgstr "Clonatge de guariment"
+
+#: ../../image_editor/enhancement_tools.rst:646
+msgid ""
+"The digiKam **Healing Clone** tool copies pixel colors from a specific "
+"portion of the image, and pastes them into another portion of the image "
+"using a brush, then applies smoothing. This helps fix artifacts in images, "
+"like unwanted spots on someone’s face that can be replaced with more clear "
+"skin from a nearby region of the face."
+msgstr ""
+"L'eina **Clonatge de guariment** copia els colors dels píxels d'una part "
+"específica de la imatge, els apega en una altra part de la imatge amb un "
+"pinzell i després aplica el suavitzat. Açò ajudarà a corregir els defectes "
+"en les imatges, com taques no desitjades en la cara d'algú que es poden "
+"substituir amb pell més clara d'una regió propera."
+
+#: ../../image_editor/enhancement_tools.rst:648
+msgid ""
+"The tool settings view on the right side provides a toolbar with 5 buttons. "
+"From left to right:"
+msgstr ""
+"La vista «Configuració de l'eina» al costat dret oferix una barra d'eines "
+"amb 5 botons. D'esquerra a dreta:"
+
+#: ../../image_editor/enhancement_tools.rst:650
+msgid "Select Source Point."
+msgstr "Tria el punt d'origen."
+
+#: ../../image_editor/enhancement_tools.rst:651
+msgid "Polygon Selection With Lasso."
+msgstr "Tria el polígon amb el llaç."
+
+#: ../../image_editor/enhancement_tools.rst:652
+msgid "Move Image."
+msgstr "Mou la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:653
+msgid "Undo clone operation."
+msgstr "Desfà l'operació de clonatge."
+
+#: ../../image_editor/enhancement_tools.rst:654
+msgid "Redo clone operation."
+msgstr "Refà l'operació de clonatge."
+
+#: ../../image_editor/enhancement_tools.rst:656
+msgid ""
+"Below the toolbar, two sliders allow you to adjust the clone tool "
+"properties. The **Brush Radius** slider adjusts the size of the cloned area. "
+"A radius of 0 has no effect. Values of 1 and above set the brush radius that "
+"controls the size of the regions that are copied from the image."
+msgstr ""
+"A davall de la barra d'eines, dos controls lliscants permeten ajustar les "
+"propietats de l'eina «Clonatge». El control lliscant **Radi del pinzell** "
+"ajusta la mida de l'àrea clonada. Un radi de 0 no tindrà cap efecte. Els "
+"valors 1 i més grans establixen el radi del pinzell que controlarà la mida "
+"de les regions que es copien des de la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:658
+msgid ""
+"The **Radius Blur** slider controls the smoothing/mixing effect applied to "
+"the data cloned onto the canvas. A percent of 0 has no effect. Values above "
+"0 represents the radius of circle that is used to mix the source color that "
+"is mixed into the destination color. This mixing is applied radially i.e. "
+"the inner part of the brush radius is totally from the source and the "
+"percentage of source vs destination decreases linearly until the outer "
+"radius of the circle is 100% destination."
+msgstr ""
+"El control lliscant **Radi de difuminat** controla l'efecte de suavitzat i "
+"mescla aplicat a les dades clonades damunt del llenç. Un percentatge de 0 no "
+"tindrà cap efecte, els valors més grans que 0 representen el radi del cercle "
+"utilitzat per a mesclar el color d'origen que es mescla amb el color de "
+"destinació. Esta mescla s'aplica radialment, és a dir, la part interior del "
+"radi del pinzell prové totalment de l'origen i el percentatge d'origen "
+"davant del de destinació disminuirà de forma lineal fins que el radi "
+"exterior del cercle siga 100 % el de destinació."
+
+#: ../../image_editor/enhancement_tools.rst:664
+msgid "The Image Editor Healing Clone Tool to Remove Unwanted Artifacts"
+msgstr ""
+"L'eina «Clonatge de guariment» en l'editor d'imatges per a eliminar defectes "
+"no desitjats"
+
+#: ../../image_editor/enhancement_tools.rst:666
+msgid ""
+"To select the source of image to clone, press **S**, or the **Source "
+"selection** button from the toolbar on the top of settings view. The cursor "
+"will change to a cross-hair symbol. Click on the location where you will "
+"start cloning from. The tool then switches to a circular brush. Move the "
+"brush to another location and click and drag to clone."
+msgstr ""
+"Per a seleccionar la font de la imatge que es clonarà, premeu :kbd:`S` o el "
+"botó **Tria l'origen** des de la barra d'eines a la part superior de la "
+"vista de configuració. El cursor canviarà un símbol de creu. Cliqueu damunt "
+"de la ubicació des d'on es començarà a clonar. Després, l'eina canviarà a un "
+"pinzell circular. Moveu el pinzell cap a una altra ubicació, cliqueu i "
+"arrossegueu per a començar a clonar."
+
+#: ../../image_editor/enhancement_tools.rst:673
+msgid ""
+"Screencast of Image Editor Healing Clone Fixing an Artifact with Spot Tool"
+msgstr ""
+"Projecció de pantalla del «Clonatge de guariment» en l'editor d'imatges "
+"esmenant un defecte amb l'eina «Puntual»"
+
+#: ../../image_editor/enhancement_tools.rst:675
+msgid ""
+"The tool also provide a **Lasso** and **Polygon** selector for the healing "
+"clone operations. You can either press :kbd:`L` or the **Lasso selector** "
+"button from the toolbar on the top of settings view. The cursor will change "
+"to a pen shape, and you can select discrete points as you like. The polygon "
+"edges will be drawn, you just need to press and move your mouse to complete "
+"the selection area. You don’t have to draw all the region at one time. The "
+"polygon will close itself if you press :kbd:`L` again. Pressing :kbd:`Esc` "
+"while in the process of drawing the lasso polygon will cancel the lasso "
+"operation."
+msgstr ""
+"L'eina també proporciona un selector de **Llaç** i de **Polígon** per a les "
+"operacions de clonatge de guariment. Podeu prémer :kbd:`L` o el botó "
+"**Selector de llaç** des de la barra d'eines a la part superior de la vista "
+"de configuració. El cursor canviarà a la forma d'un llapis i podreu "
+"seleccionar punts discrets com vullgueu. Es dibuixaran les vores del "
+"polígon, només cal prémer i moure el ratolí per a completar l'àrea de "
+"selecció. No cal dibuixar tota la regió alhora. El polígon només es tancarà "
+"si premeu :kbd:`L` de nou. Si premeu :kbd:`Esc` mentre es dibuixa el polígon "
+"del llaç es cancel·larà l'operació."
+
+#: ../../image_editor/enhancement_tools.rst:677
+msgid ""
+"Now the tool will only clone inside the selected region, cloning outside "
+"will be ignored, unless you press :kbd:`L` again or :kbd:`Esc` to deactivate "
+"the lasso mode. Once you do that, you can clone anywhere in the screen as "
+"usual.  Here is a screenshot of a lasso polygon selection, and a large "
+"portion of the image cloned inside this lasso portion. Of course "
+"pressing :kbd:`L` or :kbd:`Esc` again will remove the lasso boundary, "
+"keeping the cloned pixels in place, as expected."
+msgstr ""
+"Ara l'eina només clonarà dins de la regió seleccionada, la clonació externa "
+"serà ignorada, llevat que premeu :kbd:`L` de nou o :kbd:`Esc` per a "
+"desactivar el mode llaç. Quan ho feu, podreu clonar en qualsevol part de la "
+"pantalla com de costum. Ací hi ha una captura de pantalla duna selecció de "
+"polígon de llaç i una gran part de la imatge clonada dins d'esta porció de "
+"llaç. Per descomptat, prémer :kbd:`L` o :kbd:`Esc` de nou eliminarà el límit "
+"del llaç, mantenint els píxels clonats en el seu lloc, com s'esperava."
+
+#: ../../image_editor/enhancement_tools.rst:684
+msgid "Screencast of Image Editor Healing Clone Fixing an Area Using Lasso"
+msgstr ""
+"Projecció de pantalla del «Clonatge de guariment» en l'editor d'imatges "
+"esmenant una àrea utilitzant el «Llaç»"
+
+#: ../../image_editor/enhancement_tools.rst:686
+msgid ""
+"You can undo and redo using toolbar buttons from the toolbar on the top of "
+"settings view. Two keyboard shortcuts are assigned to the "
+"tool: :kbd:`Ctrl+Z` for undo and :kbd:`Ctrl+Shift+Z` for redo on "
+"Linux, :kbd:`Ctrl+Z` and :kbd:`Ctrl+Y` on Windows, :kbd:`⌘Z` and :kbd:`⌘⇧Z` "
+"on macOS.  You can undo and redo without limitation."
+msgstr ""
+"Podeu desfer i refer utilitzant els botons de la barra d'eines a la part "
+"superior de la vista de configuració. S'han assignat dues dreceres de teclat "
+"a l'eina: :kbd:`Ctrl+Z` per a desfer i :kbd:`Ctrl+Majús+Z` per a refer en "
+"Linux, :kbd:`Ctrl+Z` i :kbd:`Ctrl+Y` en Windows, :kbd:`⌘Z` i :kbd:`⌘⇧Z` en "
+"macOS. Podreu desfer i refer sense limitació."
+
+#: ../../image_editor/enhancement_tools.rst:692
+msgid "G'MIC-Qt Tool"
+msgstr "Eina «G'MIC-Qt»"
+
+#: ../../image_editor/enhancement_tools.rst:695
+#: ../../image_editor/enhancement_tools.rst:1052
+msgid "Features"
+msgstr "Característiques"
+
+# skip-rule: t-acc_obe,t-sigl_sing2
+#: ../../image_editor/enhancement_tools.rst:697
+msgid ""
+"G'MIC-Qt is 3rd-party image editing tool provided as a plug-in. It is named "
+"**G'MIC** for **GREYC’s Magic for Image Computing**, `an open-source image "
+"processing framework <https://gmic.eu/>`_. The full list of G'MIC features "
+"is long and cannot be detailed here as it comes with over 500 interesting "
+"functions to explore. It comes with filters for changing colors, creating "
+"patterns, adding artistic touches, repairing inconsistencies in pictures, "
+"rendering shapes, and much more. The plugin is highly customizable, with the "
+"ability to set favorites and even add your own filters."
+msgstr ""
+"G'MIC-Qt és una eina d'edició d'imatges de tercers que es proporciona com a "
+"connector. S'anomena **G'MIC** per **GREYC's Magic for Image Computing**, "
+"`un marc de treball de codi obert per al processament d'imatges <https://"
+"gmic.eu/>`_. La llista completa de característiques de G'MIC és llarga i no "
+"es pot detallar ací, ja que inclou més de 500 funcions interessants per a "
+"explorar. Ve amb filtres per a canviar colors, crear patrons, afegir tocs "
+"artístics, reparar inconsistències en les imatges, representar formes i molt "
+"més. El connector és altament personalitzable, amb la capacitat d'establir "
+"preferits, així com fins i tot afegir els vostres propis filtres."
+
+#: ../../image_editor/enhancement_tools.rst:699
+msgid ""
+"G'MIC-Qt is not included in the digiKam source code. Rather, it is a 3rd-"
+"party plugin included in binary distributions of digiKam, as the Windows, "
+"macOS, and Linux bundles. It can be started from the :menuselection:`Enhance "
+"--> G'MIC-Qt` menu entry or use the icons accessible from the Tools tab in "
+"the Right sidebar. G’MIC-Qt can be used like other filters, the main "
+"difference is that instead of opening a specific filter tab on the right "
+"sidebar, it opens up a window where you can pick through any of the pre-"
+"defined filters."
+msgstr ""
+"G'MIC-Qt no està inclòs en el codi font de digiKam. Més prompte, és un "
+"connector de tercers inclòs en les distribucions binàries de digiKam, com "
+"ara els paquets de Windows, macOS i Linux. Es pot iniciar des de l'element "
+"de menú :menuselection:`Millora --> G'MIC-Qt` o utilitzant les icones des de "
+"la pestanya **Eines** en la barra lateral dreta. G'MIC-Qt es pot utilitzar "
+"com ho feu amb els altres filtres, la principal diferència és que en lloc "
+"d'obrir una pestanya «Filtre» específica en la barra lateral dreta, s'obrirà "
+"una finestra des d'on podreu triar qualsevol dels filtres predefinits."
+
+#: ../../image_editor/enhancement_tools.rst:705
+msgid "The Image Editor G'MIC-Qt Tool Running the Artistic/Bokeh Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Artístic/"
+"Boirina»"
+
+#: ../../image_editor/enhancement_tools.rst:708
+msgid "Filter Categories"
+msgstr "Filtrar les categories"
+
+#: ../../image_editor/enhancement_tools.rst:710
+msgid "The categories of **Available filters** in the list are listed below:"
+msgstr ""
+"Les categories de **Filtres disponibles** en la llista es llisten a "
+"continuació:"
+
+#: ../../image_editor/enhancement_tools.rst:712
+msgid ""
+"**About**: these entries are not filters, but just show different "
+"information about G'MIC-Qt on the settings view. The **About/Download "
+"External Data** entry allows you to load new filter definitions from the "
+"internet."
+msgstr ""
+"**Quant a**: estes entrades no són filtres, només mostren informació "
+"diferent sobre G'MIC-Qt en la vista de configuració. L'eina **Quant a/"
+"Descarrega les dades externes** permet carregar definicions noves de filtre "
+"des d'Internet."
+
+#: ../../image_editor/enhancement_tools.rst:714
+msgid ""
+"**Array and tiles**: this filter collection transforms photos into toys, "
+"puzzles, maps, and decorative shapes."
+msgstr ""
+"**Matriu i tessel·les**: esta col·lecció de filtres transforma les "
+"fotografies en joguets, trencaclosques, mapes i formes decoratives."
+
+#: ../../image_editor/enhancement_tools.rst:720
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Array-and-Tiles/Puzzle Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Matriu i "
+"tessel·les/Trencaclosques»"
+
+#: ../../image_editor/enhancement_tools.rst:722
+msgid ""
+"**Artistic**: this filter collection applies a number of traditional effects "
+"that transform a photograph into a drawing or painting."
+msgstr ""
+"**Artístic**: esta col·lecció de filtres aplica una sèrie d'efectes "
+"tradicionals que transformen una fotografia en un dibuix o una pintura."
+
+#: ../../image_editor/enhancement_tools.rst:728
+msgid "The Image Editor G'MIC-Qt Tool Running the Artistic/Rodilius Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Artístic/"
+"Rodilius»"
+
+#: ../../image_editor/enhancement_tools.rst:730
+msgid ""
+"**Black and White**: this filter collection is dedicated to processing "
+"images in gray-scale style, including converting to gray-scale, the inverse "
+"process of colorizing an image, reducing the color map, or simulating fusain "
+"drawing."
+msgstr ""
+"**Blanc i negre**: esta col·lecció de filtres està dedicada al processament "
+"d'imatges en estil d'escala de grisos, incloent la conversió a escala de "
+"grisos, el procés invers de pintar una imatge, reduir el mapa de colors o "
+"simular un dibuix al carbonet."
+
+#: ../../image_editor/enhancement_tools.rst:736
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Black-and-White/Colorize Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Blanc i negre/"
+"Acolorix»"
+
+#: ../../image_editor/enhancement_tools.rst:738
+msgid ""
+"**Colors**: this filter collection allows the user to define transformation "
+"functions operating in different color-spaces, apply LUTs, mix/adjust "
+"channels or correct tones by content analysis."
+msgstr ""
+"**Colors**: esta col·lecció de filtres permet a l'usuari definir funcions de "
+"transformació que operen en espais de color diferents, aplicar la LUT, "
+"mesclar i ajustar els canals o corregir els tons mitjançant l'anàlisi de "
+"contingut."
+
+#: ../../image_editor/enhancement_tools.rst:744
+msgid "The Image Editor G'MIC-Qt Tool Running the Colors/Mixer-Lab Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Colors/"
+"Laboratori de mescla»"
+
+#: ../../image_editor/enhancement_tools.rst:746
+msgid ""
+"**Contours**: this filter collection applies the pixel's neighborhood local "
+"transformations over the whole photo."
+msgstr ""
+"**Contorns**: esta col·lecció de filtres aplica transformacions locals del "
+"veïnatge de píxels sobre tota la fotografia."
+
+# skip-rule: k-Super
+#: ../../image_editor/enhancement_tools.rst:752
+msgid "The Image Editor G'MIC-Qt Tool Running the Contours/Super-Pixels Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Contorns/"
+"Superpíxels»"
+
+#: ../../image_editor/enhancement_tools.rst:754
+msgid ""
+"**Deformations**: this filter collection applies physical distortions to the "
+"photo."
+msgstr ""
+"**Deformacions**: esta col·lecció de filtres aplica distorsions físiques a "
+"la fotografia."
+
+#: ../../image_editor/enhancement_tools.rst:760
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Deformations/Drop Water Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Deformacions/"
+"Gota d'aigua»"
+
+#: ../../image_editor/enhancement_tools.rst:762
+msgid ""
+"**Degradations**: this filter collection reproduces photographic alterations "
+"such as blur, noise, grain, and lens aberrations."
+msgstr ""
+"**Degradacions**: esta col·lecció de filtres reproduïx alteracions "
+"fotogràfiques com el difuminat, el soroll, el gra i les aberracions de la "
+"lent."
+
+#: ../../image_editor/enhancement_tools.rst:768
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Degradations/Chromatic-"
+"Aberrations Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Degradacions/"
+"Aberracions cromàtiques»"
+
+#: ../../image_editor/enhancement_tools.rst:770
+msgid ""
+"**Details**: this filter collection enhances the details in your photos with "
+"an armada of multi-scale enhancement algorithms to bring out details and "
+"colors of different sizes in photos."
+msgstr ""
+"**Detalls**: esta col·lecció de filtres millora els detalls de les "
+"fotografies amb una armada d'algorismes de millora de múltiples escales per "
+"a fer ressaltar els detalls i els colors de mides diferents de les "
+"fotografies."
+
+#: ../../image_editor/enhancement_tools.rst:776
+msgid "The Image Editor G'MIC-Qt Tool Running the Details/Mighty Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Detalls/Poderós»"
+
+#: ../../image_editor/enhancement_tools.rst:778
+msgid ""
+"**Frames**: one other artistic filter collection dedicated to decorating "
+"your photo with ornaments."
+msgstr ""
+"**Marcs**: una altra col·lecció de filtres artístics dedicada a decorar la "
+"fotografia amb ornaments."
+
+#: ../../image_editor/enhancement_tools.rst:784
+msgid "The Image Editor G'MIC-Qt Tool Running the Frames/Droste Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Marcs/Droste»"
+
+#: ../../image_editor/enhancement_tools.rst:786
+msgid ""
+"**Frequencies**: this filter collection is based on Fourier Transforms "
+"analysis."
+msgstr ""
+"**Freqüències**: esta col·lecció de filtres es basa en l'anàlisi de "
+"transformades de Fourier."
+
+#: ../../image_editor/enhancement_tools.rst:792
+msgid "The Image Editor G'MIC-Qt Tool Running the Frequencies/Bandpass Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Freqüències/Pas "
+"de banda»"
+
+#: ../../image_editor/enhancement_tools.rst:794
+msgid ""
+"**Layers**: this filter collection works on layers or export contents to "
+"separate layers. As layers are not supported by Image Editor, usage of these "
+"filters is limited."
+msgstr ""
+"**Capes**: esta col·lecció de filtres funciona sobre les capes o exporta el "
+"contingut cap a capes separades. Com que les capes no són admeses per "
+"l'editor d'imatges, l'ús d'estos filtres és limitat."
+
+#: ../../image_editor/enhancement_tools.rst:800
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Layers/Tiles-to-Layers Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Capes/"
+"Tessel·les a capes»"
+
+#: ../../image_editor/enhancement_tools.rst:802
+msgid ""
+"**Lights and Shadows**: this filter collection allows adjustment of under-"
+"exposed and over-exposed contents from a photo. It's also possible to patch "
+"the image with a supplemental source of light."
+msgstr ""
+"**Llums i ombres**: esta col·lecció de filtres permet ajustar el contingut "
+"subexposat i sobreexposat d'una fotografia. També és possible apedaçar la "
+"imatge amb una font de llum addicional."
+
+#: ../../image_editor/enhancement_tools.rst:808
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Lights-and-Shadows/Pop-Shadows "
+"Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Llums i ombres/ "
+"Ombres pop»"
+
+#: ../../image_editor/enhancement_tools.rst:810
+msgid ""
+"**Patterns**: this filter collection is a set of recursive image generation "
+"methods which can produce original and interesting geometric forms."
+msgstr ""
+"**Patrons**: esta col·lecció de filtres és un conjunt de mètodes recursius "
+"de generació d'imatges que poden produir formes geomètriques originals i "
+"interessants."
+
+#: ../../image_editor/enhancement_tools.rst:816
+msgid "The Image Editor G'MIC-Qt Tool Running the Patterns/Halftone Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Patrons/Tons "
+"mitjans»"
+
+#: ../../image_editor/enhancement_tools.rst:818
+msgid ""
+"**Renderings**: this filter collection superimposes artificially-generated "
+"forms based on mathematical solutions."
+msgstr ""
+"**Renderització**: esta col·lecció de filtres superposa formes generades "
+"artificialment a partir de solucions matemàtiques."
+
+#: ../../image_editor/enhancement_tools.rst:824
+msgid "The Image Editor G'MIC-Qt Tool Running the Rendering/Lightning Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Renderització/"
+"Llamps»"
+
+#: ../../image_editor/enhancement_tools.rst:826
+msgid ""
+"**Repair**: this filter collection includes advanced algorithms to help with "
+"image noise/glitch/objects/artifacts/compression removal. This kind of "
+"filter tries to fix very challenging problems that have occupied image-"
+"processing researchers for several generations."
+msgstr ""
+"**Reparació**: esta col·lecció de filtres inclou algorismes avançats per "
+"ajudar amb l'eliminació del soroll/problemes/objectes/defectes/compressió de "
+"la imatge. Este tipus de filtre intenta solucionar problemes molt desafiants "
+"que han ocupat els investigadors del processament d'imatges durant diverses "
+"generacions."
+
+#: ../../image_editor/enhancement_tools.rst:832
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Repair/Denoise Filter based on "
+"convolutional neural networks"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Repara/Reduïx "
+"el soroll» basat en xarxes neuronals convolucionals"
+
+#: ../../image_editor/enhancement_tools.rst:834
+msgid "**Sequences**: this filters collection generates animation from photos."
+msgstr ""
+"**Seqüències**: esta col·lecció de filtres genera animacions a partir de "
+"fotografies."
+
+#: ../../image_editor/enhancement_tools.rst:840
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Sequences/3D_Image-Object Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Seqüències/"
+"Objecte d'imatge en 3D»"
+
+#: ../../image_editor/enhancement_tools.rst:842
+msgid ""
+"**Silhouettes**: this filter collection superimposes forms such as animal "
+"finger-print, icons, nature shapes, etc."
+msgstr ""
+"**Siluetes**: esta col·lecció de filtres superposa formes com petjades "
+"d'animals, icones, formes de la natura, etc."
+
+#: ../../image_editor/enhancement_tools.rst:848
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Silhouettes/Nature/Barnsley-Fern "
+"Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Siluetes/Natura/"
+"Barnsley-Fern»"
+
+#: ../../image_editor/enhancement_tools.rst:850
+msgid "**Stereoscopic 3D**: this filter collection renders photos in relief."
+msgstr ""
+"**Estereoscòpica en 3D**: esta col·lecció de filtres reproduïx les "
+"fotografies amb relleu."
+
+#: ../../image_editor/enhancement_tools.rst:856
+msgid ""
+"The Image Editor G'MIC-Qt Tool Running the Stereoscopic-3D/Stereo-Image "
+"Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Estereoscòpica "
+"en 3D/Imatge estèreo»"
+
+#: ../../image_editor/enhancement_tools.rst:858
+msgid ""
+"**Testing**: this filter collection groups all tools under development. Take "
+"care: these filters can be unstable and give weird effects."
+msgstr ""
+"**Proves**: esta col·lecció de filtres agrupa totes les eines en "
+"desenvolupament. Aneu amb compte: estos filtres poden ser inestables i "
+"produir efectes estranys."
+
+#: ../../image_editor/enhancement_tools.rst:860
+msgid ""
+"**Various**: this filters collection groups tools which cannot be "
+"categorized in others collections. A G'MIC code editor can be found to "
+"create and test new filters."
+msgstr ""
+"**Varis**: esta col·lecció de filtres agrupa eines que no es poden "
+"classificar en les altres col·leccions. Es troba un editor de codi de G'MIC "
+"per a crear i provar els filtres nous."
+
+#: ../../image_editor/enhancement_tools.rst:866
+msgid "The Image Editor G'MIC-Qt Tool Running the Various/Custom-Code Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges executant el filtre «Varis/Codi "
+"personalitzat»"
+
+#: ../../image_editor/enhancement_tools.rst:869
+msgid "Dialog Layout"
+msgstr "Disposició del diàleg"
+
+#: ../../image_editor/enhancement_tools.rst:871
+msgid ""
+"The default layout of G'MIC-Qt is quite simple (this can be changed in the "
+"G'MIC-Qt **Settings** dialog). See below the description of each pane:"
+msgstr ""
+"La disposició predeterminada de G'MIC-Qt és força simple (es pot canviar al "
+"diàleg **Configuració** de G'MIC-Qt). Vegeu a continuació la descripció de "
+"cada subfinestra:"
+
+#: ../../image_editor/enhancement_tools.rst:873
+msgid ""
+"On the left, there is the preview. With some filters, the whole image is "
+"displayed, and with other filters it will be shown at a 100% crop detail, "
+"depending on the kind of effect to be activated."
+msgstr ""
+"A l'esquerra, hi ha la vista prèvia. Amb alguns filtres, es mostra tota la "
+"imatge, i amb altres filtres es mostra un detall d'escapçat del 100 %, "
+"depenent del tipus d'efecte que volem activar."
+
+#: ../../image_editor/enhancement_tools.rst:875
+msgid ""
+"In the middle, there is the useful search bar at the top, with a list of "
+"groups of effects below. Each group can be opened with a double click or by "
+"clicking the small arrow to the left of the name."
+msgstr ""
+"En el mig, hi ha l'útil barra de busca en la part superior, amb una llista "
+"dels grups d'efectes davall. Cada grup es pot obrir fent doble clic o "
+"clicant damunt de la fletxa xicoteta a l'esquerra del nom."
+
+#: ../../image_editor/enhancement_tools.rst:877
+msgid ""
+"On the right would appear the settings of the selected filter, if we had "
+"selected one below. To confirm changes, there are the **Apply** and the "
+"**Ok** buttons. The **Cancel** button stops all current processing and "
+"returns to the Image Editor."
+msgstr ""
+"A la dreta apareix la configuració del filtre seleccionat, si n'hem "
+"seleccionat un davall. Per a confirmar els canvis, hi ha els botons "
+"**Aplica** i **D'acord**. El botó **Cancel·la** pararà tot el processament "
+"actual i es tornarà a l'editor d'imatges."
+
+#: ../../image_editor/enhancement_tools.rst:879
+msgid ""
+"You can search a filter using their groups, but the fastest way to find them "
+"is to use the **Search** bar at the top of the list. If the filter "
+"categories look a bit daunting, it's possible to add the most used filters "
+"to a favorites list and to apply a color tag using the filters tree-view "
+"context menu. On the bottom, the **Add Fave** button allows appending an "
+"entry in the first section named **Faves** on the list."
+msgstr ""
+"Podeu buscar un filtre utilitzant els seus grups, però la manera més ràpida "
+"de trobar-los és utilitzar la barra de **Busca** a la part superior de la "
+"llista. Si les categories de filtre pareixen un pocdescoratjadores, és "
+"possible afegir els filtres més utilitzats a una llista de preferits i "
+"aplicar una etiqueta de color utilitzant el menú contextual de la vista en "
+"arbre dels filtres. En la part inferior, el botó **Afig un preferit** permet "
+"afegir una entrada a la primera secció anomenada **Preferits** de la llista."
+
+#: ../../image_editor/enhancement_tools.rst:885
+msgid ""
+"The Image Editor G'MIC-Qt Tool Filters Tree-View and the Favorites Context "
+"Menu"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges amb la vista en arbre dels «Filtres» "
+"i el menú contextual de «Preferits»"
+
+#: ../../image_editor/enhancement_tools.rst:887
+msgid "Some keywords to know in your filter searches:"
+msgstr "Algunes paraules clau que cal conéixer en les busques de filtres:"
+
+#: ../../image_editor/enhancement_tools.rst:889
+msgid "Frame: to add a border on your image."
+msgstr "Marc: per a afegir una vora a la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:890
+msgid "Blend: to merge images together."
+msgstr "Barreja: per a combinar les imatges."
+
+#: ../../image_editor/enhancement_tools.rst:891
+msgid "Sharp: to enhance details on your image."
+msgstr "Agudesa: per a millorar els detalls de la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:892
+msgid "Upscale: to enlarge your image."
+msgstr "Amplia: per a ampliar la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:893
+msgid "Smooth: to cleanup your image."
+msgstr "Suavitzat: per a netejar la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:896
+msgid "Common Filter Behaviors"
+msgstr "Comportament habitual dels filtres"
+
+#: ../../image_editor/enhancement_tools.rst:898
+msgid "The following behaviors are supported by most of the G'MIC-Qt filters:"
+msgstr ""
+"La majoria dels filtres de G'MIC-Qt admeten els comportaments següents:"
+
+#: ../../image_editor/enhancement_tools.rst:900
+msgid ""
+"When you render the filter on whole data from the Image Editor by pressing "
+"the **Apply** or **Ok** buttons, the processing time can be quite long, "
+"especially with many megapixel images. A **Progress Bar** on the bottom of "
+"the G'MIC-Qt dialog will indicate the computation progress."
+msgstr ""
+"Quan representeu el filtre sobre dades completes des de l'editor d'imatges "
+"prement els botons **Aplica** o **D'acord**, el temps de processament podria "
+"ser força llarg, especialment amb imatges de molts megapíxels. Una **barra "
+"de progrés** a la part inferior del diàleg de G'MIC-Qt indicarà el progrés "
+"del càlcul."
+
+#: ../../image_editor/enhancement_tools.rst:906
+msgid "The Image Editor G'MIC-Qt Tool Progress Bar"
+msgstr "L'eina «G'MIC-Qt» en l'editor d'imatges amb la **barra de progrés**"
+
+#: ../../image_editor/enhancement_tools.rst:908
+msgid ""
+"If you previously select an area on the editor canvas before to launch G'MIC-"
+"Qt, filters will be applied on this region instead of the whole image."
+msgstr ""
+"Si trieu prèviament una àrea en el llenç de l'editor abans d'iniciar G'MIC-"
+"Qt, els filtres s'aplicaran en esta regió en lloc de, a tota la imatge."
+
+#: ../../image_editor/enhancement_tools.rst:910
+msgid ""
+"If a filter has many parameter settings, some may not be visible; use the "
+"scroll bar to access more settings. Also, it's possible to enlarge the G'MIC-"
+"Qt dialog if necessary, or switch to **Fullscreen** with the button on the "
+"bottom."
+msgstr ""
+"Si un filtre té moltes configuracions de paràmetres, és possible que algunes "
+"no siguen visibles. Utilitzeu la barra de desplaçament per a accedir a més. "
+"També és possible engrandir el diàleg de G'MIC-Qt, o canviar a **Pantalla "
+"completa** amb el botó a la part inferior."
+
+#: ../../image_editor/enhancement_tools.rst:912
+msgid ""
+"Depending on the filter, some parameters can require many iterations on the "
+"image which increases processing time. Adjust the settings carefully, as the "
+"times can increase exponentially before seeing any result."
+msgstr ""
+"Segons el filtre, alguns paràmetres poden requerir moltes iteracions damunt "
+"de la imatge. Ajusteu la configuració amb cura, ja que el temps pot "
+"augmentar exponencialment abans de veure algun resultat."
+
+#: ../../image_editor/enhancement_tools.rst:914
+msgid ""
+"The filter preview can be adjusted to compare the results before and after "
+"the effect. **Preview Type** settings are available in the parameters pane."
+msgstr ""
+"La vista prèvia del filtre es pot ajustar per a comparar el resultat amb "
+"abans i després de l'efecte. Les opcions de configuració del **Tipus de "
+"vista prèvia** estan disponibles en la subfinestra de paràmetres."
+
+#: ../../image_editor/enhancement_tools.rst:920
+msgid ""
+"The Image Editor G'MIC-Qt Tool Preview Type Settings From the Colors/Color-"
+"Blindness Filter"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges amb la configuració del «Tipus de "
+"vista prèvia» des del filtre «Colors/Daltonisme»"
+
+#: ../../image_editor/enhancement_tools.rst:923
+msgid "Tool Configuration"
+msgstr "Configuració de l'eina"
+
+#: ../../image_editor/enhancement_tools.rst:925
+msgid ""
+"The **Settings** button on the bottom left will show the G'MIC-Qt "
+"configuration dialog with three tabs:"
+msgstr ""
+"El botó **Configura** a la part inferior esquerra mostrarà el diàleg de "
+"configuració de G'MIC-Qt amb tres pestanyes:"
+
+#: ../../image_editor/enhancement_tools.rst:927
+msgid ""
+"The **Interface** tab is used to customize the G'MIC-Qt interface, including "
+"the layout of the tool panes, the language to enable, the preview behavior, "
+"and the native dialog to use."
+msgstr ""
+"La pestanya **Interfície** s'utilitza per a personalitzar la interfície de "
+"G'MIC-Qt, inclosa la disposició de les subfinestres d'eines, l'idioma que "
+"s'activarà, el comportament de la vista prèvia i el diàleg nadiu que "
+"s'utilitzarà."
+
+#: ../../image_editor/enhancement_tools.rst:933
+msgid "The Image Editor G'MIC-Qt Tool Settings/Interface Dialog Tab"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges amb la pestanya «Interfície» del "
+"diàleg «Configuració»"
+
+#: ../../image_editor/enhancement_tools.rst:935
+msgid ""
+"The **Filter sources** tab set up where to obtain filter updates and where "
+"to store them on your computer."
+msgstr ""
+"La pestanya **Fonts dels filtres** configura on obtindre les actualitzacions "
+"dels filtres i on emmagatzemar-les en l'ordinador."
+
+#: ../../image_editor/enhancement_tools.rst:941
+msgid "The Image Editor G'MIC-Qt Tool Settings/Filter-Sources Dialog Tab"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges amb la pestanya «Filtre-Fonts» del "
+"diàleg «Configuració»"
+
+#: ../../image_editor/enhancement_tools.rst:943
+msgid ""
+"The cleverly-named **Other** tab adjusts other parameters, such as when to "
+"check for online updates, and the debug verbosity on the console which is "
+"useful for filter developers."
+msgstr ""
+"La pestanya anomenada intel·ligentment **Altres** ajusta els altres "
+"paràmetres, com quan s'ha de comprovar si hi ha actualitzacions en línia i "
+"la loquacitat de la depuració en la consola, el qual és útil per als "
+"desenvolupadors dels filtres."
+
+#: ../../image_editor/enhancement_tools.rst:949
+msgid "The Image Editor G'MIC-Qt Tool Settings/Other Dialog Tab"
+msgstr ""
+"L'eina «G'MIC-Qt» en l'editor d'imatges amb la pestanya «Altres» del diàleg "
+"«Configuració»"
+
+# skip-rule: t-acc_obe
+#: ../../image_editor/enhancement_tools.rst:951
+msgid ""
+"We suggest you explore all the available effects in G'MIC-Qt, as you can "
+"find interesting artistic solutions for your photo. See `this online review "
+"<https://jpfleury.github.io/gfo-demos/demos/fruits-400/index.html>`_ of all "
+"G'MIC-Qt filters for details."
+msgstr ""
+"Se suggerix explorar tots els efectes disponibles a G'MIC-Qt, ja que "
+"trobareu solucions artístiques interessants per a la vostra fotografia. Per "
+"a obtindre més informació, vegeu `esta revisió en línia <https://"
+"jpfleury.github.io/gfo-demos/demos/fruits-400/index.html>`_ de tots els "
+"filtres de G'MIC-Qt."
+
+#: ../../image_editor/enhancement_tools.rst:956
+msgid "Layers Mode Tool"
+msgstr "Eina amb el mode «Capes»"
+
+#: ../../image_editor/enhancement_tools.rst:958
+msgid ""
+"The G'MIC-Qt tool is available to run over a stack of images to assemble "
+"items together for example. This tool version is available from "
+"the :menuselection:`Tools --> G'MIC-Qt (layers)` menu entry or use the icons "
+"accessible from the Tools tab in the Right sidebar."
+msgstr ""
+"L'eina «G'MIC-Qt» està disponible per a executar una pila d'imatges muntant "
+"els elements, per exemple. Esta versió de l'eina està disponible en "
+"l'element de menú :menuselection:`Eines --> G'MIC-Qt (capes)` o utilitzeu "
+"les icones accessibles des de la pestanya «Eines» en la barra lateral dreta."
+
+#: ../../image_editor/enhancement_tools.rst:962
+msgid ""
+"This tool do not process items one by one in batch. Please use the Batch "
+"Queue Manager :ref:`G'MIC Processor <bqm_gmictools>` instead."
+msgstr ""
+"Esta eina no processarà els elements un per un per lots. Utilitzeu en el seu "
+"lloc el :ref:`Processador de G'MIC <bqm_gmictools>` des del «Gestor de la "
+"cua per lots»."
+
+#: ../../image_editor/enhancement_tools.rst:964
+msgid ""
+"Open files to process together in Image Editor and start the **G'MIC-Qt "
+"(layers)** tool."
+msgstr ""
+"Obriu els fitxers per a processar-los junts en l'editor d'imatges i inicieu "
+"l'eina **G'MIC-Qt (capes)**."
+
+#: ../../image_editor/enhancement_tools.rst:970
+msgid "The Image Editor G'MIC-Qt (layers) Tool Menu Entry"
+msgstr "L'entrada de menú de l'eina «G'MIC-Qt (capes)» en l'editor d'imatges"
+
+#: ../../image_editor/enhancement_tools.rst:972
+msgid ""
+"A wizard dialog appears where the first page introduce the G'MIC framework "
+"usage."
+msgstr ""
+"Apareixerà un diàleg de l'assistent on la primera pàgina presenta l'ús del "
+"marc de treball de G'MIC."
+
+#: ../../image_editor/enhancement_tools.rst:978
+msgid "The Image Editor G'MIC-Qt (layers) Tool Introduction Page"
+msgstr ""
+"L'eina «G'MIC-Qt (capes)» en l'editor d'imatges amb la pàgina «Introducció»"
+
+#: ../../image_editor/enhancement_tools.rst:980
+msgid ""
+"The second page allows you to customize the images corresponding to the "
+"**Input** layers. The first layer handled by the G'MIC filter is on the top "
+"of the list, the last one on the bottom."
+msgstr ""
+"La segona pàgina permet personalitzar les imatges corresponents a les capes "
+"**Entrada**. La primera capa manejada pel filtre de G'MIC es troba en la "
+"part superior de la llista, l'última a la part inferior."
+
+#: ../../image_editor/enhancement_tools.rst:986
+msgid "The Image Editor G'MIC-Qt (layers) Tool Input Settings Page"
+msgstr ""
+"L'eina «G'MIC-Qt (capes)» en l'editor d'imatges amb la pàgina de "
+"configuració «Entrada»"
+
+#: ../../image_editor/enhancement_tools.rst:988
+msgid ""
+"The next page allows you to customize the place where the **Output** files "
+"generated by the G'MIC filter will be stored, the **File Name Template**, "
+"and the file **Image Format**. Depending on the filter selected, more than "
+"one file can be generated. In this case, an automatic index is appended to "
+"the template file name. The **JPEG** format always produces lossy compressed "
+"images in 8 bits color depth. On the other hand, choosing **PNG** or "
+"**TIFF** will support lossless compression in 16 bits color depth but files "
+"will be larger. These last options must be preferred if you work with RAW "
+"files."
+msgstr ""
+"La pàgina següent permet personalitzar el lloc on s'emmagatzemaran els "
+"fitxers de **Eixida** generats pel filtre de G'MIC, la plantilla del nom de "
+"fitxer i el **Format d'imatge** del fitxer. Depenent del filtre seleccionat, "
+"podreu generar més d'un fitxer. En este cas, s'afegirà un índex automàtic a "
+"la plantilla del nom de fitxer. El format JPEG sempre produirà imatges "
+"comprimides amb pèrdua en una profunditat de color de 8 bits. D'altra banda, "
+"triar PNG o TIFF admetrà la compressió sense pèrdua amb una profunditat de "
+"color de 16 bits, però els fitxers seran més grans. Si treballeu amb fitxers "
+"RAW, heu de preferir estes últimes opcions."
+
+#: ../../image_editor/enhancement_tools.rst:992
+msgid ""
+"If files with the same names already exist on the destination directory, "
+"they will be overridden."
+msgstr ""
+"Si ja hi ha fitxers amb els mateixos noms en la carpeta de destinació, se "
+"sobreescriuran."
+
+#: ../../image_editor/enhancement_tools.rst:998
+msgid "The Image Editor G'MIC-Qt (layers) Tool Output Settings Page"
+msgstr ""
+"L'eina «G'MIC-Qt (capes)» en l'editor d'imatges amb la pàgina de "
+"configuració «Eixida»"
+
+#: ../../image_editor/enhancement_tools.rst:1000
+msgid ""
+"The next page shows the G'MIC-Qt tool to select a filter working with "
+"layers. Not all G'MIC-Qt filters support this mode. In the example below, "
+"the **Montage** filter is used to compose a mosaic of selected images."
+msgstr ""
+"La pàgina següent mostra l'eina «G'MIC-Qt» per a seleccionar un filtre que "
+"treballa amb capes. No tots els filtres de G'MIC-Qt admeten este mode. En "
+"l'exemple següent, el filtre **Muntatge** s'utilitza per a compondre un "
+"mosaic amb les imatges seleccionades."
+
+#: ../../image_editor/enhancement_tools.rst:1006
+msgid ""
+"The Image Editor G'MIC-Qt Montage Tool Generating a Mosaic of Selected Images"
+msgstr ""
+"L'eina «Muntatge» de G'MIC-Qt en l'editor d'imatges generant un mosaic amb "
+"les imatges seleccionades"
+
+#: ../../image_editor/enhancement_tools.rst:1008
+msgid ""
+"Press **Next** button and the final post processing page will show the list "
+"of all tasks to complete the generated images stored in the target directory."
+msgstr ""
+"Premeu el botó **Següent** i la pàgina final del postprocessament es "
+"mostrarà la llista de totes les tasques per a completar les imatges "
+"generades emmagatzemades en la carpeta de destinació."
+
+#: ../../image_editor/enhancement_tools.rst:1014
+msgid "The Image Editor G'MIC-Qt Layers Post Processing Dialog"
+msgstr ""
+"L'eina «G'MIC-Qt (capes)» en l'editor d'imatges amb el diàleg «Postprocessat»"
+
+#: ../../image_editor/enhancement_tools.rst:1016
+msgid ""
+"The target images can be visualized in image editor after closing the wizard "
+"dialog. Below you can see the **Montage** G'MIC filter result."
+msgstr ""
+"Les imatges de destinació es poden visualitzar en l'editor d'imatges després "
+"de tancar el diàleg de l'assistent. A continuació podeu veure el resultat "
+"del filtre **Muntatge** de G'MIC."
+
+#: ../../image_editor/enhancement_tools.rst:1022
+msgid "The Image Editor G'MIC-Qt Layers Post Processing Result"
+msgstr ""
+"L'eina «G'MIC-Qt (capes)» en l'editor d'imatges amb el resultat del "
+"postprocessat"
+
+#: ../../image_editor/enhancement_tools.rst:1026
+msgid ""
+"The G'MIC filter used in layer mode will load all necessary images in memory "
+"to be processed. Working on a large amount of files at the same time will "
+"consume a lot of RAM on your computer and can fail to achieve if your "
+"hardware have not enough free memory available."
+msgstr ""
+"El filtre de G'MIC utilitzat en el mode «Capes» carregarà totes les imatges "
+"necessàries a la memòria per a ser processades. Treballar en una gran "
+"quantitat de fitxers a la vegada consumirà molta RAM de l'ordinador i pot no "
+"aconseguir-ho si el maquinari no té prou memòria lliure disponible."
+
+#: ../../image_editor/enhancement_tools.rst:1030
+msgid ""
+"The **G'MIC-Qt (layers)** tool is also available by the same menu entry in "
+"**Album Icon-View** and **Light-Table**. For the first one, the stack can be "
+"prepared by selecting items from the icon-view. For the second one, the "
+"stack will correspond to the items placed in the Light-Table."
+msgstr ""
+"L'eina **G'MIC-Qt (capes)** també està disponible en la mateixa entrada del "
+"menú en la vista d'icones en **Àlbums** i en la **Taula de llum**. Per al "
+"primer, la pila es pot preparar seleccionant els elements des de la vista "
+"d'icones. Per al segon, la pila correspondrà als elements col·locats en la "
+"«Taula de Llum»."
+
+#: ../../image_editor/enhancement_tools.rst:1036
+msgid "The G'MIC-Qt Layers Tool Available from Album Icon-View"
+msgstr ""
+"L'eina «G'MIC-Qt (capes)» en l'editor d'imatges amb els elements disponibles "
+"en la vista d'icones d'«Àlbums»"
+
+#: ../../image_editor/enhancement_tools.rst:1042
+msgid "Background Blur"
+msgstr "Difuminat del fons"
+
+#: ../../image_editor/enhancement_tools.rst:1047
+msgid ""
+"The Background Blur tool allows you to create a `depth-of-field effect "
+"<https://en.wikipedia.org/wiki/Depth_of_field>`_ by blurring the background "
+"of an image while keeping the subject sharp. This effect is particularly "
+"useful for portrait photography, product photography, or any situation where "
+"you want to emphasize the subject by reducing distractions in the background."
+msgstr ""
+"L'eina «Difuminat del fons» permet crear un `efecte de profunditat de camp "
+"<https://en.wikipedia.org/wiki/Depth_of_field>`_ difuminant el fons d'una "
+"imatge mentre es manté el motiu més definit. Este efecte és particularment "
+"útil per a la fotografia de retrats, de productes o qualsevol situació on es "
+"vullga emfatitzar el motiu reduint les distraccions en el fons."
+
+#: ../../image_editor/enhancement_tools.rst:1049
+msgid ""
+"The tool uses a combination of `GrabCut Segmentation <https://"
+"en.wikipedia.org/wiki/GrabCut>`_ and `Gaussian Blur <https://"
+"en.wikipedia.org/wiki/Gaussian_blur>`_ to create a professional-looking "
+"depth-of-field effect. You can control the intensity of the blur and the "
+"transition between the sharp subject and the blurred background."
+msgstr ""
+"L'eina utilitza una combinació de `segmentació GrabCut <https://"
+"en.wikipedia.org/wiki/GrabCut>`_ i `difuminat gaussià <https://"
+"en.wikipedia.org/wiki/Gaussian_blur>`_ per a crear un efecte de profunditat "
+"de camp d'aspecte professional. Podeu controlar la intensitat del difuminat "
+"i la transició entre el motiu més definit i el fons borrós."
+
+#: ../../image_editor/enhancement_tools.rst:1054
+msgid "Interactive subject selection using a rectangular marquee."
+msgstr "Selecció interactiva de motius utilitzant una estructura rectangular."
+
+#: ../../image_editor/enhancement_tools.rst:1055
+msgid ""
+"Adjustable blur radius for controlling the intensity of the background blur."
+msgstr ""
+"Ràdio de difuminat ajustable per a controlar la intensitat del difuminat del "
+"fons."
+
+#: ../../image_editor/enhancement_tools.rst:1056
+msgid "Progressive blur transition for natural-looking results."
+msgstr ""
+"Transició progressiva del difuminat per a donar un resultat d'aspecte "
+"natural."
+
+#: ../../image_editor/enhancement_tools.rst:1057
+msgid ""
+"Adjustable number of segmentation iterations for better subject isolation "
+"accuracy."
+msgstr ""
+"Nombre ajustable d'iteracions de segmentació per a una precisió millor en "
+"l'aïllament del motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1058
+msgid "Real-time preview of the segmentation mask."
+msgstr "Vista prèvia en temps real de la màscara de segmentació."
+
+#: ../../image_editor/enhancement_tools.rst:1059
+msgid "Support for both 8-bit and 16-bit images."
+msgstr "Permet per a les imatges de 8 i 16 bits."
+
+#: ../../image_editor/enhancement_tools.rst:1060
+msgid "Non-destructive editing."
+msgstr "Edició no destructiva."
+
+#: ../../image_editor/enhancement_tools.rst:1063
+msgid "Accessing the Tool"
+msgstr "Accedir a l'eina"
+
+#: ../../image_editor/enhancement_tools.rst:1065
+msgid "Open an image in the digiKam editor."
+msgstr "Obriu una imatge en l'editor de digiKam."
+
+#: ../../image_editor/enhancement_tools.rst:1067
+msgid "From the canvas, select a rectangle area around the subject."
+msgstr "Des del llenç, seleccioneu una àrea rectangular al voltant del motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1069
+msgid "Select :menuselection:`Enhance --> Background Blur`."
+msgstr "Trieu :menuselection:`Millora --> Difuminat del fons`."
+
+#: ../../image_editor/enhancement_tools.rst:1071
+msgid "The tool interface will appear in the right sidebar."
+msgstr "La interfície de l'eina apareixerà en la barra lateral dreta."
+
+#: ../../image_editor/enhancement_tools.rst:1074
+msgid "Tool Interface"
+msgstr "Interfície de l'eina"
+
+#: ../../image_editor/enhancement_tools.rst:1080
+msgid "Background Blur Interface"
+msgstr "Interfície de «Difuminat del fons»"
+
+#: ../../image_editor/enhancement_tools.rst:1082
+msgid "The Tool interface consists of:"
+msgstr "La interfície de l'eina consistix en:"
+
+#: ../../image_editor/enhancement_tools.rst:1084
+msgid ""
+"**Selection Controls**: before launching the tool, use your mouse over the "
+"editor canvas to draw a rectangle around the subject you want to keep sharp. "
+"The selected area will be protected from blurring."
+msgstr ""
+"**Controls de selecció**: abans d'iniciar l'eina, utilitzeu el ratolí sobre "
+"el llenç de l'editor per a dibuixar un rectangle al voltant del motiu que "
+"voleu mantindre més definit. L'àrea seleccionada estarà protegida perquè no "
+"es veja difuminada."
+
+#: ../../image_editor/enhancement_tools.rst:1086
+msgid ""
+"**Blur Controls**: **Smoothness** controls the intensity of the background "
+"blur (1-100). **Progressive Transition** controls how gradually the blur "
+"transitions from subject to background (0-100). **Subject Isolation** "
+"controls the accuracy of the subject segmentation (1-20)."
+msgstr ""
+"Controls de **Difuminat**: el **Suavitzat:** controla la intensitat del "
+"difuminat del fons (1 fins a 100). La **Transició progressiva:** controla "
+"com passa de forma gradual el difuminat al fons (0 fins a 100). "
+"L'**Aïllament del motiu:** controla la precisió de la segmentació del motiu "
+"(1 fins a 20)."
+
+#: ../../image_editor/enhancement_tools.rst:1088
+msgid ""
+"**Subject Mask**: shows a real-time preview of the segmentation mask using a "
+"green overlay. It helps you verify that the subject is properly selected. "
+"This preview is zoomable using the mouse wheel or the buttons on the toolbar "
+"from the top-left corner, and allow to re-adjust the zone as desired."
+msgstr ""
+"**Màscara del motiu**: mostra una vista prèvia en temps real de la màscara "
+"de segmentació mitjançant una superposició verda. Ajuda a comprovar que el "
+"motiu està seleccionat correctament. Esta vista prèvia és ampliable "
+"mitjançant la roda del ratolí o els botons en la barra d'eines del cantó "
+"superior esquerre, i permet tornar a ajustar la zona com es desitge."
+
+#: ../../image_editor/enhancement_tools.rst:1091
+msgid "Using the Tool"
+msgstr "Utilitzar l'eina"
+
+#: ../../image_editor/enhancement_tools.rst:1093
+msgid ""
+"**Select the Subject**: click and drag to draw a rectangle around your "
+"subject. The tool will automatically create a segmentation mask."
+msgstr ""
+"**Trieu el tema**: cliqueu i arrossegueu per a dibuixar un rectangle al "
+"voltant del tema. L'eina crearà automàticament una màscara de segmentació."
+
+#: ../../image_editor/enhancement_tools.rst:1095
+msgid ""
+"**Adjust the Blur**: use the **Smoothness** slider to control the blur "
+"intensity. Higher values create a stronger blur effect. Typical values range "
+"from 5 to 20 for most images."
+msgstr ""
+"**Ajusteu el difuminat**: utilitzeu el control lliscant **Suavitzat:** per a "
+"controlar la intensitat del difuminat. Els valors més alts crearan un efecte "
+"de difuminat més fort. Els valors típics varien des de 5 fins a 20 per a la "
+"majoria de les imatges."
+
+#: ../../image_editor/enhancement_tools.rst:1097
+msgid ""
+"**Adjust the Transition**: use the **Progressive Transition** slider to "
+"control how gradually the blur fades in. Lower values create a sharper "
+"transition between subject and background. Higher values create a more "
+"gradual transition."
+msgstr ""
+"**Ajusteu la transició**: utilitzeu el control lliscant **Transició "
+"progressiva:** per a controlar com s'esvaïx gradualment el difuminat. Els "
+"valors més baixos crearan una transició més aguda entre el motiu i el fons. "
+"Els valors més alts crearan una transició més gradual."
+
+#: ../../image_editor/enhancement_tools.rst:1099
+msgid ""
+"**Refine the Subject Isolation**: use the **Subject Isolation** slider to "
+"improve the accuracy of the subject detection and isolation. Higher values "
+"(10-20) work better for complex subjects like hair or fur. Lower values "
+"(1-5) are sufficient for simple subjects with clear edges."
+msgstr ""
+"**Refineu l'aïllament del motiu**: utilitzeu el control lliscant **Aïllament "
+"del motiu:** per a millorar la precisió de la detecció i l'aïllament del "
+"motiu. Els valors més alts (10 fins a 20) funcionen millor per a motius "
+"complexos com el cabell o la pell. Els valors més baixos (1 fins a 5) són "
+"suficients per a motius senzills amb vores netes."
+
+#: ../../image_editor/enhancement_tools.rst:1101
+msgid ""
+"**Adjust the Subject Area**: use the mouse over the **Subject Mask** preview "
+"widget to zoom / pan the canvas and adjust the desired zone surrounding the "
+"subject."
+msgstr ""
+"**Ajusteu l'àrea del motiu**: utilitzeu el ratolí sobre el giny de vista "
+"prèvia **Màscara del motiu:** per fer zoom o desplaçar-se pel llenç i "
+"ajustar la zona desitjada que envolta el motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1103
+msgid ""
+"**Preview the Result**: the green overlay shows which areas will remain "
+"sharp. Adjust your selection or parameters as needed."
+msgstr ""
+"**Obteniu una vista prèvia del resultat**: la superposició verda mostra "
+"quines àrees romandran més definides. Ajusteu la vostra selecció o els "
+"paràmetres segons calga."
+
+#: ../../image_editor/enhancement_tools.rst:1105
+msgid ""
+"**Apply the Effect**: click **OK** to apply the effect to your image. Click "
+"**Cancel** to discard your changes."
+msgstr ""
+"**Apliqueu l'efecte**: cliqueu damunt **D'acord** per a aplicar l'efecte a "
+"la imatge. Cliqueu damunt **Cancel·la** per a descartar els canvis."
+
+#: ../../image_editor/enhancement_tools.rst:1111
+msgid "The Mask View Allow to Edit the Rectangle Surrounding the Subject."
+msgstr ""
+"La vista de la màscara permet editar el rectangle que envolta el motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1120
+msgid "Parameter"
+msgstr "Paràmetre"
+
+#: ../../image_editor/enhancement_tools.rst:1121
+msgid "Description"
+msgstr "Descripció"
+
+#: ../../image_editor/enhancement_tools.rst:1122
+msgid "Smoothness"
+msgstr "Suavitzat"
+
+#: ../../image_editor/enhancement_tools.rst:1123
+msgid ""
+"Controls the strength of the background blur. Higher values create more "
+"pronounced blur effects."
+msgstr ""
+"Controla la intensitat del difuminat del fons. Els valors més alts crearan "
+"efectes de difuminat més pronunciats."
+
+#: ../../image_editor/enhancement_tools.rst:1124
+msgid "Progressive Transition"
+msgstr "Transició progressiva"
+
+#: ../../image_editor/enhancement_tools.rst:1125
+msgid ""
+"Controls how gradually the blur transitions from the subject to the "
+"background. Higher values create a more natural, gradual transition."
+msgstr ""
+"Controla la progressió de com passa la transició del difuminat del motiu al "
+"fons. Els valors més alts crearan una transició més natural i gradual."
+
+#: ../../image_editor/enhancement_tools.rst:1126
+msgid "Subject Isolation"
+msgstr "Aïllament del motiu"
+
+#: ../../image_editor/enhancement_tools.rst:1127
+msgid ""
+"Controls the accuracy of the subject segmentation algorithm. Higher values "
+"provide better results for complex subjects but require more processing time."
+msgstr ""
+"Controla la precisió de l'algorisme de segmentació dels motius. Els valors "
+"més alts proporcionen millors resultats per a temes complexos, però "
+"requerixen més temps de processament."
+
+#: ../../image_editor/enhancement_tools.rst:1132
+msgid ""
+"**Subject Selection**: include a small margin around your subject in the "
+"selection. For complex subjects (like hair), use higher Iterations values "
+"(15-20). For simple subjects with clear edges, lower Iterations values "
+"(5-10) are sufficient."
+msgstr ""
+"**Trieu el motiu**: s'ha d'incloure un marge xicotet al voltant del motiu en "
+"la selecció. Per a motius complexos (com el cabell), utilitzeu valors "
+"d'iteracions més alts (15 fins a 20). Per a motius senzills amb vores netes, "
+"n'hi ha prou amb valors d'iteracions més baixos (5 fins a 10)."
+
+#: ../../image_editor/enhancement_tools.rst:1134
+msgid ""
+"**Blur Settings**: start with a moderate **Smoothness** (around 10) and "
+"adjust as needed. Use higher **Progressive Transition** values (50-80) for "
+"more natural-looking results. For portraits, try to keep some sharpness in "
+"the edges of the subject."
+msgstr ""
+"**Configureu el difuminat**: comenceu amb un **Suavitzat:** moderat (al "
+"voltant de 10) i ajusteu-lo segons siga necessari. Utilitzeu valors de "
+"**Transició progressiva:** més alts (50 fins a 80) per a obtindre resultats "
+"d'aparença més naturals. Per als retrats, intenteu mantindre un pocde "
+"definició en les vores del motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1136
+msgid ""
+"**Image Types**: works best with images that have clear separation between "
+"subject and background. For busy backgrounds, use higher **Smoothness** "
+"values to create more separation. For portraits, position the selection to "
+"include all of the person's hair."
+msgstr ""
+"**Tipus d'imatges**: funciona millor amb imatges que tenen una separació "
+"clara entre el motiu i el fons. Per a fons ocupats, utilitzeu valors més "
+"alts de **Suavitzat:** per a crear més separació. Per als retrats, "
+"posicioneu la selecció per a incloure tot el cabell de la persona."
+
+#: ../../image_editor/enhancement_tools.rst:1138
+msgid ""
+"**Performance**: higher iteration values for the **Subject Isolation** "
+"require more processing time. For large images, you may need to be patient "
+"while the tool processes."
+msgstr ""
+"**Rendiment**: els valors d'iteració més alts per a l'**Aïllament del "
+"motiu:** requerixen més temps de processament. Per a les imatges grans, "
+"potser haureu de tindre paciència mentre l'eina les processa."
+
+#: ../../image_editor/enhancement_tools.rst:1141
+msgid "Technical Details"
+msgstr "Detalls tècnics"
+
+#: ../../image_editor/enhancement_tools.rst:1143
+msgid "The Background Blur tool uses the following processing pipeline:"
+msgstr ""
+"L'eina «Difuminat del fons» utilitza el procés de processament següent:"
+
+#: ../../image_editor/enhancement_tools.rst:1145
+msgid ""
+"**Subject Isolation**: uses OpenCV's GrabCut algorithm to separate the "
+"subject from the background. The number of iterations can be adjusted for "
+"better accuracy with complex subjects using the **Subject Isolation** "
+"parameter."
+msgstr ""
+"**Aïllament del motiu**: utilitza l'algorisme GrabCut d'OpenCV per a separar "
+"el motiu del fons. El nombre d'iteracions es pot ajustar per a més precisió "
+"amb els motius complexos utilitzant este paràmetre."
+
+#: ../../image_editor/enhancement_tools.rst:1147
+msgid ""
+"**Mask Refinement**: to smooth the segmentation mask, you can optionally "
+"dilates the mask to include more of the subject."
+msgstr ""
+"**Refinament de la màscara**: per a suavitzar la màscara de segmentació, de "
+"manera opcional podeu dilatar-la per a incloure més del motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1149
+msgid ""
+"**Background Blurring**: applies Gaussian blur to the background while "
+"preserving the subject. Uses a distance transform to create smooth "
+"transitions between blurred and sharp areas. The blur effect is controlled "
+"by the **Smoothness** parameter."
+msgstr ""
+"**Difuminat del fons**: aplica un difuminat gaussià al fons tot conservant "
+"el motiu. Utilitza una transformació de distància per a crear transicions "
+"suaus entre les àrees borroses i les més definides. L'efecte de difuminat "
+"està controlat pel paràmetre **Suavitzat:**."
+
+#: ../../image_editor/enhancement_tools.rst:1151
+msgid ""
+"**Progressive Blur**: creates a gradual transition from sharp to blurred "
+"areas. The transition effect is controlled by the **Progressive Transition** "
+"parameter."
+msgstr ""
+"**Difuminat progressiu**: crea una transició gradual des de les àrees més "
+"definides cap a les àrees borroses. L'efecte de transició està controlat pel "
+"paràmetre **Transició progressiva:**."
+
+#: ../../image_editor/enhancement_tools.rst:1154
+msgid "Limitations"
+msgstr "Limitacions"
+
+#: ../../image_editor/enhancement_tools.rst:1156
+msgid ""
+"The tool works best when there's a clear contrast between the subject and "
+"background."
+msgstr ""
+"L'eina funciona millor quan hi ha un contrast clar entre el motiu i el fons."
+
+#: ../../image_editor/enhancement_tools.rst:1158
+msgid ""
+"Complex backgrounds with similar colors to the subject may require manual "
+"adjustments."
+msgstr ""
+"Els fons complexos amb colors similars als del motiu poden requerir ajustos "
+"manuals."
+
+#: ../../image_editor/enhancement_tools.rst:1160
+msgid ""
+"Very fine details (like individual hair strands) may not be perfectly "
+"preserved."
+msgstr ""
+"És possible que els detalls molt fins (com els flocs de cabell individuals) "
+"no es conserven perfectament."
+
+#: ../../image_editor/enhancement_tools.rst:1162
+msgid "The preview shows an approximation of the final result."
+msgstr "La vista prèvia mostra una aproximació del resultat final."
+
+#: ../../image_editor/enhancement_tools.rst:1171
+msgid ""
+"Screencast of the Tool to Increase the Depth-of-Field from an HEIF photo "
+"taken with an iphone 15 pro."
+msgstr ""
+"Projecció de pantalla de l'eina per a augmentar la profunditat del camp a "
+"partir d'una fotografia HEIF feta amb un iPhone 15 pro."
+
+#: ../../image_editor/enhancement_tools.rst:1177
+msgid "Screencast of the Tool processing a 16 bits color depth DNG image."
+msgstr ""
+"Projecció de pantalla de l'eina processant una imatge DNG amb una "
+"profunditat de color de 16 bits."
+
+#: ../../image_editor/enhancement_tools.rst:1180
+msgid "Advanced Usage"
+msgstr "Ús avançat"
+
+#: ../../image_editor/enhancement_tools.rst:1182
+msgid "For more control over the effect:"
+msgstr "Per a tindre més control sobre l'efecte:"
+
+#: ../../image_editor/enhancement_tools.rst:1184
+msgid ""
+"**Multiple Applications**: you can apply the tool multiple times with "
+"different settings. Use lower **Smoothness** values for subtle effects, "
+"higher values for dramatic effects."
+msgstr ""
+"**Múltiples aplicacions**: podeu aplicar l'eina múltiples vegades amb "
+"configuracions diferents. Utilitzeu valors de **Suavitzat:** més baixos per "
+"als efectes subtils i valors més alts per als efectes dramàtics."
+
+#: ../../image_editor/enhancement_tools.rst:1186
+msgid ""
+"**Combining with Other Tools**: use with the :ref:`Local Contrast "
+"<enhance_localcontrast>` tool to enhance the subject after blurring the "
+"background. Combine with the :ref:`Vignetting Correction "
+"<enhance_vignetting>` tool to further emphasize the subject."
+msgstr ""
+"**Combinar amb altres eines**: utilitzeu-la amb l'eina :ref:`Contrast local "
+"<enhance_localcontrast>` per a millorar el motiu després de difuminar el "
+"fons. Combineu-ho amb l'eina :ref:`Correcció del vinyetatge "
+"<enhance_vignetting>` per a emfatitzar encara més el motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1189
+msgid "Troubleshooting"
+msgstr "Solució de problemes"
+
+#: ../../image_editor/enhancement_tools.rst:1191
+msgid ""
+"**Subject not properly detected**: try increasing the **Subject Isolation** "
+"value. Make sure your selection includes all of the subject. For complex "
+"subjects, you may need to manually adjust the selection."
+msgstr ""
+"**El motiu no s'ha detectat correctament**: intenteu augmentar el valor "
+"d'**Aïllament del motiu:**. Assegureu-vos que la vostra selecció incloga tot "
+"el motiu. Per als temes complexos, és possible que necessiteu ajustar "
+"manualment la selecció."
+
+#: ../../image_editor/enhancement_tools.rst:1193
+msgid ""
+"**Blur effect too strong/weak**: adjust the **Smoothness** parameter. For "
+"subtle effects, use lower values (3-8)."
+msgstr ""
+"**Efecte de difuminat massa fort o dèbil**: ajusteu el paràmetre "
+"**Suavitzat:**. Per als efectes subtils, utilitzeu valors més baixos (3 fins "
+"a 8)."
+
+#: ../../image_editor/enhancement_tools.rst:1195
+msgid ""
+"**Unnatural transition**: increase the **Progressive Transition** value for "
+"smoother effect. Try adjusting your selection to better isolate the subject."
+msgstr ""
+"**Transició antinatural**: augmenteu el valor de **Transició progressiva:** "
+"per a obtindre un efecte més suau. Intenteu ajustar la vostra selecció per a "
+"aïllar millor el motiu."
+
+#: ../../image_editor/enhancement_tools.rst:1197
+msgid ""
+"**Performance issues**: reduce the **Subject Isolation** value for faster "
+"processing. Note also that the tool consumes a lot of memory to work with "
+"large images."
+msgstr ""
+"**Problemes de rendiment**: reduïu el valor d'**Aïllament del motiu:** per a "
+"un processament més ràpid. També cal tindre en compte que l'eina consumix "
+"molta memòria quan es treballa amb imatges grans."
+
+#: ../../image_editor/enhancement_tools.rst:1202
+msgid ":ref:`Local Contrast <enhance_localcontrast>`"
+msgstr ":ref:`Contrast local <enhance_localcontrast>`"
+
+#: ../../image_editor/enhancement_tools.rst:1204
+msgid ":ref:`Vignetting Correction <enhance_vignetting>`"
+msgstr ":ref:`Correcció del vinyetatge <enhance_vignetting>`"
