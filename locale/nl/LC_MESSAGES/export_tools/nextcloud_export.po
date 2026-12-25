@@ -1,0 +1,86 @@
+# Copyright (C) Licensed under the terms of the <a href="https://spdx.org/licenses/GFDL-1.2-or-later.html">GNU Free Documentation License 1.2+</a> unless stated otherwise
+# This file is distributed under the same license as the Digikam Manual package.
+#
+# SPDX-FileCopyrightText: 2026 Freek de Kruijf <freekdekruijf@kde.nl>
+msgid ""
+msgstr ""
+"Project-Id-Version: Digikam Manual 9.3.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-24 02:19+0000\n"
+"PO-Revision-Date: 2026-12-24 17:00+0100\n"
+"Last-Translator: Freek de Kruijf <freekdekruijf@kde.nl>\n"
+"Language-Team: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: nl\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Lokalize 26.12.0\n"
+
+#: ../../export_tools/nextcloud_export.rst:-1
+msgid "digiKam Export to Nextcloud Web-Service"
+msgstr "Naar Nextcloud-webservice exporteren van digiKam"
+
+#: ../../export_tools/nextcloud_export.rst:-1
+msgid "digiKam, documentation, user manual, photo management, open source, free, learn, easy, nextcloud, owncloud, webdav, export, self-hosted"
+msgstr "digiKam, documentatie, gebruikershandleiding, fotobeheer, open-source, vrij, leren, gemakkelijk, nextcloud, owncloud, webdav, exporteren, zelf-gehost"
+
+#: ../../export_tools/nextcloud_export.rst:14
+msgid ":ref:`Export To Nextcloud <export_tools>`"
+msgstr ":ref:`Exporteren naar Nextcloud <export_tools>`"
+
+#: ../../export_tools/nextcloud_export.rst:16
+msgid "This tool allows the user to upload photos to a `Nextcloud <https://nextcloud.com/>`_ server."
+msgstr "Met dit hulpmiddel kan de gebruiker foto's uploaden naar een `Nextcloud-server <https://nextcloud.com/>`_."
+
+#: ../../export_tools/nextcloud_export.rst:18
+msgid "Nextcloud is an open source, self-hosted file hosting platform: you run the server yourself, on your own hardware or with a hosting provider, and this tool connects digiKam to that server so the photos you manage in digiKam can be published to your own cloud. The tool speaks plain WebDAV with the server, using the standard ``remote.php/dav/files/<username>/`` end point, so no API key or application registration is needed. The same WebDAV end point is exposed by `ownCloud <https://owncloud.com/>`_ Server 10, and the tool works with it as well."
+msgstr "Nextcloud is een open-source platform voor bestandsopslag dat u in eigen beheer draait: u beheert de server zelf, op eigen hardware of via een hostingprovider. Dit hulpmiddel koppelt digiKam aan die server, waardoor foto's die u in digiKam beheert, naar uw eigen cloud kunnen worden geüpload. Het hulpmiddel communiceert met de server via het standaard WebDAV-protocol, gebruikmakend van het eindpunt ``remote.php/dav/files/<gebruikersnaam>/``; er is dus geen API-sleutel of applicatieregistratie vereist. Ditzelfde WebDAV-eindpunt wordt ook ondersteund door `ownCloud <https://owncloud.com/>` Server 10, waardoor het hulpmiddel daar eveneens mee werkt."
+
+#: ../../export_tools/nextcloud_export.rst:20
+msgid "The tool can be used to upload a selection of images from your collection to the remote server using the Internet or your local network."
+msgstr "Het hulpmiddel kan gebruikt worden om een selectie van afbeeldingen uit uw verzameling te uploaden naar de externe server via het internet of uw lokale netwerk."
+
+#: ../../export_tools/nextcloud_export.rst:22
+msgid "When accessing the tool from the :menuselection:`Export --> Export to Nextcloud` menu entry, the main tool dialog will appear. The first stage is to connect to your server. Press the **Change Account** button and the following dialog will pop up to enter the connection settings:"
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:24
+msgid "**Server URL**: the full address of your Nextcloud server, with the scheme, for example ``https://cloud.example.net`` or ``https://cloud.example.net/nextcloud`` if the server lives in a sub-directory. The address of the WebDAV end point itself is also accepted. If no scheme is given, ``https://`` is assumed."
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:26
+msgid "**Username** and **Password**: your account credentials on the server."
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:30
+msgid "If your account is protected by two-factor authentication, use an **application password** generated in your Nextcloud *Security* settings instead of the account password. The tool remembers the settings and uses them automatically at the next sessions."
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:32
+msgid "After a successful login, the tool loads the whole remote folder hierarchy in the **Remote Folders** view. Select the folder which will receive the uploaded files. The **New Folder** button creates a folder below the selected one, and **Reload** refreshes the list if the remote contents have been changed in the Nextcloud web interface."
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:34
+msgid "By default, the tool proposes to export the currently selected items from the icon-view. The **+** Photos button can be used to append more items to the list."
+msgstr "Standaard zal het hulpmiddel voorstellen om de nu geselecteerde items uit de pictogramweergave te exporteren. De knop **+** foto's kan gebruikt worden om meer items aan de lijst toe te voegen."
+
+#: ../../export_tools/nextcloud_export.rst:36
+msgid "The **Options** group controls the transfer:"
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:38
+msgid "**Re-create digiKam album folder structure**: when checked, each item is uploaded below the selected remote folder, following the hierarchy of the digiKam album it belongs to, so each album maps to a remote folder. The missing remote folders are created automatically during the transfer."
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:40
+msgid "**Overwrite existing files on the server**: when unchecked, the tool checks first if the remote file already exists and skips the upload with a message instead of replacing it."
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:42
+msgid "**Resize photos before uploading**: the photos are resized before the transfer, using the **Maximum width**, **Maximum height** and **Resized JPEG quality** settings. The aspect ratio is preserved, and the metadata of the original file is restored in the resized version."
+msgstr ""
+
+#: ../../export_tools/nextcloud_export.rst:44
+msgid "Press the **Start Upload** button to transfer the items. A progress bar follows the transfer, and the **Cancel** button aborts it. Finally, you can view the uploaded photos by visiting the Nextcloud web interface, where they appear in the Files application, ready to be shared or organized."
+msgstr ""
