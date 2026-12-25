@@ -47,6 +47,8 @@ The **Orientation** combo-box shows the orientation currently stored in the vide
 - With the loss-less stream copy output format, the rotation is written in the container as metadata. This is a loss-less operation, but only QuickTime based containers (MP4, MOV) support it.
 - With a re-encoded output format, the rotation is baked in the video frames whatever the input container is: the result plays with the right orientation everywhere.
 
+The **Straighten** slider allows to rotate the video by a free angle, between -45 and 45 degrees, to fix for example a crooked horizon at the sea side. Like the straighten tool of a smartphone, the video is slightly zoomed and cropped to hide the rotation corners. The angle is applied after the orientation rotation. This operation requires a re-encoded output format: it is not available with the loss-less stream copy output format. The adjustments preview can be used to tune the angle at the play-head position.
+
 **The Adjustments Tab**
 
 The **Adjustments** tab provides five sliders to fix the colors and the exposure of the video: **Brightness**, **Contrast**, **Gamma**, **Saturation**, and **Exposure** (in EV). The neutral value of each slider is 0. A frame preview at the current play-head position is rendered with the orientation and the adjustments applied, so you can compare with the player on the left side. The preview is refreshed when you change a value.
