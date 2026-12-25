@@ -19,6 +19,12 @@ Nextcloud is an open source, self-hosted file hosting platform: you run the serv
 
 The tool can be used to upload a selection of images from your collection to the remote server using the Internet or your local network.
 
+.. figure:: images/export_nextcloud_dialog.webp
+    :alt:
+    :align: center
+
+    The NextCloud Export Tool Dialog
+
 When accessing the tool from the :menuselection:`Export --> Export to Nextcloud` menu entry, the main tool dialog will appear. The first stage is to connect to your server. Press the **Change Account** button and the following dialog will pop up to enter the connection settings:
 
 * **Server URL**: the full address of your Nextcloud server, with the scheme, for example ``https://cloud.example.net`` or ``https://cloud.example.net/nextcloud`` if the server lives in a sub-directory. The address of the WebDAV end point itself is also accepted. If no scheme is given, ``https://`` is assumed.
