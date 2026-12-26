@@ -26,7 +26,15 @@ The dialog is organized in two views separated by a movable splitter:
 - On the left, the media view: the frame previews at the selection bounds, the player, the timeline with the filmstrip of the media, and the trim selection buttons.
 - On the right, the settings in four tabs: **Metadata**, **Orientation**, **Adjustments**, and **Output**.
 
+.. figure:: images/video_editor_dialog.webp
+    :alt: The Video Editor dialog with a vertical video loaded
+    :align: center
+
 The **Metadata** tab lists the properties of the source media: the file name, the container, the video and audio codecs, the dimensions, the duration, and the orientation, with the portrait or landscape hint. This is the first tab: it helps you to know the context of the media quickly, and to be sure that you edit the right file.
+
+.. figure:: images/video_editor_metadata.webp
+    :alt: The Metadata tab of the Video Editor
+    :align: center
 
 .. note::
 
@@ -35,6 +43,10 @@ The **Metadata** tab lists the properties of the source media: the file name, th
 **Trimming the Media**
 
 Use the timeline to seek in the media and to select the time range to keep: drag the selection handles over the filmstrip, use the **Set Start** and **Set End** buttons to snap the bounds at the current play-head position, or use the :kbd:`I` and :kbd:`O` shortcuts while playing. Use the **Reset** button to restore the full media range.
+
+.. figure:: images/video_editor_timeline.webp
+    :alt: The timeline with the filmstrip and the selection handles
+    :align: center
 
 The frame previews on the left side of the player show the first and the last frames of the selection.
 
@@ -51,9 +63,17 @@ The **Orientation** combo-box shows the orientation currently stored in the vide
 
 The **Straighten** slider allows to rotate the video by a free angle, between -45 and 45 degrees, to fix for example a crooked horizon at the sea side. Like the straighten tool of a smartphone, the video is slightly zoomed and cropped to hide the rotation corners. The angle is applied after the orientation rotation. This operation requires a re-encoded output format: it is not available with the loss-less stream copy output format. The adjustments preview can be used to tune the angle at the play-head position.
 
+.. figure:: images/video_editor_orientation.webp
+    :alt: The Orientation tab with the rotation combo-box and the Straighten slider
+    :align: center
+
 **The Adjustments Tab**
 
 The **Adjustments** tab provides five sliders to fix the colors and the exposure of the video: **Brightness**, **Contrast**, **Gamma**, **Saturation**, and **Exposure** (in EV). The neutral value of each slider is 0. A frame preview at the current play-head position is rendered with the orientation and the adjustments applied, so you can compare with the player on the left side. The preview is refreshed when you change a value.
+
+.. figure:: images/video_editor_adjustments.webp
+    :alt: The Adjustments tab with the sliders and the frame preview
+    :align: center
 
 .. note::
 
@@ -69,6 +89,10 @@ The **Output** tab defines the target file:
 - **Quality**: the video quality of the re-encoded target file. **High quality** produces larger files, **Small files** produces a lower quality, and **Balanced** is a good default.
 - **Resolution**: the size of the re-encoded video. **Same as original** keeps the source size, and the other entries scale the video down to the selected height (2160p, 1080p, 720p, or 480p). The aspect ratio is preserved, and a video is never scaled up: a height larger than the source one is ignored. The adjustments preview shows the re-scaled frame.
 - **Keep the original file date**: copy the file date of the source video to the target file.
+
+.. figure:: images/video_editor_output.webp
+    :alt: The Output tab of the Video Editor
+    :align: center
 
 .. note::
 
