@@ -1,6 +1,6 @@
 .. meta::
    :description: digiKam Import From Digital Scanner
-   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, scanner, import
+   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, scanner, import, ocr, tesseract
 
 .. metadata-placeholder
 
@@ -13,7 +13,7 @@
 :ref:`Import From Scanner <import_tools>`
 =========================================
 
-This tool can scan images using a flatbed scanner. The scanners are driven through the native scanner backends of the platforms: the `SANE Library <http://sane-project.org/>`_ on Linux and the other Unix platforms, the Windows Image Acquisition backend under Windows, and the ImageCapture framework under MacOS. The network scanners answer through the native discovery of the platforms: the Web Services on Devices discovery under Windows, the eSCL announcement under MacOS. It can save scanned images into all of the main image formats that digiKam supports.
+This tool can scan images using a flatbed scanner. The scanners are driven through the native scanner backends of the platforms: the `SANE Library <http://sane-project.org/>`_ on Linux and the other Unix platforms, the Windows Image Acquisition backend under Windows, and the ImageCapture framework under MacOS. The network scanners answer through the native discovery of the platforms: the Web Services on Devices discovery under Windows, the eSCL announcement under MacOS. It can save scanned images into all of the main image formats that digiKam supports, and can optionally recognize text in the saved images with OCR.
 
 .. note::
 
@@ -33,7 +33,7 @@ In the case where no device is found, check that the scanner is plugged in or sw
 
     Not all drivers or backends support the Reload feature. In this case, quit the tool, connect your scanner and restart digiKam.
 
-The main window presents the user with three sets of scan options: Basic, Advanced, and Scanner Specific. The **Basic Options** tab contains the most common parameters that the scanner backends provide.
+The **Scanner** tab presents three sets of scan options: Basic, Advanced, and Scanner Specific. The **Basic Options** tab contains the most common parameters that the scanner backends provide.
 
 .. figure:: images/scanner_basic_options.webp
     :alt:
@@ -88,3 +88,17 @@ To remove a single selection, hover over the area with the mouse cursor and clic
 If you place two separate images or photos on your scanner and run a preview scan, the tool will automatically preselect the different areas.
 
 Once satisfied with the selected areas, start the final batch scan to scan all the selections. The selected parts of the image are scanned and saved separately into different files.
+
+Optical Character Recognition (OCR)
+-----------------------------------
+
+The **OCR** tab configures optional optical character recognition with `Tesseract <https://en.wikipedia.org/wiki/Tesseract_(software)>`_. OCR is disabled by default and runs after each scanned image has been saved, as a post-processing operation independent of the scanner backend.
+
+Check **Enable OCR after scanning** to recognize text in subsequently saved pages. The tab provides **Language**, **Segmentation mode**, **Engine mode**, and **Resolution (DPI)** settings. Tesseract and the required language modules must be installed on the system. The binary detection area reports whether the program is available.
+
+The **Store OCR result in** options select the output destinations:
+
+    - **Text sidecar file**: write the recognized text to a text file next to the scanned image.
+    - **Metadata comment**: write the recognized text to the image comment metadata. This replaces the existing comment.
+
+Pages are processed sequentially. The scanned image is imported even if recognition fails. Unlike the standalone batch tool, this tab does not provide text review or online translation. See :ref:`OCR Text Converter <ocrtext_converter>` for more information about the Tesseract options and batch OCR.
