@@ -7,15 +7,15 @@ msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-23 02:53+0000\n"
-"PO-Revision-Date: 2026-12-03 08:18+0200\n"
+"PO-Revision-Date: 2026-12-26 13:57+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n"
-"%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
+"Plural-Forms: nplurals=4; plural=n==1 ? 3 : n%10==1 && n%100!=11 ? 0 : n%10>="
+"2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "X-Generator: Lokalize 25.12.1\n"
 
 #: ../../post_processing/metadata_editor.rst:-1
@@ -127,6 +127,16 @@ msgid ""
 "copies the XMP creation date to the Exif creation date. Nothing is copied in "
 "the opposite direction."
 msgstr ""
+"digiKam дозволяє копіювати певні елементи метаданих з одного блоку до іншого."
+" Наприклад, дата створення є у стандартах Exif, IPTC та XMP як окремі записи."
+" Пункти у розділі **Синхронізувати...** надають змогу скопіювати запис, відре"
+"дагований на поточній вкладці, у відповідні поля іншого формату. Копіювання з"
+"авжди здійснюється з вкладки, на якій ви вносите зміни, у цільовий формат — у"
+" момент застосування налаштувань у діалоговому вікні. Так, на вкладці Exif пу"
+"нкт **Синхронізувати дату створення XMP** копіює дату створення з Exif у відп"
+"овідне поле XMP; водночас на вкладці XMP прапорець **Синхронізувати дату ство"
+"рення Exif** копіює дату створення з XMP у відповідне поле Exif. У зворотному"
+" напрямку копіювання не відбувається."
 
 #: ../../post_processing/metadata_editor.rst:37
 msgid ""
@@ -137,6 +147,13 @@ msgid ""
 "only and use the sync check boxes to propagate it, leaving the corresponding "
 "entries untouched on the other tabs."
 msgstr ""
+"Під час застосування налаштувань у діалоговому вікні вкладки буде оброблено у"
+" такому порядку: Exif, IPTC, а потім XMP; при цьому кожна змінена вкладка зап"
+"исує свої дані до файла. Якщо одну і ту саму сітку записують за допомогою дек"
+"ількох вкладок, у файлі зберігається значення, записане останньою з них. Щоб "
+"уникнути небажаного перезапису даних, редагуйте конкретний запис лише на одні"
+"й вкладці, а для його поширення на інші використовуйте прапорці синхронізації"
+" — це дозволить залишити відповідні поля на інших вкладках без змін."
 
 #: ../../post_processing/metadata_editor.rst:39
 msgid ""
@@ -247,7 +264,6 @@ msgstr ""
 "позначки з фотоапарата."
 
 #: ../../post_processing/metadata_editor.rst:74
-#, fuzzy
 #| msgid ""
 #| "**Creation date and time**: this checkbox allows you to edit the date and "
 #| "time of image creation. It is the date and time corresponding to the time-"
@@ -271,7 +287,10 @@ msgstr ""
 "частині панелі для вибору часової позначки і кнопкою, яку розташовано "
 "праворуч, для скидання часової позначки до поточної дати комп'ютера. Останню "
 "можна синхронізувати з вмістом полів **Дата створення XMP** та **Дата "
-"створення IPTC**."
+"створення IPTC**. Якщо позначено цей пункт, пункти **Синхронізувати дату ство"
+"рення XMP** та **Синхронізувати дату створення IPTC**,"
+"розташовані нижче, копіюють цю дату і час в інші формати — як описано наприкі"
+"нці цього розділу."
 
 #: ../../post_processing/metadata_editor.rst:75
 msgid ""
@@ -360,6 +379,17 @@ msgid ""
 "copied to the other formats. The check box states are remembered between "
 "sessions."
 msgstr ""
+"Пункти **Синхронізувати дату створення XMP** та **Синхронізувати дату створен"
+"ня IPTC** стають доступними, якщо позначено пункт **Дата і час створення**. В"
+"они копіюють введені вище дату і час створення до інших форматів: у поля дати"
+" створення XMP (``Xmp.xmp.CreateDate``, ``Xmp.photoshop.DateCreated``, ``Xmp."
+"tiff.DateTime``, ``Xmp.exif.DateTimeOriginal``, ``Xmp.xmp.MetadataDate`` та `"
+"`Xmp.xmp.ModifyDate``), а також у поля IPTC ``Iptc.Application2.DateCreated``"
+" та ``Iptc.Application2.TimeCreated``. Оскільки стандарт Exif не передбачає з"
+"береження часового поясу, значення копіюються без нього, замінюючи будь-який "
+"часовий пояс, що містився у цих полях раніше. Обидва пункти стосуються лише д"
+"ати створення: дати **оригіналу** та **оцифрування** в інші формати не копіюю"
+"ться. Стан цих пунктів зберігається між сеансами роботи."
 
 #: ../../post_processing/metadata_editor.rst:89
 msgid "The Exif Date and Time View from Edit Metadata Tool"
@@ -582,7 +612,8 @@ msgstr ""
 
 #: ../../post_processing/metadata_editor.rst:134
 msgid "The Exif Device View from Edit Metadata Tool"
-msgstr "Панель перегляду параметрів пристрою Exif засобу редагування метаданих"
+msgstr ""
+"Панель перегляду параметрів пристрою Exif засобу редагування метаданих"
 
 #: ../../post_processing/metadata_editor.rst:137
 msgid "Light"
@@ -813,7 +844,6 @@ msgstr ""
 "часової позначки до поточної дати комп'ютера."
 
 #: ../../post_processing/metadata_editor.rst:200
-#, fuzzy
 #| msgid ""
 #| "**Creation date** and **Creation time**: these checkboxes allow you to "
 #| "edit the date, time, and zone of the intellectual content. Use the "
@@ -834,7 +864,9 @@ msgstr ""
 "віджетом редактора календаря у нижній частині панелі для вибору часової "
 "позначки і кнопкою, яку розташовано праворуч, для скидання часової позначки "
 "до поточної дати комп'ютера. Ці значення може бути синхронізовано з вмістом "
-"поля **Дата створення Exif**."
+"поля **Дата створення Exif**. Якщо позначено пункт **Синхронізувати дату ство"
+"рення Exif**, дату і час створення IPTC також буде скопійовано до поля дати с"
+"творення Exif (``Exif.Image.DateTime``) — без урахування часового поясу."
 
 #: ../../post_processing/metadata_editor.rst:201
 msgid ""
@@ -1447,7 +1479,6 @@ msgstr ""
 "комп'ютера."
 
 #: ../../post_processing/metadata_editor.rst:373
-#, fuzzy
 #| msgid ""
 #| "**Creation date**: this checkbox allows you to edit the date and zone of "
 #| "the intellectual content. Use the calendar editor widget on the bottom to "
@@ -1466,7 +1497,10 @@ msgstr ""
 "пояс створення зображення. Скористайтеся віджетом редактора календаря у "
 "нижній частині панелі для вибору часової позначки і кнопкою, яку розташовано "
 "праворуч, для скидання часової позначки до поточної дати комп'ютера. Ці "
-"значення може бути синхронізовано з вмістом поля **Дата створення Exif**."
+"значення може бути синхронізовано з вмістом поля **Дата створення Exif**. Якщ"
+"о позначено пункт **Синхронізувати дату створення Exif**, цю дату також буде "
+"скопійовано до поля дати створення Exif (``Exif.Image.DateTime``) — без ураху"
+"вання часового поясу."
 
 #: ../../post_processing/metadata_editor.rst:374
 msgid ""
@@ -1546,7 +1580,8 @@ msgstr ""
 
 #: ../../post_processing/metadata_editor.rst:394
 msgid "**Credit**: this checkbox allows you to edit the content provider."
-msgstr "**Подяка**: за допомогою цього поля ви можете вказати надавача вмісту."
+msgstr ""
+"**Подяка**: за допомогою цього поля ви можете вказати надавача вмісту."
 
 #: ../../post_processing/metadata_editor.rst:395
 msgid ""
