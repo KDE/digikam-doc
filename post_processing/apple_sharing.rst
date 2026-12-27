@@ -31,16 +31,40 @@ The list controls can be used to add items, remove selected items, change their 
 AirDrop
 -------
 
+.. figure:: images/apple_sharing_airdrop.webp
+    :alt:
+    :align: center
+
+    The Apple Sharing AirDrop View
+
 The **AirDrop** tab sends the original files without resizing, converting, or modifying them. Review the list and press **Send with AirDrop**. The native macOS sharing panel then opens, where you can choose one of the nearby Apple devices proposed by the system and confirm the transfer.
+
+.. figure:: images/apple_airdrop_dialog.webp
+    :alt:
+    :align: center
+
+    The Apple AirDrop Selection Device Dialog
 
 AirPlay
 -------
+
+.. figure:: images/apple_sharing_airplay.webp
+    :alt:
+    :align: center
+
+    The Apple Sharing AirPlay View
 
 The **AirPlay** tab is used to play videos on a compatible device. Press **Play with AirPlay** to open the native player, then use its AirPlay route picker to choose the destination.
 
 The **AirPlay** tab lists the video files from the selection. When playback starts, macOS checks each asset with **AVFoundation** and queues only videos compatible with **AirPlay Video**. If none of the listed files is compatible, the operation reports an error instead of opening an empty player.
 
 The **Native Player** group provides the following settings:
+
+.. figure:: images/apple_airplay_dialog.webp
+    :alt:
+    :align: center
+
+    The Apple AirPlay Stream Player Dialog
 
 * **Start playback automatically**: starts playback as soon as the player opens.
 
