@@ -1,6 +1,6 @@
 .. meta::
    :description: Post Process Items From Your Collections
-   :keywords: digiKam, documentation, user manual, photo management, open source, free, help, learn, post, processing, panorama, metadata, html, gallery, media, server, email, print, time, exposure, blending, wallpaper, ocr, mjpeg, video, editor, text, jalbum, odp, presentation
+   :keywords: digiKam, documentation, user manual, photo management, open source, free, help, learn, post, processing, panorama, metadata, html, gallery, media, server, email, print, time, exposure, blending, wallpaper, ocr, mjpeg, video, editor, text, jalbum, odp, presentation, apple, airdrop, airplay, sharing
 
 .. metadata-placeholder
 
@@ -26,6 +26,7 @@ This section explains how to use the digiKam post processing tools.
    post_processing/metadata_editor.rst
    post_processing/html_gallery.rst
    post_processing/media_server.rst
+   post_processing/apple_sharing.rst
    post_processing/send_images.rst
    post_processing/print_creator.rst
    post_processing/time_adjust.rst
