@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.4.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-15 09:13+0000\n"
+"POT-Creation-Date: 2026-12-27 02:25+0000\n"
 "PO-Revision-Date: 2025-02-17 18:41+0100\n"
 "Last-Translator: Stefan Asserhäll <stefan.asserhall@gmail.com>\n"
 "Language-Team: Swedish <kde-i18n-doc@kde.org>\n"
@@ -22,9 +22,13 @@ msgid "digiKam Import From Digital Scanner"
 msgstr "Import från digital bildläsare i digiKam"
 
 #: ../../import_tools/scanner_import.rst:-1
+#, fuzzy
+#| msgid ""
+#| "digiKam, documentation, user manual, photo management, open source, free, "
+#| "learn, easy, scanner, import"
 msgid ""
 "digiKam, documentation, user manual, photo management, open source, free, "
-"learn, easy, scanner, import"
+"learn, easy, scanner, import, ocr, tesseract"
 msgstr ""
 "digiKam, dokumentation, användarhandbok, fotohantering, öppen källkod, fri, "
 "lära, enkel, bildläsare, import"
@@ -42,7 +46,8 @@ msgid ""
 "framework under MacOS. The network scanners answer through the native "
 "discovery of the platforms: the Web Services on Devices discovery under "
 "Windows, the eSCL announcement under MacOS. It can save scanned images into "
-"all of the main image formats that digiKam supports."
+"all of the main image formats that digiKam supports, and can optionally "
+"recognize text in the saved images with OCR."
 msgstr ""
 
 #: ../../import_tools/scanner_import.rst:20
@@ -102,9 +107,9 @@ msgstr ""
 #| "Advanced, and Scanner Specific. The **Basic Options** tab contains the "
 #| "most common parameters that the SANE scanner backends provide."
 msgid ""
-"The main window presents the user with three sets of scan options: Basic, "
-"Advanced, and Scanner Specific. The **Basic Options** tab contains the most "
-"common parameters that the scanner backends provide."
+"The **Scanner** tab presents three sets of scan options: Basic, Advanced, "
+"and Scanner Specific. The **Basic Options** tab contains the most common "
+"parameters that the scanner backends provide."
 msgstr ""
 "Huvudfönstret ger användaren tre uppsättningar inläsningsalternativ: "
 "Grundalternativ, Avancerade och Bildläsarspecifika. Fliken "
@@ -247,6 +252,52 @@ msgstr ""
 "När man väl är nöjd med de markerade områdena, starta den slutliga "
 "bakgrundssökningen för att söka igenom alla markeringar. De markerade "
 "delarna av bilden läses in och sparas separat i olika filer."
+
+#: ../../import_tools/scanner_import.rst:93
+msgid "Optical Character Recognition (OCR)"
+msgstr ""
+
+#: ../../import_tools/scanner_import.rst:95
+msgid ""
+"The **OCR** tab configures optional optical character recognition with "
+"`Tesseract <https://en.wikipedia.org/wiki/Tesseract_(software)>`_. OCR is "
+"disabled by default and runs after each scanned image has been saved, as a "
+"post-processing operation independent of the scanner backend."
+msgstr ""
+
+#: ../../import_tools/scanner_import.rst:97
+msgid ""
+"Check **Enable OCR after scanning** to recognize text in subsequently saved "
+"pages. The tab provides **Language**, **Segmentation mode**, **Engine "
+"mode**, and **Resolution (DPI)** settings. Tesseract and the required "
+"language modules must be installed on the system. The binary detection area "
+"reports whether the program is available."
+msgstr ""
+
+#: ../../import_tools/scanner_import.rst:99
+msgid "The **Store OCR result in** options select the output destinations:"
+msgstr ""
+
+#: ../../import_tools/scanner_import.rst:101
+msgid ""
+"**Text sidecar file**: write the recognized text to a text file next to the "
+"scanned image."
+msgstr ""
+
+#: ../../import_tools/scanner_import.rst:102
+msgid ""
+"**Metadata comment**: write the recognized text to the image comment "
+"metadata. This replaces the existing comment."
+msgstr ""
+
+#: ../../import_tools/scanner_import.rst:104
+msgid ""
+"Pages are processed sequentially. The scanned image is imported even if "
+"recognition fails. Unlike the standalone batch tool, this tab does not "
+"provide text review or online translation. See :ref:`OCR Text Converter "
+"<ocrtext_converter>` for more information about the Tesseract options and "
+"batch OCR."
+msgstr ""
 
 #~ msgid ""
 #~ "This tool can scan images using a flatbed scanner. It uses an interface "
