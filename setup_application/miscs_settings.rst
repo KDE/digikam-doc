@@ -292,7 +292,7 @@ Screen Rendering
 
 - **Use pixmaps with high DPI resolution**: this option sizes the pixmaps used internally by digiKam into a device-independent layout geometry, and activates high-resolution icons. If this option is disabled on a high-DPI display, the elements in digiKam may look very blurry when viewed at high resolutions. This option is also recommended for use when using multiple screens with different resolutions. This option is only available with the **Qt5 version** of digiKam.
 
-- **Use the software OpenGL rendering**: this option will disable the GPU hardware accelerations and switch to a software-emulation for all calls to OpenGL.
+- **Use software OpenGL for rendering**: this option requests a software OpenGL implementation and selects the OpenGL backend for Qt Quick canvases, including the :ref:`GPU Image Viewer <opengl_viewer>` and the GPU effects of the :ref:`Presentation Tool <presentation_tool>`. It can help with older or incompatible graphics drivers. It does not change the OpenCL acceleration settings used by AI features.
 
 Face Management
 ~~~~~~~~~~~~~~~

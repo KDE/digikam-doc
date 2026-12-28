@@ -1,6 +1,6 @@
 .. meta::
    :description: Using digiKam Presentation Tool
-   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, slide, presentation, OpenGL, effects
+   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, slide, presentation, GPU, effects
 
 .. metadata-placeholder
 
@@ -23,7 +23,7 @@ With this tool you can create a perfect slide show with just three mouse clicks.
 
     The Presentation Tool Dialog
 
-The **Use OpenGL Transitions** checkbox enables very smooth image transitions using the OpenGL display mode. Be sure you have OpenGL enabled on your graphics card, since otherwise the slideshow will be very slow.
+The **Use GPU transitions** checkbox enables smooth image transitions and the **Ken Burns** effect using GPU-accelerated rendering. When it is disabled, the standard transition effects are used instead.
 
 The **Print filename** checkbox enables displaying the item filename in the lower left corner. The **Print captions** do the description string of the item. **Progress Indicator** display the pending item to slide with the tool.
 
@@ -33,9 +33,9 @@ The **Loop** checkbox will enable running the whole show in an endless loop (unt
 
 The **Shuffle Images** checkbox will enable displaying the images randomly (not using the current images collection order).
 
-The **Delay Between Images** may be set in millisecond steps. 1500 milliseconds corresponds to 1.5 seconds and is a good default value. The best timing also depends a bit on your computer power and the transition effect. Try it out before you show it to your friends!
+The **Delay Between Images** is expressed in seconds by default. Enable **Use milliseconds instead of seconds** in the **Advanced** tab to set it in millisecond steps. 1500 milliseconds corresponds to 1.5 seconds. The best timing also depends a bit on your computer power and the transition effect. Try it out before you show it to your friends!
 
-There are more than a dozen **Transition Effects** available to choose from. The **Random** selection will change the transition effect with every image.
+The **Effect** list contains the transitions available for the selected rendering mode. The **Random** selection will change the transition effect with every image.
 
 The **Caption** tab allows you to customize the font properties to render item descriptions over the screen.
 
@@ -53,7 +53,7 @@ The **Soundtrack** tab allows you to append audio tracks to play during the slid
 
     The Soundtrack Settings from Presentation Tool
 
-The **Advanced** tab allows you to customize special slideshow settings to use in particular conditions.
+The **Advanced** tab allows you to customize special slideshow settings to use in particular conditions. Its **GPU effects** group provides the **Use full screen resolution (slower)** option for GPU transitions. The **Ken Burns effect** group controls fade-in/fade-out, cross-fade, and whether visual effects use the same speed.
 
 .. figure:: images/presentation_advanced.webp
     :alt:
@@ -72,5 +72,5 @@ In the lower left screen corner you can see the current image file name, the cur
     :alt:
     :align: center
 
-    Screencast of the Presentation Tool Running with Cube OpenGL Effect and Showing OSD on the Top of Screen
+    Screencast of the Presentation Tool Running with Cube GPU Effect and Showing OSD on the Top of Screen
 

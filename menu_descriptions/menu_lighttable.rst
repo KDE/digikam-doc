@@ -91,7 +91,7 @@ The View Menu
 
 **Presentation** option is the same entry available in :ref:`Main Window <menu_mainpresentation>`.
 
-**OpenGL Image Viewer** option is the same entry available in :ref:`Main Window <menu_mainopenglviewer>`.
+**GPU Image Viewer** option is the same entry available in :ref:`Main Window <menu_mainopenglviewer>`.
 
 :menuselection:`View --> Synchronize` :kbd:`Ctrl+Shift+Y` (Linux), :kbd:`Ctrl+Shift+Y` (Windows), :kbd:`⌘⇧Y` (macOS)
 

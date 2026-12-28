@@ -1,6 +1,6 @@
 .. meta::
-   :description: Using digiKam OpenGL Viewer
-   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, slide, opengl
+   :description: Using digiKam GPU Image Viewer
+   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, slide, gpu, image viewer
 
 .. metadata-placeholder
 
@@ -10,10 +10,10 @@
 
 .. _opengl_viewer:
 
-:ref:`OpenGL Viewer <slideshow_tools>`
-======================================
+:ref:`GPU Image Viewer <slideshow_tools>`
+===========================================
 
-This tool previews a series of items using OpenGL hardware to speed-up rendering. There is no configuration dialog. Calling this tool from :menuselection:`View --> OpenGL Image Viewer` will show items in full-screen mode.
+This tool previews a series of items using GPU-accelerated rendering. There is no configuration dialog. Calling this tool from :menuselection:`View --> GPU Image Viewer` opens the viewer. Press :kbd:`F` to toggle full-screen mode.
 
 .. note::
 
@@ -24,19 +24,22 @@ This tool previews a series of items using OpenGL hardware to speed-up rendering
     :alt:
     :align: center
 
-    Screencast of the OpenGL Viewer
+    Screencast of the GPU Image Viewer
 
 The keyboard and mouse actions used to navigate between items are:
 
 - Item Access
 
     Previous Item:
+        :kbd:`P` key
         :kbd:`Up` key
         :kbd:`PgUp` key
         :kbd:`Left` key
         Mouse wheel up
 
     Next Item:
+        :kbd:`N` key
+        :kbd:`Space` key
         :kbd:`Down` key
         :kbd:`PgDown` key
         :kbd:`Right` key
@@ -57,6 +60,7 @@ The keyboard and mouse actions used to navigate between items are:
         :kbd:`r` key
 
     Reset view:
+        :kbd:`Z` key
         double click
 
     Original size:

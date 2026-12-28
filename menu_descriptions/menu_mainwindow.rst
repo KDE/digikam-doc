@@ -287,11 +287,11 @@ The View Menu
 
 .. _menu_mainopenglviewer:
 
-:menuselection:`View --> OpenGL Viewer`
+:menuselection:`View --> GPU Image Viewer`
 
-    Tool to display items using OpenGL compatible device.
+    Tool to display items using GPU-accelerated rendering.
 
-    See the dedicated :ref:`OpenGL Viewer <opengl_viewer>` for more information.
+    See the dedicated :ref:`GPU Image Viewer <opengl_viewer>` for more information.
 
 .. _menu_mainfullscreen:
 

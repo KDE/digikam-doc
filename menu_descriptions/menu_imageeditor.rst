@@ -350,7 +350,7 @@ The View Menu
 
 **Presentation** option is the same entry available in :ref:`Main Window <menu_mainpresentation>`.
 
-**OpenGL Image Viewer** option is the same entry available in :ref:`Main Window <menu_mainopenglviewer>`.
+**GPU Image Viewer** option is the same entry available in :ref:`Main Window <menu_mainopenglviewer>`.
 
 **Full Screen Mode** option is the same entry available in :ref:`Main Window <menu_mainfullscreen>`.
 
