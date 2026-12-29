@@ -9,7 +9,7 @@ msgstr ""
 "Project-Id-Version: digikam-doc\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-27 02:25+0000\n"
-"PO-Revision-Date: 2026-12-23 20:28+0100\n"
+"PO-Revision-Date: 2026-12-28 18:35+0100\n"
 "Last-Translator: Antoni Bella Pérez <antonibella5@yahoo.com>\n"
 "Language-Team: Catalan <kde-i18n-ca@kde.org>\n"
 "Language: ca@valencia\n"
@@ -24,32 +24,18 @@ msgid "digiKam Import From Digital Scanner"
 msgstr "Importació de digiKam des d'un escàner digital"
 
 #: ../../import_tools/scanner_import.rst:-1
-#, fuzzy
-#| msgid ""
-#| "digiKam, documentation, user manual, photo management, open source, free, "
-#| "learn, easy, scanner, import"
 msgid ""
 "digiKam, documentation, user manual, photo management, open source, free, "
 "learn, easy, scanner, import, ocr, tesseract"
 msgstr ""
 "digiKam, documentació, manual d'usuari, gestió de les fotografies, codi "
-"obert, lliure, aprenentatge, fàcil, escàner, importació"
+"obert, lliure, aprenentatge, fàcil, escàner, importació, ocr, tesseract"
 
 #: ../../import_tools/scanner_import.rst:14
 msgid ":ref:`Import From Scanner <import_tools>`"
 msgstr ":ref:`Importar des d'un escàner <import_tools>`"
 
 #: ../../import_tools/scanner_import.rst:16
-#, fuzzy
-#| msgid ""
-#| "This tool can scan images using a flatbed scanner. The scanners are "
-#| "driven through the native scanner backends of the platforms: the `SANE "
-#| "Library <http://sane-project.org/>`_ on Linux and the other Unix "
-#| "platforms, the Windows Image Acquisition backend under Windows, and the "
-#| "ImageCapture framework under MacOS. The network scanners answer through "
-#| "the native discovery of the platforms: the Web Services on Devices "
-#| "discovery under Windows, the eSCL announcement under MacOS. It can save "
-#| "scanned images into all of the main image formats that digiKam supports."
 msgid ""
 "This tool can scan images using a flatbed scanner. The scanners are driven "
 "through the native scanner backends of the platforms: the `SANE Library "
@@ -64,11 +50,13 @@ msgstr ""
 "Esta eina pot escanejar imatges mitjançant un escàner pla. Els escàners es "
 "controlen a través dels dorsals d'escaneig natius de cada plataforma: la "
 "`biblioteca SANE <http://sane-project.org/>`_ a Linux i a les altres "
-"plataformes Unix, el dorsal «Windows Image Acquisition» a Windows, i el marc "
-"de treball ImageCapture a macOS. Els escàners en xarxa responen a través del "
-"descobriment natiu de les plataformes: el descobriment «Web Services on "
-"Devices» a Windows, i l'anunci eSCL a macOS. Pot guardar les imatges "
-"escanejades en tots els formats d'imatge principals que admet digiKam."
+"plataformes Unix, el dorsal «Windows Image Acquisition» a Windows i el marc "
+"de treball «ImageCapture» a macOS. Els escàners en xarxa responen a través "
+"del descobriment natiu de les plataformes: el descobriment «Web Services on "
+"Devices» a Windows, i l'anunci «eSCL» a macOS. Pot guardar les imatges "
+"escanejades en tots els formats d'imatge principals que admet digiKam i, de "
+"manera opcional, pot reconéixer el text de les imatges guardades mitjançant "
+"OCR."
 
 # skip-rule: t-acc_obe
 #: ../../import_tools/scanner_import.rst:20
@@ -119,19 +107,15 @@ msgstr ""
 "eixiu de l'eina, connecteu l'escàner i reinicieu digiKam."
 
 #: ../../import_tools/scanner_import.rst:36
-#, fuzzy
-#| msgid ""
-#| "The main window presents the user with three sets of scan options: Basic, "
-#| "Advanced, and Scanner Specific. The **Basic Options** tab contains the "
-#| "most common parameters that the scanner backends provide."
 msgid ""
 "The **Scanner** tab presents three sets of scan options: Basic, Advanced, "
 "and Scanner Specific. The **Basic Options** tab contains the most common "
 "parameters that the scanner backends provide."
 msgstr ""
-"La finestra principal presenta tres conjunts d'opcions d'escaneig: «Bàsic», "
-"«Avançat» i «Específic de l'escàner». La pestanya **Opcions bàsiques** conté "
-"els paràmetres més habituals que proporcionen els dorsals d'escaneig."
+"La pestanya **Escàner** presenta tres conjunts d'opcions d'escaneig: "
+"Bàsiques, Avançades i Específiques de l'escàner. La pestanya **Opcions "
+"bàsiques** conté els paràmetres més habituals que proporcionen els dorsals "
+"d'escaneig."
 
 #: ../../import_tools/scanner_import.rst:42
 msgid "The Basic Options View from Scanner Import Dialog"
@@ -282,7 +266,7 @@ msgstr ""
 
 #: ../../import_tools/scanner_import.rst:93
 msgid "Optical Character Recognition (OCR)"
-msgstr ""
+msgstr "Reconeixement òptic de caràcters (OCR)"
 
 #: ../../import_tools/scanner_import.rst:95
 msgid ""
@@ -291,6 +275,11 @@ msgid ""
 "disabled by default and runs after each scanned image has been saved, as a "
 "post-processing operation independent of the scanner backend."
 msgstr ""
+"La pestanya **OCR** configura el reconeixement òptic de caràcters opcional "
+"amb `Tesseract <https://en.wikipedia.org/wiki/Tesseract_(software)>`_. OCR "
+"està desactivat de manera predeterminada i s'executa després de guardar cada "
+"imatge escanejada, com una operació de postprocessament independent del "
+"dorsal d'escaneig."
 
 #: ../../import_tools/scanner_import.rst:97
 msgid ""
@@ -300,22 +289,34 @@ msgid ""
 "language modules must be installed on the system. The binary detection area "
 "reports whether the program is available."
 msgstr ""
+"Marqueu **Activa OCR després d'escanejar** per a reconéixer el text de les "
+"pàgines que es guarden a continuació. La pestanya oferix els paràmetres "
+"**Idioma**, **Mode de segmentació**, **Mode del motor** i **Resolució "
+"(PPP)**. Tesseract i els mòduls d'idioma necessaris han d'estar instal·lats "
+"al sistema. L'àrea de detecció del binari informa si el programa està "
+"disponible."
 
 #: ../../import_tools/scanner_import.rst:99
 msgid "The **Store OCR result in** options select the output destinations:"
 msgstr ""
+"Les opcions d'**Emmagatzema el resultat d'OCR** seleccionen les destinacions "
+"de l'eixida:"
 
 #: ../../import_tools/scanner_import.rst:101
 msgid ""
 "**Text sidecar file**: write the recognized text to a text file next to the "
 "scanned image."
 msgstr ""
+"**Fitxer lateral de text**: escriu el text reconegut en un fitxer de text al "
+"costat de la imatge escanejada."
 
 #: ../../import_tools/scanner_import.rst:102
 msgid ""
 "**Metadata comment**: write the recognized text to the image comment "
 "metadata. This replaces the existing comment."
 msgstr ""
+"**Comentari de les metadades**: escriu el text reconegut al comentari de les "
+"metadades de la imatge. Açò substituïx el comentari existent."
 
 #: ../../import_tools/scanner_import.rst:104
 msgid ""
@@ -325,3 +326,8 @@ msgid ""
 "<ocrtext_converter>` for more information about the Tesseract options and "
 "batch OCR."
 msgstr ""
+"Les pàgines es processen seqüencialment. La imatge escanejada s'importa "
+"encara que falle el reconeixement. A diferència de l'eina autònoma per lots, "
+"esta pestanya no oferix revisió de text ni traducció en línia. Per a "
+"obtindre més informació sobre les opcions de Tesseract i OCR per lots, "
+"vegeu :ref:`Convertidor de text OCR <ocrtext_converter>`."
