@@ -1,6 +1,6 @@
 .. meta::
    :description: Using digiKam GPU Image Viewer
-   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, slide, gpu, image viewer
+   :keywords: digiKam, documentation, user manual, photo management, open source, free, learn, easy, slide, gpu, Qt Quick, image viewer
 
 .. metadata-placeholder
 
@@ -13,7 +13,7 @@
 :ref:`GPU Image Viewer <slideshow_tools>`
 ===========================================
 
-This tool previews a series of items using GPU-accelerated rendering. There is no configuration dialog. Calling this tool from :menuselection:`View --> GPU Image Viewer` opens the viewer. Press :kbd:`F` to toggle full-screen mode.
+This tool is implemented with **Qt Quick** and previews a series of items using GPU-accelerated rendering. It uses the graphics backend provided by the platform instead of requiring OpenGL specifically. There is no configuration dialog. Calling this tool from :menuselection:`View --> GPU Image Viewer` opens the viewer in full-screen mode. Press :kbd:`F` to toggle full-screen mode.
 
 .. note::
 
@@ -70,7 +70,7 @@ The keyboard and mouse actions used to navigate between items are:
         Move mouse in up-down-direction while pressing the right mouse button
         :kbd:`c` key and use the scroll-wheel
         :kbd:`+` and :kbd:`-` keys
-        :kbd:`ctrl` (Linux), :kbd:`ctrl` (Windows), :kbd:`⌘` (macOS) + scrollwheel
+        :kbd:`Ctrl` + scrollwheel
 
     Panning:
         Move mouse while pressing the left button
