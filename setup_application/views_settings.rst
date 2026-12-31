@@ -127,6 +127,19 @@ The option **Preview image use Anti-aliasing scale up** will blur details in an 
 
 The option **Show icons and text over preview** will show elements for rotation, face tags, full screen mode, etc. in the top left corner of the image preview and text indicating which data the preview is showing in the top right corner.
 
+.. _preview_focus_centering:
+
+Centering On Camera Focus Points
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The **Center preview on focus point when opening** option is disabled by default. When enabled, digiKam applies the configured zoom and centers the viewport each time an image with usable autofocus (AF) metadata is loaded. The camera must provide AF point metadata supported by digiKam, and `ExifTool <https://exiftool.org/>`_ must be available to extract it. If no usable AF point is found, the zoom and position of the view are left unchanged.
+
+The viewport is centered on the bounding box of the AF points marked as **in focus**. If no point is marked as in focus, the bounding box of all available AF points is used instead.
+
+The **Focus point zoom (%)** setting controls the zoom applied before centering. It ranges from 50% to 800%, with 100% (the default) corresponding to the natural pixel size of the image. **Focus point horizontal offset (%)** and **Focus point vertical offset (%)** move the focus region away from the viewport center by a percentage of the viewport width and height. Both range from -100% to 100% and default to 0%. Positive horizontal values place the region to the right of center, and positive vertical values place it below center.
+
+This behavior applies to the Main Window Preview, both Light Table panels, and Survey. It does not apply to the Image Editor or ShowFoto. It is independent of the **Show Focus Points** overlay: centering works whether the overlay is hidden or visible and does not change its visibility.
+
 Full-Screen Settings
 --------------------
 

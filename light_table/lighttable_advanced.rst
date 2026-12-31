@@ -36,6 +36,8 @@ On many cameras, each focus point is not just a point, but a rectangular region 
 
 To Show the focus points over the preview image, select **Show Focus Points** from the context menu.
 
+Both Light Table panels also honor the :ref:`Center preview on focus point when opening <preview_focus_centering>` option when an image is loaded. Centering works independently of the **Show Focus Points** overlay, so the overlay can remain hidden. The zoom and offset values are shared with the Main Window Preview and are configured in :ref:`Preview Settings <preview_settings>`.
+
 .. figure:: images/light_table_preview_context_menu.webp
     :alt:
     :align: center
