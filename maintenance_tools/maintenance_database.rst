@@ -32,10 +32,11 @@ The **Database Cleaning** tool analyzes your database files looking for entries 
 .. index::
     single: SQLite
     single: MariaDB
+    single: PostgreSQL
 
 .. note::
 
-   The last option leads to the vacuuming (shrinking) of the databases. Vacuuming is supported for both SQLite and MariaDB. Database shrinking may take some time. In order to avoid database corruption during this operation, digiKam will display the following non modal dialog, and stop responding to user commands until the shrinking operation is complete.
+   The last option leads to the vacuuming (shrinking) of the databases. Vacuuming is supported for SQLite, MariaDB, and PostgreSQL. PostgreSQL uses ``VACUUM ANALYZE``. Database shrinking may take some time. In order to avoid database corruption during this operation, digiKam will display the following non modal dialog, and stop responding to user commands until the shrinking operation is complete.
 
 .. figure:: images/maintenance_database_process.webp
     :alt:

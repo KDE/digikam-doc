@@ -247,9 +247,35 @@ The PostgreSQL Database
 
 Starting with **digiKam 9.3.0**, digiKam also supports `PostgreSQL <https://en.wikipedia.org/wiki/PostgreSQL>`_ (version **13 or newer**) as a client-server back-end, alongside SQLite and MariaDB. PostgreSQL is a good fit for large collections hosted on a dedicated server, and for setups where several digiKam installations share one database server.
 
-Unlike MariaDB, digiKam supports PostgreSQL as an external server only: there is no "internal" bundled PostgreSQL server mode. The server must be installed and reachable through the network (a local Unix socket or localhost TCP also works).
+Two PostgreSQL modes are available. **PostgreSQL Internal** manages a private local cluster, while **PostgreSQL Server** connects to an external server installed and reachable through the network (a local Unix socket or localhost TCP also works). The internal mode is experimental and must be enabled at build time.
 
-digiKam stores its four logical databases (Core, Thumbs, Similarity, Face) on the server. They can be four separate physical databases, or one shared database with one PostgreSQL schema per logical database. digiKam creates missing schemas itself at connect time, so pre-creating them is optional.
+digiKam stores its four logical databases (Core, Thumbs, Similarity, Face) on the server. With an external server, they can be four separate physical databases, or one shared database with one PostgreSQL schema per logical database. digiKam creates missing schemas itself at connect time, so pre-creating them is optional.
+
+.. _postgresql_internal:
+
+PostgreSQL Internal Server
+~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+The experimental **PostgreSQL Internal** mode initializes and starts a private local PostgreSQL cluster automatically. digiKam stops the server when the application closes and preserves the cluster data between restarts. No manual SQL initialization is required. The role and, on Windows, the SCRAM secret are managed automatically.
+
+The internal cluster uses one physical database named *digikam*, with four schemas: *digikam_core*, *digikam_thumbs*, *digikam_face*, and *digikam_similarity*. These schemas store the Core, Thumbnails, Face, and Similarity logical databases respectively.
+
+The connection security and binary prerequisites depend on the platform:
+
+    - **Linux and macOS**: the server uses a private Unix socket with owner-only permissions and no TCP listener. On Linux and in the AppImage, install the PostgreSQL server tools separately. The macOS PKG bundle includes the server tools. If automatic detection fails, select :file:`initdb`, :file:`postgres`, and :file:`pg_ctl` in the configuration dialog.
+
+    - **Windows**: the server uses SCRAM-SHA-256 authentication on ``127.0.0.1``, with port 5433 by default or an ephemeral port if 5433 is already occupied. The generated port and secret are persisted for subsequent restarts. Install PostgreSQL Server separately: the vcpkg build provides the client library and QPSQL driver, not the server tools. digiKam searches the versioned :file:`%ProgramFiles%/PostgreSQL/<version>/bin` directories.
+
+The ``citext`` extension is required in every internal cluster. On Ubuntu and derivative Linux systems, install the ``postgresql-contrib`` package in addition to the server package. The macOS PKG bundle includes this extension. On Windows, verify that ``citext`` is available in the host PostgreSQL installation.
+
+.. warning::
+
+    The internal cluster is intended for the local digiKam installation only. Do not expose its Unix socket or TCP listener to other machines, and do not reuse its internal credentials for an external server.
+
+.. _postgresql_remote:
+
+PostgreSQL Remote Server
+~~~~~~~~~~~~~~~~~~~~~~~~
 
 The PostgreSQL role used by digiKam needs the **CREATE** privilege on the database, plus normal read/write rights: digiKam uses this privilege to create schemas and the ``citext`` extension at connect time. On servers older than PostgreSQL 13, ``citext`` is not a trusted extension and a database administrator must run ``CREATE EXTENSION citext;`` once.
 

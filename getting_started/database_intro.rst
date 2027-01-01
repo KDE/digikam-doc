@@ -36,7 +36,9 @@ digiKam stores data (including albums, album roots, tags, thumbnails, face recog
 
     Example of digiKam remote MariaDB configuration hosted on a NAS from the local network
 
-Details on database settings can be found in the :ref:`Database Setup section <database_settings>`.
+SQLite stores these four logical databases in separate files. MariaDB and PostgreSQL can store them on a database server. **PostgreSQL Internal** uses one physical database with four schemas, while **PostgreSQL Server** also supports separate physical databases. The internal PostgreSQL mode manages a private local cluster automatically; the external mode connects to a server installed and administered separately.
+
+Details on database settings, platform prerequisites, and security are found in the :ref:`Database Setup section <database_settings>`.
 
 Migrating From Other Software
 -----------------------------
