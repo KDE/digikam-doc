@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Digikam Manual 8.0.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-12-29 02:22+0000\n"
+"POT-Creation-Date: 2026-12-31 02:35+0000\n"
 "PO-Revision-Date: 2023-02-06 00:52+0000\n"
 "Last-Translator: Automatically generated\n"
 "Language-Team: none\n"
@@ -25,7 +25,8 @@ msgstr ""
 #: ../../slideshow_tools/presentation_tool.rst:-1
 msgid ""
 "digiKam, documentation, user manual, photo management, open source, free, "
-"learn, easy, slide, presentation, GPU, effects"
+"learn, easy, slide, presentation, GPU, Qt Quick, effects, Plasma, wallpaper, "
+"GPS, map, title, rating, labels"
 msgstr ""
 
 #: ../../slideshow_tools/presentation_tool.rst:14
@@ -34,8 +35,10 @@ msgstr ""
 
 #: ../../slideshow_tools/presentation_tool.rst:16
 msgid ""
-"The **Presentation** tool creates a configurable full screen slide-show of "
-"your images using advanced visual effects."
+"The **Presentation** tool creates a configurable full-screen slide-show of "
+"your images using advanced visual effects. The Presentation and GPU Image "
+"Viewer tools are implemented with **Qt Quick**. They use the graphics "
+"backend provided by the platform instead of requiring OpenGL specifically."
 msgstr ""
 
 #: ../../slideshow_tools/presentation_tool.rst:18
@@ -54,37 +57,64 @@ msgstr ""
 #: ../../slideshow_tools/presentation_tool.rst:26
 msgid ""
 "The **Use GPU transitions** checkbox enables smooth image transitions and "
-"the **Ken Burns** effect using GPU-accelerated rendering. When it is "
-"disabled, the standard transition effects are used instead."
+"the **Ken Burns** effect using Qt Quick rendering. When it is disabled, the "
+"standard transition effects are used instead."
 msgstr ""
 
 #: ../../slideshow_tools/presentation_tool.rst:28
 msgid ""
 "The **Print filename** checkbox enables displaying the item filename in the "
-"lower left corner. The **Print captions** do the description string of the "
-"item. **Progress Indicator** display the pending item to slide with the tool."
+"lower left corner. **Print title** displays the item title above the "
+"caption, and **Print captions** displays the description string of the item. "
+"**Progress Indicator** displays the pending item to slide with the tool. "
+"These on-screen text labels can be selected with the mouse. Selecting a "
+"label pauses the slide-show. Use :kbd:`Ctrl+C` on Linux and Windows, or :kbd:"
+"`⌘C` on macOS, to copy the selected text."
 msgstr ""
 
 #: ../../slideshow_tools/presentation_tool.rst:30
 msgid ""
-"The **Use background color for images** button allows to customize the color "
-"used as background while displaying ìtems. This can be useful for the images "
-"using transparency."
+"The **Show labels editor** option displays the color label and pick label "
+"editors for the current item. **Show rating editor** displays its rating "
+"editor. Using one of these editors pauses the slide-show and applies the "
+"change to the current item. Use the play button to resume the presentation."
 msgstr ""
 
 #: ../../slideshow_tools/presentation_tool.rst:32
+msgid ""
+"The **Show geolocation map** option displays a small, read-only map centered "
+"on the GPS position of the current item. **Map backend** selects **Local map "
+"(Marble)** or the online **Web service (Google Maps)**. If the item has no "
+"GPS coordinates, the overlay displays **No GPS position available for this "
+"item**. This option is only available in builds with geolocation support."
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:34
+msgid ""
+"The content overlay options, including title, labels, rating, and map, are "
+"disabled when the **Ken Burns** effect is selected."
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:36
+msgid ""
+"The **Use background color for images** button allows you to customize the "
+"color used as background while displaying items. This can be useful for "
+"images using transparency."
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:38
 msgid ""
 "The **Loop** checkbox will enable running the whole show in an endless loop "
 "(until manually stopped with :kbd:`Esc`)."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:34
+#: ../../slideshow_tools/presentation_tool.rst:40
 msgid ""
 "The **Shuffle Images** checkbox will enable displaying the images randomly "
 "(not using the current images collection order)."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:36
+#: ../../slideshow_tools/presentation_tool.rst:42
 msgid ""
 "The **Delay Between Images** is expressed in seconds by default. Enable "
 "**Use milliseconds instead of seconds** in the **Advanced** tab to set it in "
@@ -93,34 +123,34 @@ msgid ""
 "Try it out before you show it to your friends!"
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:38
+#: ../../slideshow_tools/presentation_tool.rst:44
 msgid ""
 "The **Effect** list contains the transitions available for the selected "
 "rendering mode. The **Random** selection will change the transition effect "
 "with every image."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:40
+#: ../../slideshow_tools/presentation_tool.rst:46
 msgid ""
 "The **Caption** tab allows you to customize the font properties to render "
 "item descriptions over the screen."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:46
+#: ../../slideshow_tools/presentation_tool.rst:52
 msgid "The Caption Settings from Presentation Tool"
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:48
+#: ../../slideshow_tools/presentation_tool.rst:54
 msgid ""
 "The **Soundtrack** tab allows you to append audio tracks to play during the "
 "slideshow."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:54
+#: ../../slideshow_tools/presentation_tool.rst:60
 msgid "The Soundtrack Settings from Presentation Tool"
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:56
+#: ../../slideshow_tools/presentation_tool.rst:62
 msgid ""
 "The **Advanced** tab allows you to customize special slideshow settings to "
 "use in particular conditions. Its **GPU effects** group provides the **Use "
@@ -129,32 +159,71 @@ msgid ""
 "visual effects use the same speed."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:62
+#: ../../slideshow_tools/presentation_tool.rst:68
 msgid "The Advanced Settings from Presentation Tool"
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:64
+#: ../../slideshow_tools/presentation_tool.rst:70
 msgid ""
 "During the slide-show, you can access a toolbar on the upper left screen "
 "corner. Move the mouse cursor to the top left of the screen to access it."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:66
+#: ../../slideshow_tools/presentation_tool.rst:72
 msgid ""
 "With this tool bar, you can drive the progress of the slide show. You can "
 "pause or play the slide-show, go back to the preview image, go to the next "
 "image, and stop the slide-show."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:68
+#: ../../slideshow_tools/presentation_tool.rst:74
 msgid ""
 "In the lower left screen corner you can see the current image file name, the "
 "current image index, and the total number of images included in the slide-"
 "show."
 msgstr ""
 
-#: ../../slideshow_tools/presentation_tool.rst:75
+#: ../../slideshow_tools/presentation_tool.rst:81
 msgid ""
 "Screencast of the Presentation Tool Running with Cube GPU Effect and Showing "
 "OSD on the Top of Screen"
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:84
+msgid "Plasma Wallpaper integration"
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:86
+msgid ""
+"On Linux with KDE Plasma, when support is enabled in the digiKam build, the "
+"Presentation plugin provides the **Export for Plasma Wallpaper...** action. "
+"It exports the selected items, or the current album when there is no "
+"selection, as numbered JPEG previews in a new or empty folder. The export "
+"dialog lets you choose the destination and the preview settings."
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:88
+msgid ""
+"Open :menuselection:`System Settings --> Wallpaper` in Plasma, select "
+"**digiKam**, and set **Preview folder** to the exported folder. The "
+"Presentation plugin is also available as a **KCM extension** in the Plasma "
+"Wallpaper configuration, including the lock-screen wallpaper settings. The "
+"configuration page provides **Delay between images**, **Order** with "
+"**Sequential** or **Random**, **Transition (digiKam)**, **Ken Burns effect "
+"(digiKam)**, and **Image sizing**."
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:90
+msgid ""
+"The wallpaper module reuses the digiKam transition and Ken Burns managers. "
+"It reads only the exported JPEG previews, not the digiKam database or the "
+"original files. Only these exported previews can be visible on the desktop "
+"and the lock screen. Use a dedicated export folder and review the privacy "
+"warning before enabling the wallpaper on the lock screen."
+msgstr ""
+
+#: ../../slideshow_tools/presentation_tool.rst:92
+msgid ""
+"This integration is optional and depends on the digiKam package. Plasma "
+"wallpaper support can be disabled in bundled builds."
 msgstr ""
