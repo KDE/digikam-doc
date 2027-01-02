@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: docs_digikam_org_import_tools___scanner_import\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2026-12-27 02:25+0000\n"
-"PO-Revision-Date: 2026-12-16 07:54+0200\n"
+"PO-Revision-Date: 2026-12-27 07:55+0200\n"
 "Last-Translator: Alexander Yavorsky <kekcuha@gmail.com>\n"
 "Language-Team: Russian <kde-russian@lists.kde.ru>\n"
 "Language: ru\n"
@@ -23,32 +23,19 @@ msgid "digiKam Import From Digital Scanner"
 msgstr "Импорт из цифрового сканера в digiKam"
 
 #: ../../import_tools/scanner_import.rst:-1
-#, fuzzy
-#| msgid ""
-#| "digiKam, documentation, user manual, photo management, open source, free, "
-#| "learn, easy, scanner, import"
 msgid ""
 "digiKam, documentation, user manual, photo management, open source, free, "
 "learn, easy, scanner, import, ocr, tesseract"
 msgstr ""
 "digiKam, документация, руководство пользователя, управление фотографиями, "
-"открытый исходный код, свободное ПО, обучение, просто, сканер, импорт"
+"открытый исходный код, свободное ПО, обучение, просто, сканер, импорт, OCR, "
+"Tesseract"
 
 #: ../../import_tools/scanner_import.rst:14
 msgid ":ref:`Import From Scanner <import_tools>`"
 msgstr ":ref:`Импорт со сканера <import_tools>`"
 
 #: ../../import_tools/scanner_import.rst:16
-#, fuzzy
-#| msgid ""
-#| "This tool can scan images using a flatbed scanner. The scanners are "
-#| "driven through the native scanner backends of the platforms: the `SANE "
-#| "Library <http://sane-project.org/>`_ on Linux and the other Unix "
-#| "platforms, the Windows Image Acquisition backend under Windows, and the "
-#| "ImageCapture framework under MacOS. The network scanners answer through "
-#| "the native discovery of the platforms: the Web Services on Devices "
-#| "discovery under Windows, the eSCL announcement under MacOS. It can save "
-#| "scanned images into all of the main image formats that digiKam supports."
 msgid ""
 "This tool can scan images using a flatbed scanner. The scanners are driven "
 "through the native scanner backends of the platforms: the `SANE Library "
@@ -67,7 +54,8 @@ msgstr ""
 "ImageCapture в MacOS. Сетевые сканеры обнаруживаются собственными средствами "
 "платформ: службой обнаружения Web Services on Devices в Windows и "
 "объявлениями eSCL в MacOS. Отсканированные изображения можно сохранять во "
-"всех основных форматах изображений, которые поддерживает digiKam."
+"всех основных форматах изображений, которые поддерживает digiKam. Кроме "
+"того, текст на сохранённых изображениях можно распознать с помощью OCR."
 
 #: ../../import_tools/scanner_import.rst:20
 msgid ""
@@ -115,20 +103,15 @@ msgstr ""
 "Если это так, закройте инструмент, подключите сканер и перезапустите digiKam."
 
 #: ../../import_tools/scanner_import.rst:36
-#, fuzzy
-#| msgid ""
-#| "The main window presents the user with three sets of scan options: Basic, "
-#| "Advanced, and Scanner Specific. The **Basic Options** tab contains the "
-#| "most common parameters that the scanner backends provide."
 msgid ""
 "The **Scanner** tab presents three sets of scan options: Basic, Advanced, "
 "and Scanner Specific. The **Basic Options** tab contains the most common "
 "parameters that the scanner backends provide."
 msgstr ""
-"В главном окне предлагаются три набора параметров сканирования: основные, "
-"дополнительные и специфические для сканера. Вкладка **Основные параметры** "
-"содержит наиболее распространённые параметры, предоставляемые модулями "
-"сканеров."
+"На вкладке **Сканер** предлагаются три набора параметров сканирования: "
+"основные, дополнительные и специфические для сканера. Вкладка **Основные "
+"параметры** содержит наиболее распространённые параметры, предоставляемые "
+"модулями сканеров."
 
 #: ../../import_tools/scanner_import.rst:42
 msgid "The Basic Options View from Scanner Import Dialog"
@@ -272,7 +255,7 @@ msgstr ""
 
 #: ../../import_tools/scanner_import.rst:93
 msgid "Optical Character Recognition (OCR)"
-msgstr ""
+msgstr "Оптическое распознавание символов (OCR)"
 
 #: ../../import_tools/scanner_import.rst:95
 msgid ""
@@ -281,6 +264,11 @@ msgid ""
 "disabled by default and runs after each scanned image has been saved, as a "
 "post-processing operation independent of the scanner backend."
 msgstr ""
+"На вкладке **Распознавание текста** настраивается необязательное оптическое "
+"распознавание символов с помощью `Tesseract <https://en.wikipedia.org/wiki/"
+"Tesseract_(software)>`_. По умолчанию распознавание отключено. Оно "
+"выполняется после сохранения каждого отсканированного изображения как "
+"отдельный этап обработки, не зависящий от модуля сканирования."
 
 #: ../../import_tools/scanner_import.rst:97
 msgid ""
@@ -290,22 +278,34 @@ msgid ""
 "language modules must be installed on the system. The binary detection area "
 "reports whether the program is available."
 msgstr ""
+"Установите флажок **Распознавать текст после сканирования**, чтобы "
+"распознавать текст на сохраняемых после этого страницах. На вкладке доступны "
+"параметры **Язык**, **Режим сегментации**, **Режим механизма** и "
+"**Разрешение (точек на дюйм)**. В системе должны быть установлены программа "
+"Tesseract и нужные модули языков. В области обнаружения исполняемых файлов "
+"показывается, доступна ли программа."
 
 #: ../../import_tools/scanner_import.rst:99
 msgid "The **Store OCR result in** options select the output destinations:"
 msgstr ""
+"Параметры группы **Сохранять результат распознавания в** определяют, куда "
+"записывается результат:"
 
 #: ../../import_tools/scanner_import.rst:101
 msgid ""
 "**Text sidecar file**: write the recognized text to a text file next to the "
 "scanned image."
 msgstr ""
+"**Текстовый файл рядом с изображением**: распознанный текст записывается в "
+"текстовый файл рядом с отсканированным изображением."
 
 #: ../../import_tools/scanner_import.rst:102
 msgid ""
 "**Metadata comment**: write the recognized text to the image comment "
 "metadata. This replaces the existing comment."
 msgstr ""
+"**Комментарий в метаданных**: распознанный текст записывается в комментарий "
+"в метаданных изображения. Существующий комментарий при этом заменяется."
 
 #: ../../import_tools/scanner_import.rst:104
 msgid ""
@@ -315,6 +315,12 @@ msgid ""
 "<ocrtext_converter>` for more information about the Tesseract options and "
 "batch OCR."
 msgstr ""
+"Страницы обрабатываются последовательно. Отсканированное изображение "
+"импортируется, даже если распознать текст не удалось. В отличие от "
+"отдельного инструмента пакетной обработки, на этой вкладке нет проверки "
+"текста и перевода через Интернет. Параметры Tesseract и пакетное "
+"распознавание подробно описаны в разделе :ref:`Преобразователь распознанного "
+"текста <ocrtext_converter>`."
 
 #~ msgid ""
 #~ "This tool can scan images using a flatbed scanner. It uses an interface "
